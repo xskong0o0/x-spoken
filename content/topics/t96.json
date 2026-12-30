@@ -17,11 +17,52 @@
       "en": "adapt to change",
       "cn": "适应变化",
       "priority": "core"
+    },
+    {
+      "en": "future trends",
+      "cn": "未来趋势",
+      "priority": "core"
+    },
+    {
+      "en": "long-term vision",
+      "cn": "长期愿景",
+      "priority": "core"
+    },
+    {
+      "en": "emerging technology",
+      "cn": "新兴技术",
+      "priority": "core"
+    },
+    {
+      "en": "adapt to uncertainty",
+      "cn": "适应不确定性",
+      "priority": "core"
+    },
+    {
+      "en": "anticipate change",
+      "cn": "预期变化",
+      "priority": "essential"
+    },
+    {
+      "en": "possible scenarios",
+      "cn": "可能情景",
+      "priority": "essential"
+    },
+    {
+      "en": "shape the future",
+      "cn": "塑造未来",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Thinking about the future involves possibilities, uncertainties and decisions in the present. Forecasts depend on assumptions that may change.",
+      "cn": "思考未来涉及可能性、不确定性与当下决策。预测依赖可能变化的假设。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "The ability to learn, question assumptions and adapt may become increasingly important.",
       "cn": "学习、质疑假设与适应的能力可能愈发重要。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I am curious about how technology will change everyday life.",
+      "cn": "我好奇技术将如何改变日常生活。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Future planning benefits from considering several plausible scenarios rather than assuming a single prediction will come true.",
+      "cn": "未来规划受益于考虑多个合理情景，而不是假定单一预测会实现。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "The future is not simply something that arrives; it is partly shaped by the possibilities and institutions created through present action.",
+      "cn": "未来不仅是到来的东西，还部分由当前行动创造的可能性与制度塑造。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I build adaptable systems rather than optimising exclusively for one forecast.",
+      "cn": "我构建可适应系统，而不是只针对一个预测优化。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Scenario analysis makes assumptions explicit and examines how conclusions vary under alternative conditions.",
+      "cn": "情景分析明确假设并考察不同条件下结论如何变化。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "A thoughtful approach to the future combines imagination with responsibility for the consequences of present choices.",
+      "cn": "审慎面对未来结合想象力及对当下选择后果的责任。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What skills will matter in the future?"
+      "en": "What skills will matter in the future?",
+      "cn": "未来哪些技能将重要？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you prepare a project for uncertain future requirements?",
+      "cn": "如何让项目适应不确定的未来需求？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What are the limitations of forecasting?",
+      "cn": "预测有什么局限？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "How much of the future can human action shape?",
+      "cn": "人类行动能塑造多少未来？"
     }
   ]
 }

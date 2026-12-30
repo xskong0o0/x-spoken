@@ -17,11 +17,37 @@
       "en": "data minimisation",
       "cn": "数据最小化",
       "priority": "core"
+    },
+    {
+      "en": "data collection",
+      "cn": "数据收集",
+      "priority": "core"
+    },
+    {
+      "en": "privacy settings",
+      "cn": "隐私设置",
+      "priority": "core"
+    },
+    {
+      "en": "restrict access",
+      "cn": "限制访问",
+      "priority": "essential"
+    },
+    {
+      "en": "shared information",
+      "cn": "共享信息",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Privacy concerns how information about people is collected, used and shared. Access controls and limiting unnecessary collection reduce exposure.",
+      "cn": "隐私关乎如何收集、使用与共享个人信息。访问控制及限制不必要收集可减少暴露。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +56,54 @@
       "en": "Services should collect only the information necessary for their stated purpose.",
       "cn": "服务只应收集实现其声明目的所必需的信息。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I prefer not to share more personal information than necessary.",
+      "cn": "我不愿分享超出必要范围的个人信息。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Privacy protection involves controlling both what data is collected and who can access it.",
+      "cn": "隐私保护涉及控制收集什么数据以及谁能访问。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Privacy protects the space in which people can develop and express themselves without unwanted observation.",
+      "cn": "隐私保护人们在不受不必要监视的情况下发展和表达自身的空间。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I separate public content from private user records and restrict access by identity.",
+      "cn": "我分离公共内容与私有用户记录，并按身份限制访问。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Privacy evaluations should identify potential information flows and affected parties.",
+      "cn": "隐私评估应识别潜在信息流与受影响方。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "The value of disclosure depends on whether it is genuinely voluntary and contextually appropriate.",
+      "cn": "披露的价值取决于是否真正自愿并适合语境。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +111,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How should technology protect privacy?"
+      "en": "How should technology protect privacy?",
+      "cn": "技术应该如何保护隐私？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you protect personal learning records in an app?",
+      "cn": "如何保护应用中的个人学习记录？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What assumptions affect privacy assessments?",
+      "cn": "哪些假设影响隐私评估？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Can convenience justify the loss of privacy?",
+      "cn": "便利能否证明隐私损失合理？"
     }
   ]
 }

@@ -17,11 +17,62 @@
       "en": "walkability",
       "cn": "步行友好度",
       "priority": "core"
+    },
+    {
+      "en": "public space",
+      "cn": "公共空间",
+      "priority": "core"
+    },
+    {
+      "en": "housing affordability",
+      "cn": "住房可负担性",
+      "priority": "core"
+    },
+    {
+      "en": "walkable streets",
+      "cn": "适合步行的街道",
+      "priority": "core"
+    },
+    {
+      "en": "local amenities",
+      "cn": "本地设施",
+      "priority": "essential"
+    },
+    {
+      "en": "urban infrastructure",
+      "cn": "城市基础设施",
+      "priority": "essential"
+    },
+    {
+      "en": "quality of life",
+      "cn": "生活质量",
+      "priority": "essential"
+    },
+    {
+      "en": "access essential services",
+      "cn": "获取基本服务",
+      "priority": "core"
+    },
+    {
+      "en": "design for everyday use",
+      "cn": "面向日常使用设计",
+      "priority": "core"
+    },
+    {
+      "en": "reduce unnecessary travel",
+      "cn": "减少不必要出行",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Cities concentrate people, activities and services. Planning choices influence transport, housing, access and the shared experience of urban spaces.",
+      "cn": "城市集中人口、活动与服务。规划选择影响交通、住房、获取机会和公共空间体验。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +81,111 @@
       "en": "A liveable city balances mobility, public space and affordable access to services.",
       "cn": "宜居城市平衡出行、公共空间与可负担服务。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I like cities where daily needs are within walking distance.",
+      "cn": "我喜欢日常需求步行可达的城市。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A liveable city balances efficient transport, accessible services and attractive shared spaces.",
+      "cn": "宜居城市平衡高效交通、可达服务与有吸引力的共享空间。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Cities materialise collective choices about how resources, space and opportunities are organised.",
+      "cn": "城市让资源、空间和机会如何组织的集体选择物质化。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would assess a location in terms of accessibility, cost and everyday convenience.",
+      "cn": "我会从可达性、成本与日常便利评估位置。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Urban analysis should consider variation across neighbourhoods rather than averages alone.",
+      "cn": "城市分析应考虑社区之间差异而不只是平均值。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "The design of shared space can enable or constrain meaningful encounters between people.",
+      "cn": "共享空间设计可促进或限制人与人之间有意义的相遇。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "Our office is close to public transport and local shops.",
+      "cn": "我们办公室靠近公共交通和当地商店。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Urban site decisions should account for the distribution of accessibility and the long-term effects of built environments on daily behaviour.",
+      "cn": "城市场地决策应考虑可达性分布以及建成环境对日常行为的长期影响。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "We're investigating how people travel through the city.",
+      "cn": "我们正在研究人们如何在城市出行。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Urban research should distinguish physical proximity from realised accessibility, which depends on infrastructure, affordability and individual circumstances.",
+      "cn": "城市研究应区分物理接近性与实际可达性，后者取决于基础设施、可负担性和个人情况。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "A good city should feel welcoming to different people.",
+      "cn": "良好城市应让不同的人感到受欢迎。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "Urban design embodies social priorities by determining which activities, relationships and opportunities become easy to access.",
+      "cn": "城市设计通过决定哪些活动、关系与机会容易获取体现社会优先事项。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "I think a pleasant city should make daily life reasonably convenient without forcing everyone to travel long distances. Walkable streets, accessible services and attractive public spaces can help people participate in urban life. For example, a library within walking distance can support both study and community interaction. Good urban design considers how different people actually use a place, not merely how it appears on a map.",
+      "cn": "我认为宜居城市应让日常生活合理便利，不迫使每个人长距离出行。适合步行的街道、可达服务和有吸引力的公共空间帮助人们参与城市生活。例如步行可达的图书馆可同时支持学习和社区互动。好的城市设计考虑不同人如何实际使用地方，而不仅地图上的样子。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +193,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes a city pleasant to live in?"
+      "en": "What makes a city pleasant to live in?",
+      "cn": "什么使城市适宜居住？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe improvements to a neighbourhood's accessibility.",
+      "cn": "描述社区可达性改进。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can liveability be measured?",
+      "cn": "如何衡量宜居性？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What makes a city belong to its residents?",
+      "cn": "什么让城市属于居民？"
     }
   ]
 }

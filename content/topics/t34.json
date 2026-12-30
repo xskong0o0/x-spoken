@@ -17,11 +17,52 @@
       "en": "daily rhythm",
       "cn": "日常节律",
       "priority": "core"
+    },
+    {
+      "en": "get some rest",
+      "cn": "休息一下",
+      "priority": "core"
+    },
+    {
+      "en": "take time off",
+      "cn": "休假",
+      "priority": "core"
+    },
+    {
+      "en": "wind down",
+      "cn": "放松",
+      "priority": "core"
+    },
+    {
+      "en": "restful sleep",
+      "cn": "安稳睡眠",
+      "priority": "core"
+    },
+    {
+      "en": "switch off",
+      "cn": "放松不再工作",
+      "priority": "essential"
+    },
+    {
+      "en": "take a proper break",
+      "cn": "好好休息",
+      "priority": "essential"
+    },
+    {
+      "en": "recover energy",
+      "cn": "恢复精力",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Rest includes sleep, relaxation and temporary disengagement from demanding tasks. Individuals experience demands and recovery differently.",
+      "cn": "休息包括睡眠、放松与暂时脱离高要求任务。不同个体感受负担和恢复的方式不同。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "People sometimes confuse being busy with being productive.",
       "cn": "人们有时把忙碌误认为高效。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I need a quiet break after a busy day.",
+      "cn": "忙碌一天后我需要安静休息。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Rest is part of a sustainable routine rather than wasted time.",
+      "cn": "休息是可持续规律的一部分，而不是浪费时间。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "The ability to pause creates space for reflection beyond the pursuit of continuous output.",
+      "cn": "暂停能力为超越持续产出的反思提供空间。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I prefer planning realistic work schedules that allow time for recovery.",
+      "cn": "我更喜欢安排允许恢复时间的现实工作计划。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Studies of fatigue should consider task demands and individual variation.",
+      "cn": "疲劳研究应考虑任务需求和个体差异。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "A life defined solely by productivity leaves little room for contemplation.",
+      "cn": "完全以生产力定义的人生几乎不留思考空间。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Why is rest often undervalued?"
+      "en": "Why is rest often undervalued?",
+      "cn": "休息为什么常被低估？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Discuss how a team can manage busy periods sustainably.",
+      "cn": "讨论团队如何可持续地应对繁忙时期。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can researchers distinguish rest from inactivity?",
+      "cn": "研究者如何区分休息与不活动？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why do we sometimes feel guilty for resting?",
+      "cn": "为什么休息时有时会内疚？"
     }
   ]
 }

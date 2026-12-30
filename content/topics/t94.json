@@ -17,11 +17,52 @@
       "en": "fundamental question",
       "cn": "根本问题",
       "priority": "core"
+    },
+    {
+      "en": "question assumptions",
+      "cn": "质疑假设",
+      "priority": "core"
+    },
+    {
+      "en": "reason logically",
+      "cn": "进行逻辑推理",
+      "priority": "core"
+    },
+    {
+      "en": "abstract concept",
+      "cn": "抽象概念",
+      "priority": "core"
+    },
+    {
+      "en": "ethical dilemma",
+      "cn": "伦理困境",
+      "priority": "core"
+    },
+    {
+      "en": "coherent argument",
+      "cn": "连贯论证",
+      "priority": "essential"
+    },
+    {
+      "en": "distinguish concepts",
+      "cn": "区分概念",
+      "priority": "essential"
+    },
+    {
+      "en": "examine implications",
+      "cn": "审视推论",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Philosophy investigates fundamental questions about knowledge, reality, values and reasoning. Arguments clarify assumptions and examine consequences, even when answers remain disputed.",
+      "cn": "哲学研究知识、现实、价值和推理的根本问题。论证澄清假设并审视后果，即使答案仍存分歧。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "A philosophical question often examines the assumptions behind ordinary beliefs.",
       "cn": "哲学问题通常审视日常信念背后的假设。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy thinking about why I believe what I believe.",
+      "cn": "我喜欢思考自己为什么相信所相信的东西。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Philosophical thinking helps distinguish an assumption from an argument and examine whether conclusions follow from premises.",
+      "cn": "哲学思维帮助区分假设与论证，并审视结论是否源自前提。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Philosophy interrogates the conceptual frameworks through which experience becomes intelligible and judgement becomes possible.",
+      "cn": "哲学审视使经验可理解、使判断成为可能的概念框架。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "When discussing a disagreement, I first clarify the underlying assumptions and objectives.",
+      "cn": "讨论分歧时我先澄清底层假设与目标。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "A philosophical argument is evaluated for conceptual clarity, coherence and the strength of its reasoning.",
+      "cn": "哲学论证根据概念清晰度、连贯性和推理强度评估。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Intellectual progress often begins by recognising that a familiar question contains an unexamined distinction.",
+      "cn": "思想进步往往始于认识熟悉问题中包含未经审视的区别。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes a question philosophical?"
+      "en": "What makes a question philosophical?",
+      "cn": "什么使一个问题具有哲学性质？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Explain how clarifying a concept improves a professional decision.",
+      "cn": "解释澄清概念如何改善职业决策。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What distinguishes empirical evidence from conceptual argument?",
+      "cn": "实证证据与概念论证有何区别？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What does it mean to know something?",
+      "cn": "知道某事意味着什么？"
     }
   ]
 }

@@ -17,11 +17,52 @@
       "en": "central message",
       "cn": "核心信息",
       "priority": "core"
+    },
+    {
+      "en": "tell a story",
+      "cn": "讲述故事",
+      "priority": "core"
+    },
+    {
+      "en": "narrative structure",
+      "cn": "叙事结构",
+      "priority": "core"
+    },
+    {
+      "en": "central theme",
+      "cn": "中心主题",
+      "priority": "core"
+    },
+    {
+      "en": "build tension",
+      "cn": "制造张力",
+      "priority": "core"
+    },
+    {
+      "en": "sequence of events",
+      "cn": "事件顺序",
+      "priority": "essential"
+    },
+    {
+      "en": "engage the audience",
+      "cn": "吸引受众",
+      "priority": "essential"
+    },
+    {
+      "en": "meaningful detail",
+      "cn": "有意义的细节",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Stories organise events into sequences with relationships, perspectives and meaning. Selection influences what an audience notices and remembers.",
+      "cn": "故事将事件组织为具有关系、视角和意义的序列。选择影响受众注意和记忆什么。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "A strong story gives the audience a reason to care about what happens next.",
       "cn": "好的故事让观众有理由关心接下来会发生什么。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy stories with a simple idea and an unexpected ending.",
+      "cn": "我喜欢思想简洁、结尾出人意料的故事。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A strong story connects events in a way that helps the audience understand why they matter.",
+      "cn": "有力故事连接事件，使受众理解它们为什么重要。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Narrative turns separate experiences into an interpretable structure without necessarily capturing every aspect of reality.",
+      "cn": "叙事将分散经历转为可解释结构，但不一定捕捉现实各方面。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I present a project as a sequence from problem to solution and outcome.",
+      "cn": "我将项目描述为从问题到方案与结果的序列。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Narrative research can examine how temporal order affects recall and interpretation.",
+      "cn": "叙事研究可考察时间顺序如何影响回忆与诠释。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "The stories we tell can give coherence to experience while also excluding alternative interpretations.",
+      "cn": "我们讲的故事使经验连贯，同时也可能排除其他诠释。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes a story engaging?"
+      "en": "What makes a story engaging?",
+      "cn": "什么使故事引人入胜？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Tell the story of a project you are proud of.",
+      "cn": "讲述你引以为傲的项目故事。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can narrative framing affect judgement?",
+      "cn": "叙事框架如何影响判断？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Do we discover meaning or construct it through stories?",
+      "cn": "我们通过故事发现意义还是构建意义？"
     }
   ]
 }

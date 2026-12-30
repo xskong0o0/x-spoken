@@ -17,11 +17,47 @@
       "en": "sense of adventure",
       "cn": "冒险感",
       "priority": "core"
+    },
+    {
+      "en": "go for a walk",
+      "cn": "散步",
+      "priority": "core"
+    },
+    {
+      "en": "spend time outdoors",
+      "cn": "在户外度过时间",
+      "priority": "core"
+    },
+    {
+      "en": "fresh air",
+      "cn": "新鲜空气",
+      "priority": "core"
+    },
+    {
+      "en": "explore the countryside",
+      "cn": "探索乡村",
+      "priority": "essential"
+    },
+    {
+      "en": "be prepared",
+      "cn": "做好准备",
+      "priority": "essential"
+    },
+    {
+      "en": "weather conditions",
+      "cn": "天气状况",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Outdoor recreation depends on landscape, local access and weather. It can provide opportunities for observation, exercise and contact with nature.",
+      "cn": "户外休闲依赖景观、当地可达性和天气，可提供观察、运动和接触自然的机会。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "Being outdoors offers a change of pace and a chance to notice the environment.",
       "cn": "户外活动让人改变节奏并观察周围环境。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy a walk when the weather is pleasant.",
+      "cn": "天气好时我喜欢散步。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Outdoor activities can offer a change of environment away from demanding routines.",
+      "cn": "户外活动能提供与繁忙规律不同的环境。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Being outdoors can remind us that deliberate attention is not limited to productive tasks.",
+      "cn": "户外体验提醒我们，有意识的注意不局限于生产性任务。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would choose an accessible outdoor activity for a team gathering.",
+      "cn": "我会为团队聚会选择可达的户外活动。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Recreation research can examine links between access to green space and participation.",
+      "cn": "休闲研究可考察绿地获取与参与之间的关系。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Nature offers forms of experience not fully captured by schedules or screens.",
+      "cn": "自然提供无法被日程或屏幕完整捕捉的体验。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Why do people spend time outdoors?"
+      "en": "Why do people spend time outdoors?",
+      "cn": "人们为什么在户外度过时间？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Plan an inclusive outdoor team event.",
+      "cn": "规划一次包容的户外团队活动。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What affects access to outdoor spaces?",
+      "cn": "什么影响户外空间的可达性？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why do natural environments feel different from built environments?",
+      "cn": "自然环境为何与人工环境感受不同？"
     }
   ]
 }

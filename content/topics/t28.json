@@ -17,11 +17,37 @@
       "en": "seasonal produce",
       "cn": "时令农产品",
       "priority": "core"
+    },
+    {
+      "en": "food supply",
+      "cn": "食品供应",
+      "priority": "core"
+    },
+    {
+      "en": "farm to table",
+      "cn": "从农场到餐桌",
+      "priority": "core"
+    },
+    {
+      "en": "food security",
+      "cn": "粮食安全",
+      "priority": "essential"
+    },
+    {
+      "en": "distribution network",
+      "cn": "配送网络",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Food systems connect production, storage, transport and consumption. Losses can occur at multiple stages, so improvement requires understanding where they arise.",
+      "cn": "食品系统连接生产、储存、运输与消费。损耗可发生在多个环节，改进需弄清发生位置。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +56,54 @@
       "en": "Planning meals around ingredients already available can help reduce waste.",
       "cn": "围绕现有食材规划餐食有助于减少浪费。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I try to use food before it goes to waste.",
+      "cn": "我尽量在食物被浪费前用掉它。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Reducing food waste requires coordination across the supply chain rather than focusing only on consumers.",
+      "cn": "减少食物浪费需要供应链协同，而不是只关注消费者。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Food systems reveal how individual consumption depends on complex networks of collective effort.",
+      "cn": "食品系统揭示个人消费如何依赖复杂的集体努力网络。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A supply-chain improvement should identify where losses occur before selecting an intervention.",
+      "cn": "供应链改进应先识别损耗位置再选措施。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Food-system analysis must consider distribution, affordability and environmental effects together.",
+      "cn": "食品系统分析需同时考虑配送、可负担性和环境影响。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Food security concerns both availability and equitable access.",
+      "cn": "粮食安全既关乎供应，也关乎公平获得。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +111,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How can households reduce food waste?"
+      "en": "How can households reduce food waste?",
+      "cn": "家庭如何减少食物浪费？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Identify a way to reduce waste in a food business.",
+      "cn": "找出减少食品企业浪费的方法。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can researchers trace losses along supply chains?",
+      "cn": "研究者如何追踪供应链损耗？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Should abundance be judged by production or access?",
+      "cn": "丰裕应按生产量还是可获得性衡量？"
     }
   ]
 }

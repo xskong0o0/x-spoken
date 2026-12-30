@@ -17,11 +17,52 @@
       "en": "personality trait",
       "cn": "性格特质",
       "priority": "core"
+    },
+    {
+      "en": "easy-going",
+      "cn": "随和",
+      "priority": "core"
+    },
+    {
+      "en": "reliable",
+      "cn": "可靠",
+      "priority": "core"
+    },
+    {
+      "en": "curious",
+      "cn": "好奇",
+      "priority": "core"
+    },
+    {
+      "en": "outgoing",
+      "cn": "外向",
+      "priority": "core"
+    },
+    {
+      "en": "thoughtful",
+      "cn": "体贴",
+      "priority": "essential"
+    },
+    {
+      "en": "attention to detail",
+      "cn": "注重细节",
+      "priority": "essential"
+    },
+    {
+      "en": "take initiative",
+      "cn": "主动行动",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Personality descriptions are useful shorthand, not fixed explanations. Behaviour can vary with experience, environment and the people involved.",
+      "cn": "性格描述是有用的简写，而不是固定解释。行为会随经历、环境和相关人员而变化。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "I value curiosity because it keeps me open to unfamiliar ideas.",
       "cn": "我重视好奇心，因为它让我乐于接受陌生观点。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I’m rather quiet in a crowd, but I enjoy a good conversation.",
+      "cn": "在人群里我比较安静，但喜欢深入交谈。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "I would describe myself as independent and curious, although my behaviour depends on the situation.",
+      "cn": "我会形容自己独立且好奇，但具体行为取决于情境。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "A personality label can capture a recurring tendency without fully accounting for the person behind it.",
+      "cn": "性格标签可以描述反复出现的倾向，却无法完整解释一个人。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I tend to work independently, but I also value constructive collaboration.",
+      "cn": "我倾向于独立工作，但也重视有建设性的合作。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Personality should be treated as a pattern of tendencies rather than a deterministic explanation of behaviour.",
+      "cn": "人格应被视为倾向模式，而不是行为的决定性解释。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "The tension between stability and adaptation makes personal identity both recognisable and open to change.",
+      "cn": "稳定与适应之间的张力使个人身份既可辨认又可以改变。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Which personal qualities matter most to you?"
+      "en": "Which personal qualities matter most to you?",
+      "cn": "哪些个人品质对你最重要？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe a quality that makes you a good colleague.",
+      "cn": "描述一种让你成为好同事的品质。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How could researchers distinguish personality from situational behaviour?",
+      "cn": "研究者如何区分性格与情境行为？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Can a person change their character without losing their identity?",
+      "cn": "一个人能否改变性格而不失去身份？"
     }
   ]
 }

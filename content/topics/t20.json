@@ -17,11 +17,47 @@
       "en": "dress code",
       "cn": "着装要求",
       "priority": "core"
+    },
+    {
+      "en": "fit well",
+      "cn": "合身",
+      "priority": "core"
+    },
+    {
+      "en": "casual wear",
+      "cn": "休闲服",
+      "priority": "core"
+    },
+    {
+      "en": "try on",
+      "cn": "试穿",
+      "priority": "core"
+    },
+    {
+      "en": "comfortable fabric",
+      "cn": "舒适面料",
+      "priority": "essential"
+    },
+    {
+      "en": "second-hand clothes",
+      "cn": "二手衣物",
+      "priority": "essential"
+    },
+    {
+      "en": "wardrobe",
+      "cn": "衣柜",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Clothing serves practical, expressive and social functions. Context influences what is considered appropriate, while comfort and durability affect everyday use.",
+      "cn": "衣物具有实用、表达和社会功能。语境影响得体程度，舒适与耐用影响日常使用。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "Clothes can communicate preferences, but they do not capture a whole personality.",
       "cn": "服装能表达偏好，却不能概括完整的人格。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I prefer comfortable clothes that fit well.",
+      "cn": "我喜欢舒适合身的衣服。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Clothing can express personality while meeting practical and social requirements.",
+      "cn": "衣物可以表达个性，同时满足实用和社会要求。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Dress is one way people negotiate the relationship between individuality and social expectations.",
+      "cn": "着装是人们协调个性与社会期待的一种方式。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I follow the dress code without sacrificing comfort unnecessarily.",
+      "cn": "我遵循着装规范而不必无谓牺牲舒适。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Fashion research can examine the relationship between identity and consumption.",
+      "cn": "时尚研究可考察身份与消费的关系。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Style need not depend on constant novelty.",
+      "cn": "风格不必依赖不断更新。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Do clothes express personality?"
+      "en": "Do clothes express personality?",
+      "cn": "衣服能表达个性吗？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you prepare for a formal work event?",
+      "cn": "如何为正式工作活动准备着装？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "Why do fashions change across generations?",
+      "cn": "时尚为什么跨世代变化？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Does personal style express who we are?",
+      "cn": "个人风格表达我们的身份吗？"
     }
   ]
 }

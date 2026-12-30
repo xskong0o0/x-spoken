@@ -17,11 +17,62 @@
       "en": "clear message",
       "cn": "清晰信息",
       "priority": "core"
+    },
+    {
+      "en": "send a message",
+      "cn": "发送信息",
+      "priority": "core"
+    },
+    {
+      "en": "video conference",
+      "cn": "视频会议",
+      "priority": "core"
+    },
+    {
+      "en": "clarify expectations",
+      "cn": "澄清期待",
+      "priority": "core"
+    },
+    {
+      "en": "respond promptly",
+      "cn": "及时回应",
+      "priority": "essential"
+    },
+    {
+      "en": "avoid ambiguity",
+      "cn": "避免歧义",
+      "priority": "essential"
+    },
+    {
+      "en": "written record",
+      "cn": "书面记录",
+      "priority": "essential"
+    },
+    {
+      "en": "document the rationale",
+      "cn": "记录理由",
+      "priority": "core"
+    },
+    {
+      "en": "summarise action items",
+      "cn": "总结行动事项",
+      "priority": "core"
+    },
+    {
+      "en": "confirm shared understanding",
+      "cn": "确认共同理解",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Digital communication offers synchronous and asynchronous channels with different advantages. Written messages preserve a record but can lack nonverbal cues.",
+      "cn": "数字沟通提供各具优势的同步与异步渠道。书面信息保留记录但可能缺乏非语言线索。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +81,111 @@
       "en": "Writing is useful when people need time to think and a record to refer back to.",
       "cn": "当人们需要思考时间和可以查阅的记录时，书面沟通很有用。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I prefer a clear message to a long conversation when the issue is simple.",
+      "cn": "问题简单时我偏好清楚信息而非冗长交谈。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Choosing a communication channel depends on urgency, complexity and the need for a shared record.",
+      "cn": "选择沟通渠道取决于紧急性、复杂性与共享记录需求。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Communication technologies alter not just the speed of interaction but the conditions under which shared understanding develops.",
+      "cn": "沟通技术不仅改变互动速度，也改变共同理解形成的条件。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "For complex requirements, I document decisions and use meetings to resolve uncertainty.",
+      "cn": "复杂需求中我记录决策，并通过会议解决不确定性。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Research on remote communication should distinguish modality from task characteristics.",
+      "cn": "远程沟通研究应区分沟通模态与任务特征。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "The ease of sending a message does not remove the responsibility to communicate thoughtfully.",
+      "cn": "发送信息的容易并不免除认真沟通的责任。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "I'll send a short message with the main points.",
+      "cn": "我会发一条简短信息列出重点。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "A communication strategy should choose modalities according to their informational and coordination functions rather than defaulting to continuous synchronous interaction.",
+      "cn": "沟通策略应根据模态的信息与协调功能选择，而非默认持续同步互动。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "We're comparing written and spoken forms of collaboration.",
+      "cn": "我们正在比较书面与口头协作形式。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Communication studies should account for how modality interacts with task complexity, shared context and opportunities for clarification.",
+      "cn": "沟通研究需考虑模态如何与任务复杂性、共享语境和澄清机会互动。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "Sending more messages doesn't always make things clearer.",
+      "cn": "发送更多信息并不总让事情更清楚。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "The medium of communication can shape the reasoning process by enabling or limiting reflection, revision and dialogue.",
+      "cn": "沟通媒介通过促进或限制反思、修订与对话塑造推理过程。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Written communication works particularly well when colleagues need precise information, a shared reference or time to think. I would use a short document to explain a technical decision, including alternatives and reasons. A meeting is more appropriate when people need rapid clarification or must resolve competing priorities. The goal is to choose a channel based on the problem rather than habit.",
+      "cn": "当同事需要精确信息、共享参考或时间思考时，书面沟通尤其有效。我会用简短文档解释技术决策，包括替代方案与理由。当需要快速澄清或解决冲突优先事项时，会议更合适。目标是根据问题而非习惯选择渠道。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +193,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "When is written communication better than a meeting?"
+      "en": "When is written communication better than a meeting?",
+      "cn": "何时书面沟通优于会议？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "When would you replace a meeting with a written message?",
+      "cn": "何时会用书面信息取代会议？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How could messaging effectiveness be compared?",
+      "cn": "如何比较信息沟通效果？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Does more communication always improve understanding?",
+      "cn": "更多沟通总能改善理解吗？"
     }
   ]
 }

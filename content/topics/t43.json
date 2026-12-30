@@ -17,11 +17,37 @@
       "en": "natural light",
       "cn": "自然光",
       "priority": "core"
+    },
+    {
+      "en": "depth of field",
+      "cn": "景深",
+      "priority": "core"
+    },
+    {
+      "en": "frame a subject",
+      "cn": "主体取景",
+      "priority": "essential"
+    },
+    {
+      "en": "visual storytelling",
+      "cn": "视觉叙事",
+      "priority": "essential"
+    },
+    {
+      "en": "point of view",
+      "cn": "视角",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Photography uses framing, light and timing to select what is visible. The same scene can communicate different meanings depending on these choices.",
+      "cn": "摄影利用取景、光线和时机选择可见内容。同一场景可因这些选择传达不同意义。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +56,54 @@
       "en": "A strong photograph often reveals a small detail that others overlook.",
       "cn": "一张出色的照片往往揭示他人忽视的小细节。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I like taking photos of light and everyday details.",
+      "cn": "我喜欢拍摄光线和日常细节。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Good composition directs attention without necessarily making every element prominent.",
+      "cn": "良好构图引导注意力，而不需突出每个元素。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "A photograph is both a record of what was present and a selection of what the photographer chose to reveal.",
+      "cn": "照片既记录曾经存在的事物，也选择摄影者决定揭示的内容。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would use a clear visual image to communicate the main idea of a project.",
+      "cn": "我会用清晰图像传达项目核心思想。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Visual research can examine how framing influences interpretation.",
+      "cn": "视觉研究可考察取景如何影响解释。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Seeing is selective, and photography makes that selection tangible.",
+      "cn": "观看具有选择性，摄影让这种选择变得具体。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +111,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes a photograph memorable?"
+      "en": "What makes a photograph memorable?",
+      "cn": "什么使一张照片难忘？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Choose a photograph to communicate an idea at work.",
+      "cn": "选一张照片传达工作中的想法。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How might researchers compare viewer responses to framing?",
+      "cn": "研究者如何比较观众对取景的反应？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Does a photograph show reality or an interpretation?",
+      "cn": "照片展示现实还是诠释？"
     }
   ]
 }

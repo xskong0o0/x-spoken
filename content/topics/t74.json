@@ -17,11 +17,42 @@
       "en": "attention economy",
       "cn": "注意力经济",
       "priority": "core"
+    },
+    {
+      "en": "social platform",
+      "cn": "社交平台",
+      "priority": "core"
+    },
+    {
+      "en": "share updates",
+      "cn": "分享动态",
+      "priority": "core"
+    },
+    {
+      "en": "content feed",
+      "cn": "内容流",
+      "priority": "essential"
+    },
+    {
+      "en": "filter information",
+      "cn": "筛选信息",
+      "priority": "essential"
+    },
+    {
+      "en": "digital footprint",
+      "cn": "数字足迹",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Social media connects users through networks and algorithmic content distribution. Design choices can influence which information receives attention.",
+      "cn": "社交媒体通过网络与算法分发内容连接用户。设计选择可影响哪些信息受到关注。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +61,54 @@
       "en": "It lowers the cost of sharing information but can also encourage shallow engagement.",
       "cn": "它降低了分享信息的成本，却也可能鼓励浅层参与。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I use social media selectively rather than all day.",
+      "cn": "我有选择地使用社交媒体，而不是整天使用。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Social media offers convenient connection but can also compete for attention and shape perceptions.",
+      "cn": "社交媒体提供便捷联系，但也会争夺注意并塑造认知。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Platforms mediate social experience by determining what can become visible and widely shared.",
+      "cn": "平台通过决定什么可以被看见和广泛分享而中介社交体验。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I use public channels for relevant updates and private channels for sensitive communication.",
+      "cn": "我用公共渠道发布相关更新，用私有渠道进行敏感沟通。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Social-media research should account for algorithms, user selection and context.",
+      "cn": "社交媒体研究应考虑算法、用户选择与语境。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Attention is a limited resource, so its allocation has both personal and collective consequences.",
+      "cn": "注意力是有限资源，分配具有个人与集体后果。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +116,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How has social media changed communication?"
+      "en": "How has social media changed communication?",
+      "cn": "社交媒体如何改变沟通？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How should a team communicate through online platforms?",
+      "cn": "团队如何通过线上平台交流？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can recommendation systems affect exposure to information?",
+      "cn": "推荐系统如何影响信息接触？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Who should control the conditions of our attention?",
+      "cn": "谁应控制我们注意力的条件？"
     }
   ]
 }

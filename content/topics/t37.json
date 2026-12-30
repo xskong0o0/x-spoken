@@ -17,11 +17,42 @@
       "en": "independent living",
       "cn": "独立生活",
       "priority": "core"
+    },
+    {
+      "en": "accessible entrance",
+      "cn": "无障碍入口",
+      "priority": "core"
+    },
+    {
+      "en": "assistive technology",
+      "cn": "辅助技术",
+      "priority": "core"
+    },
+    {
+      "en": "equal access",
+      "cn": "平等获得",
+      "priority": "core"
+    },
+    {
+      "en": "user needs",
+      "cn": "用户需求",
+      "priority": "essential"
+    },
+    {
+      "en": "reasonable accommodation",
+      "cn": "合理便利安排",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Accessibility considers different abilities, contexts and barriers. Designs that support a wider range of users may also improve usability for others.",
+      "cn": "无障碍考虑不同能力、情境与障碍。支持更广用户的设计也可能改善其他人的易用性。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +61,54 @@
       "en": "Design should account for different abilities from the very beginning.",
       "cn": "设计应从一开始就考虑不同的能力需求。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I want a website that everyone can use easily.",
+      "cn": "我希望网站让每个人都容易使用。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Accessible design anticipates different needs rather than relying on users to overcome avoidable barriers.",
+      "cn": "无障碍设计预期不同需求，而不是依赖用户克服可避免障碍。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Accessibility makes visible the assumptions embedded in seemingly neutral environments.",
+      "cn": "无障碍揭示看似中性环境中隐含的假设。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would test the interface with keyboard navigation and different screen sizes.",
+      "cn": "我会使用键盘导航和不同屏幕尺寸测试界面。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Accessibility evaluation should include diverse users and real tasks.",
+      "cn": "无障碍评估应包括多样用户与真实任务。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Equal participation may require changing the environment rather than expecting everyone to adapt to it.",
+      "cn": "平等参与可能要求改变环境，而非期待所有人适应它。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +116,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How can cities become more accessible?"
+      "en": "How can cities become more accessible?",
+      "cn": "城市如何变得更无障碍？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Explain how to make a product easier to use.",
+      "cn": "解释如何让产品更易使用。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can accessibility be evaluated?",
+      "cn": "如何评估无障碍？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Does treating everyone identically ensure fairness?",
+      "cn": "同样对待每个人能确保公平吗？"
     }
   ]
 }

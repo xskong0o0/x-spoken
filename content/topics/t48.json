@@ -17,11 +17,47 @@
       "en": "creative industry",
       "cn": "创意产业",
       "priority": "core"
+    },
+    {
+      "en": "watch a film",
+      "cn": "看电影",
+      "priority": "core"
+    },
+    {
+      "en": "go to a concert",
+      "cn": "听音乐会",
+      "priority": "core"
+    },
+    {
+      "en": "relax after work",
+      "cn": "工作后放松",
+      "priority": "core"
+    },
+    {
+      "en": "recommend a show",
+      "cn": "推荐节目",
+      "priority": "essential"
+    },
+    {
+      "en": "engaging experience",
+      "cn": "引人入胜的体验",
+      "priority": "essential"
+    },
+    {
+      "en": "shared enjoyment",
+      "cn": "共同乐趣",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Entertainment encompasses storytelling, performance and interactive experiences. Audience preferences vary with mood, context and familiarity.",
+      "cn": "娱乐包括叙事、表演与互动体验。观众偏好随情绪、情境和熟悉程度变化。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "I tend to choose experiences that either surprise me or offer a new perspective.",
       "cn": "我倾向于选择能让我惊喜或带来新视角的体验。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I like watching creative short films in my free time.",
+      "cn": "我喜欢空闲时观看创意短片。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Entertainment can be both relaxing and intellectually stimulating when it introduces unfamiliar perspectives.",
+      "cn": "娱乐引入陌生视角时既能放松也能刺激思考。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Stories and performances can create shared imaginative experiences among people who have never met.",
+      "cn": "故事与表演能在从未见过的人之间创造共享想象体验。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A well-chosen cultural event can be a pleasant informal team activity.",
+      "cn": "精心选择的文化活动可以是愉快的非正式团队活动。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Audience research can distinguish enjoyment from attention and emotional engagement.",
+      "cn": "观众研究可区分享乐、注意力与情绪投入。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Play and imagination have significance beyond their usefulness to work.",
+      "cn": "玩乐与想象的意义超越对工作的实用性。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How do you choose entertainment?"
+      "en": "How do you choose entertainment?",
+      "cn": "你如何选择娱乐活动？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Recommend an activity for colleagues with different tastes.",
+      "cn": "为不同品味的同事推荐活动。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How might researchers measure audience engagement?",
+      "cn": "研究者如何衡量观众投入？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why do people seek fictional experiences?",
+      "cn": "人们为何寻求虚构体验？"
     }
   ]
 }

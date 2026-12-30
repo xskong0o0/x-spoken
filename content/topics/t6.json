@@ -17,11 +17,47 @@
       "en": "emotional awareness",
       "cn": "情绪觉察",
       "priority": "core"
+    },
+    {
+      "en": "feel at ease",
+      "cn": "感到自在",
+      "priority": "core"
+    },
+    {
+      "en": "deal with stress",
+      "cn": "应对压力",
+      "priority": "core"
+    },
+    {
+      "en": "express feelings",
+      "cn": "表达感受",
+      "priority": "core"
+    },
+    {
+      "en": "get frustrated",
+      "cn": "感到挫败",
+      "priority": "core"
+    },
+    {
+      "en": "feel overwhelmed",
+      "cn": "不知所措",
+      "priority": "essential"
+    },
+    {
+      "en": "calm down",
+      "cn": "冷静",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Emotions provide information about needs, relationships and perceived events. Naming a feeling can support reflection, but feelings alone do not establish facts about other people.",
+      "cn": "情绪提供关于需求、关系与感知事件的信息。识别感受有助于反思，但感受本身不能证明关于他人的事实。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "I find it helpful to name what I feel before deciding how to respond.",
       "cn": "在决定如何回应之前，我觉得先识别自己的情绪很有帮助。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I feel much better after taking a quiet break.",
+      "cn": "安静休息后我感觉好多了。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Emotions can signal what matters to us, but it is helpful to separate the feeling from our interpretation of the situation.",
+      "cn": "情绪可以提示我们重视什么，但将感受与对情境的解释分开有帮助。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Emotional awareness can create a space between immediate experience and deliberate action.",
+      "cn": "情绪觉察可以在即时体验与深思熟虑的行动之间创造空间。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "When I feel frustrated at work, I try to identify the problem before responding.",
+      "cn": "工作中感到挫败时，我会先识别问题再回应。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Self-reported emotions provide valuable subjective evidence, although they are not direct measurements of external events.",
+      "cn": "自述情绪提供有价值的主观证据，但不是对外部事件的直接测量。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Emotions are not simply obstacles to reason; they can reveal the values that make reasoning meaningful.",
+      "cn": "情绪并非单纯理性的障碍，还可揭示使推理有意义的价值。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How do you deal with conflicting emotions?"
+      "en": "How do you deal with conflicting emotions?",
+      "cn": "你如何应对矛盾情绪？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How do you respond to frustration during a project?",
+      "cn": "项目中遇到挫败时如何回应？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What are the limitations of measuring emotions through questionnaires?",
+      "cn": "问卷衡量情绪有什么局限？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "How do emotion and reason influence each other?",
+      "cn": "情绪与理性如何相互影响？"
     }
   ]
 }

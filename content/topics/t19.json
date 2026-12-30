@@ -17,11 +17,67 @@
       "en": "impulse purchase",
       "cn": "冲动购买",
       "priority": "core"
+    },
+    {
+      "en": "compare prices",
+      "cn": "比价",
+      "priority": "core"
+    },
+    {
+      "en": "good value for money",
+      "cn": "性价比高",
+      "priority": "core"
+    },
+    {
+      "en": "shop around",
+      "cn": "货比三家",
+      "priority": "core"
+    },
+    {
+      "en": "return an item",
+      "cn": "退货",
+      "priority": "core"
+    },
+    {
+      "en": "on sale",
+      "cn": "促销",
+      "priority": "essential"
+    },
+    {
+      "en": "make a purchase",
+      "cn": "购买",
+      "priority": "essential"
+    },
+    {
+      "en": "receipt",
+      "cn": "收据",
+      "priority": "essential"
+    },
+    {
+      "en": "be worth the price",
+      "cn": "值得这个价格",
+      "priority": "core"
+    },
+    {
+      "en": "make an informed decision",
+      "cn": "作出知情决定",
+      "priority": "core"
+    },
+    {
+      "en": "avoid impulse buying",
+      "cn": "避免冲动消费",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Shopping choices involve price, expected utility and quality. Discounts can change perceived value without changing the product itself.",
+      "cn": "购物选择涉及价格、预期效用和质量。折扣能改变感知价值但不改变产品本身。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +86,111 @@
       "en": "I usually compare alternatives before deciding whether something is worth buying.",
       "cn": "我通常比较选项后再决定是否值得购买。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I compare prices before buying something expensive.",
+      "cn": "买贵重商品前我会比价。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A good purchase meets a real need at a reasonable total cost.",
+      "cn": "好的购买以合理总成本满足实际需求。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Consumer choices reveal the difference between perceived desire and durable value.",
+      "cn": "消费选择揭示感知欲望与持久价值的差别。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would assess suppliers against reliability and total cost.",
+      "cn": "我会根据可靠性与总成本评估供应商。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Purchasing behaviour can be influenced by framing and available alternatives.",
+      "cn": "购买行为会受到框架与可用替代品的影响。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Having more choices does not necessarily mean making better decisions.",
+      "cn": "选择更多不一定意味着决策更好。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "I'll check the price and reviews before ordering.",
+      "cn": "下单前我会查看价格和评价。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Procurement decisions should account for lifecycle value, because immediate cost may obscure long-term operational consequences.",
+      "cn": "采购决策应考虑生命周期价值，因为即时成本可能掩盖长期运营后果。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "We want to understand what influences shoppers' decisions.",
+      "cn": "我们想了解什么影响购物者决策。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Consumer behaviour models should distinguish stable preferences from choices shaped by contextual framing and constraints.",
+      "cn": "消费行为模型应区分稳定偏好与受语境框架和约束塑造的选择。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "Buying something and getting real value aren't always the same thing.",
+      "cn": "购买某物与获得真实价值并不总是一回事。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "The meaning of value depends partly on how a purchase serves enduring needs rather than temporary desires.",
+      "cn": "价值的意义部分取决于购买如何服务持久需求而非短暂欲望。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Before buying something, I ask whether it will solve an actual need. If I expect to use it regularly, I compare reliability, quality and total cost rather than simply choosing the cheapest item. A discounted product may be a poor purchase if it is unnecessary. My goal is to buy fewer things that offer lasting value.",
+      "cn": "买东西前，我问它是否解决实际需求。如果预期经常使用，我比较可靠性、质量和总成本，而非仅选择最便宜的商品。折扣商品如果不必要也可能是不好的购买。我的目标是少买、买有持久价值的物品。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +198,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How do you decide what to buy?"
+      "en": "How do you decide what to buy?",
+      "cn": "你如何决定购买什么？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Explain why you would choose one supplier over another.",
+      "cn": "解释你为何选择某个供应商。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How do promotions affect purchasing behaviour?",
+      "cn": "促销如何影响购买行为？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What makes a purchase worthwhile?",
+      "cn": "什么让购买值得？"
     }
   ]
 }

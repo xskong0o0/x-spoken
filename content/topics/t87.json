@@ -17,11 +17,47 @@
       "en": "environmental impact",
       "cn": "环境影响",
       "priority": "core"
+    },
+    {
+      "en": "protect the environment",
+      "cn": "保护环境",
+      "priority": "core"
+    },
+    {
+      "en": "reduce pollution",
+      "cn": "减少污染",
+      "priority": "core"
+    },
+    {
+      "en": "preserve habitats",
+      "cn": "保护栖息地",
+      "priority": "core"
+    },
+    {
+      "en": "conserve resources",
+      "cn": "节约资源",
+      "priority": "core"
+    },
+    {
+      "en": "restore ecosystems",
+      "cn": "恢复生态系统",
+      "priority": "essential"
+    },
+    {
+      "en": "collective action",
+      "cn": "集体行动",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Environmental protection addresses harms to air, water, land and living systems. Effective approaches consider both causes and the incentives that sustain harmful practices.",
+      "cn": "环境保护应对空气、水、土地与生命系统损害。有效方法考虑原因及维持有害行为的激励。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "Effective solutions make sustainable choices easier rather than relying entirely on individual effort.",
       "cn": "有效方案让可持续选择更容易，而不是完全依赖个人努力。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I try to reduce unnecessary waste in everyday life.",
+      "cn": "我尽量减少日常不必要浪费。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Environmental solutions are more effective when individual choices are supported by infrastructure and coordinated action.",
+      "cn": "个体选择得到基础设施与协同行动支持时，环境方案更有效。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Environmental responsibility concerns the conditions of life that extend beyond immediate individual interests.",
+      "cn": "环境责任涉及超越即时个人利益的生存条件。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would assess a project's environmental impacts before choosing a design.",
+      "cn": "选择设计前我会评估项目环境影响。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Comparing environmental interventions requires defining boundaries and measurable outcomes.",
+      "cn": "比较环境干预需要定义边界和可衡量结果。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "The environment is not separate from society; it is a condition of social existence.",
+      "cn": "环境并非独立于社会，而是社会存在的条件。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How can environmental protection be made practical?"
+      "en": "How can environmental protection be made practical?",
+      "cn": "如何让环境保护具有可操作性？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How could an organisation reduce avoidable environmental impacts?",
+      "cn": "组织如何减少可避免环境影响？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can ecological restoration be evaluated?",
+      "cn": "如何评估生态恢复？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What obligations do we have towards future environments?",
+      "cn": "我们对未来环境有什么义务？"
     }
   ]
 }

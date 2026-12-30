@@ -17,11 +17,42 @@
       "en": "water quality",
       "cn": "水质",
       "priority": "core"
+    },
+    {
+      "en": "fresh water",
+      "cn": "淡水",
+      "priority": "core"
+    },
+    {
+      "en": "water supply",
+      "cn": "供水",
+      "priority": "core"
+    },
+    {
+      "en": "natural resources",
+      "cn": "自然资源",
+      "priority": "essential"
+    },
+    {
+      "en": "water treatment",
+      "cn": "水处理",
+      "priority": "essential"
+    },
+    {
+      "en": "access to clean water",
+      "cn": "获取洁净水",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Water supports ecosystems, households and production. Availability depends on natural conditions and infrastructure for storage, distribution and treatment.",
+      "cn": "水支持生态、家庭和生产。供应取决于自然条件与储存、配送和处理基础设施。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +61,54 @@
       "en": "Water management requires both reliable infrastructure and responsible use.",
       "cn": "水资源管理需要可靠的基础设施和负责任的使用。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Clean water is essential in everyday life.",
+      "cn": "洁净水在日常生活中必不可少。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Water management needs to balance competing uses while protecting quality and supply.",
+      "cn": "水管理需要平衡竞争性用途，同时保护质量和供应。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Water demonstrates how basic resources can connect individual wellbeing with collective infrastructure.",
+      "cn": "水展示基本资源如何连接个体福祉与集体基础设施。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A facility should monitor water use and identify avoidable losses.",
+      "cn": "设施应监测用水并识别可避免损耗。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Water research can examine availability, quality and distribution separately.",
+      "cn": "水研究可分别考察供应、质量与分配。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Access to essential resources raises fundamental questions of justice.",
+      "cn": "基本资源的获取引发公平的根本问题。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +116,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How should communities value water?"
+      "en": "How should communities value water?",
+      "cn": "社区应如何重视水资源？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How could an organisation reduce avoidable water use?",
+      "cn": "组织如何减少可避免用水？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can water availability be assessed?",
+      "cn": "如何评估水供应？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Who should decide how shared resources are allocated?",
+      "cn": "谁应决定如何分配共享资源？"
     }
   ]
 }

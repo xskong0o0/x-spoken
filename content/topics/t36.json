@@ -17,11 +17,47 @@
       "en": "work-life balance",
       "cn": "工作生活平衡",
       "priority": "core"
+    },
+    {
+      "en": "mental wellbeing",
+      "cn": "心理福祉",
+      "priority": "core"
+    },
+    {
+      "en": "feel under pressure",
+      "cn": "感到压力",
+      "priority": "core"
+    },
+    {
+      "en": "talk things through",
+      "cn": "把事情谈清楚",
+      "priority": "core"
+    },
+    {
+      "en": "seek support",
+      "cn": "寻求支持",
+      "priority": "core"
+    },
+    {
+      "en": "set boundaries",
+      "cn": "设定边界",
+      "priority": "essential"
+    },
+    {
+      "en": "cope with change",
+      "cn": "应对变化",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Wellbeing includes how people feel, function and experience relationships. Personal circumstances and social environments can both shape it.",
+      "cn": "福祉包括感受、日常功能与关系体验。个人情况和社会环境均可塑造它。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "For me, quiet surroundings make it easier to concentrate and unwind.",
       "cn": "对我而言，安静的环境让我更容易专注和放松。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I value quiet time and supportive relationships.",
+      "cn": "我重视安静时间和支持性关系。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Wellbeing is influenced by the interaction between individual experiences and surrounding conditions.",
+      "cn": "福祉受到个体经历与周围条件相互作用的影响。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "A person's worth is not determined by the absence of struggle or the ability to remain productive.",
+      "cn": "一个人的价值不由是否经历困难或能否保持生产力决定。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A supportive workplace encourages people to communicate concerns without judgement.",
+      "cn": "支持性职场鼓励人们无须担心被评判地沟通顾虑。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Wellbeing research should distinguish subjective experience from externally observable indicators.",
+      "cn": "福祉研究应区分主观体验与外部可观察指标。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Recognising vulnerability is compatible with respecting human agency.",
+      "cn": "认识脆弱性与尊重人的自主性并不冲突。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What environments help people feel at ease?"
+      "en": "What environments help people feel at ease?",
+      "cn": "什么环境帮助人们感到自在？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "What makes a workplace supportive?",
+      "cn": "什么让职场具有支持性？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can wellbeing be assessed without reducing it to one number?",
+      "cn": "如何评估福祉而不将其简化为单一数字？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What does it mean to live well?",
+      "cn": "过得好意味着什么？"
     }
   ]
 }

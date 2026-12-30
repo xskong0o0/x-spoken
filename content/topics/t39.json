@@ -17,11 +17,47 @@
       "en": "empathy",
       "cn": "同理心",
       "priority": "core"
+    },
+    {
+      "en": "care for",
+      "cn": "照护",
+      "priority": "core"
+    },
+    {
+      "en": "support needs",
+      "cn": "支持需求",
+      "priority": "core"
+    },
+    {
+      "en": "daily assistance",
+      "cn": "日常协助",
+      "priority": "core"
+    },
+    {
+      "en": "respect independence",
+      "cn": "尊重独立性",
+      "priority": "essential"
+    },
+    {
+      "en": "share the workload",
+      "cn": "分担工作量",
+      "priority": "essential"
+    },
+    {
+      "en": "give someone a break",
+      "cn": "让某人休息",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Caregiving combines practical assistance, emotional attention and respect for agency. It can involve family members, professionals and community support.",
+      "cn": "照护结合实际协助、情感关注与对自主性的尊重。可能涉及家人、专业人员和社区支持。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "Caregiving deserves practical support as well as recognition.",
       "cn": "照护不仅值得认可，也需要实际支持。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I try to help in ways that the person actually wants.",
+      "cn": "我尽量以对方真正需要的方式帮助。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Good caregiving balances support with respect for the person's preferences and autonomy.",
+      "cn": "良好照护平衡支持与对个人偏好及自主性的尊重。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Care is relational: it concerns not only what is done for someone but how their agency is recognised.",
+      "cn": "照护是关系性的：不仅关乎为某人做什么，还关乎如何承认其自主性。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A care plan should clarify responsibilities and communicate changing needs.",
+      "cn": "照护计划应明确责任并沟通变化的需求。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Care research can examine how workload and available support interact.",
+      "cn": "照护研究可考察工作量与可用支持如何互动。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Dependency does not diminish a person's dignity.",
+      "cn": "依赖并不削弱人的尊严。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How can societies support caregivers?"
+      "en": "How can societies support caregivers?",
+      "cn": "社会如何支持照护者？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How could work accommodate caregiving responsibilities?",
+      "cn": "工作如何便利照护责任？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What makes caregiving experiences different?",
+      "cn": "什么令照护体验不同？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "How can care and independence coexist?",
+      "cn": "照护与独立如何共存？"
     }
   ]
 }

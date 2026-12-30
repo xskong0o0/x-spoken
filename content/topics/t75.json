@@ -17,11 +17,42 @@
       "en": "brand awareness",
       "cn": "品牌认知",
       "priority": "core"
+    },
+    {
+      "en": "advertising campaign",
+      "cn": "广告活动",
+      "priority": "core"
+    },
+    {
+      "en": "target audience",
+      "cn": "目标受众",
+      "priority": "core"
+    },
+    {
+      "en": "product claim",
+      "cn": "产品主张",
+      "priority": "essential"
+    },
+    {
+      "en": "consumer trust",
+      "cn": "消费者信任",
+      "priority": "essential"
+    },
+    {
+      "en": "misleading advertisement",
+      "cn": "误导性广告",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Advertising communicates selected benefits to encourage attention or action. Claims can differ in evidential strength, and audiences may interpret them differently.",
+      "cn": "广告传达选定利益以鼓励关注或行动。主张证据强度不同，受众解释也可能不同。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +61,54 @@
       "en": "An advertisement is often effective when it connects a product with an existing need or aspiration.",
       "cn": "当广告将产品与现有需求或愿望联系时，它往往有效。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I prefer adverts that tell me something useful about a product.",
+      "cn": "我喜欢告诉我产品有用信息的广告。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Effective advertising communicates relevant benefits without making misleading claims.",
+      "cn": "有效广告传达相关利益而不作误导性主张。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Advertising reflects the interaction between commercial incentives and the construction of desire.",
+      "cn": "广告反映商业激励与欲望构建之间的互动。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would define the audience and value proposition before planning a campaign.",
+      "cn": "策划活动前我会定义受众和价值主张。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Advertising research can examine attention, recall and actual behaviour separately.",
+      "cn": "广告研究可分别考察注意、回忆与实际行为。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Persuasion becomes ethically problematic when it undermines informed judgement.",
+      "cn": "当说服损害知情判断时，便产生伦理问题。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +116,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes advertising persuasive?"
+      "en": "What makes advertising persuasive?",
+      "cn": "什么使广告具有说服力？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Pitch a truthful message for an original product.",
+      "cn": "为原创产品提出真实宣传信息。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How could campaign effectiveness be measured?",
+      "cn": "如何衡量广告活动效果？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Where is the boundary between persuasion and manipulation?",
+      "cn": "说服与操纵的边界在哪里？"
     }
   ]
 }

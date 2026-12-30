@@ -17,11 +17,62 @@
       "en": "iterate on a solution",
       "cn": "迭代方案",
       "priority": "core"
+    },
+    {
+      "en": "identify root causes",
+      "cn": "识别根因",
+      "priority": "core"
+    },
+    {
+      "en": "weigh trade-offs",
+      "cn": "权衡取舍",
+      "priority": "core"
+    },
+    {
+      "en": "explore alternatives",
+      "cn": "探索替代方案",
+      "priority": "core"
+    },
+    {
+      "en": "test a solution",
+      "cn": "测试方案",
+      "priority": "essential"
+    },
+    {
+      "en": "define constraints",
+      "cn": "定义约束",
+      "priority": "essential"
+    },
+    {
+      "en": "iterate on feedback",
+      "cn": "根据反馈迭代",
+      "priority": "essential"
+    },
+    {
+      "en": "define success criteria",
+      "cn": "定义成功标准",
+      "priority": "core"
+    },
+    {
+      "en": "map dependencies",
+      "cn": "描绘依赖关系",
+      "priority": "core"
+    },
+    {
+      "en": "validate the riskiest assumption",
+      "cn": "验证风险最大的假设",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Problem solving starts by defining the desired state and constraints. Different approaches may optimise different objectives, so evaluation criteria matter.",
+      "cn": "解决问题始于定义目标状态与约束。不同方法可能优化不同目标，因此评估标准重要。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +81,111 @@
       "en": "I first identify the constraints, then separate what I know from what I need to discover.",
       "cn": "我先识别约束，再区分已知信息与需要探索的内容。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I start by making sure I understand the problem.",
+      "cn": "我先确保自己理解问题。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Effective problem solving separates the problem definition from possible solutions and evaluates trade-offs explicitly.",
+      "cn": "有效解决问题将问题定义和候选方案分开，并明确评估取舍。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "A solution is only meaningful relative to the objectives, constraints and assumptions through which the problem is defined.",
+      "cn": "解决方案只有相对于定义问题的目标、约束和假设才有意义。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I decompose complex problems into manageable components and validate key assumptions early.",
+      "cn": "我将复杂问题分解为可管理部分，并尽早验证关键假设。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "A rigorous evaluation compares alternatives using consistent criteria and reports limitations.",
+      "cn": "严谨评估使用一致标准比较替代方案并报告局限。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Choosing which problem to solve can be as important as finding its solution.",
+      "cn": "选择解决什么问题可能与找到解决方案同等重要。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "Let's break this problem into smaller parts.",
+      "cn": "我们将问题分解成更小部分。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Complex problem solving benefits from maintaining a coherent systems-level objective while allowing component-level decisions to be evaluated independently.",
+      "cn": "复杂问题解决受益于保持连贯系统级目标，同时允许独立评估组件级决策。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "Our method compares solutions using the same evaluation criteria.",
+      "cn": "我们的方法用相同标准比较方案。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "A rigorous problem formulation requires making assumptions, objective functions and boundary conditions explicit before comparing candidate solutions.",
+      "cn": "严谨问题表述要求在比较候选方案前明确假设、目标函数及边界条件。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "Sometimes we need to rethink the problem before solving it.",
+      "cn": "有时解决前需要重新思考问题。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "Reframing a problem can reveal opportunities that remain invisible when the initial formulation is treated as fixed.",
+      "cn": "重新表述问题可揭示初始表述被视为固定时不可见的机会。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "When approaching a complex problem, I start by defining what a successful outcome would look like. Then I identify known information, uncertainties, constraints and possible dependencies. This helps me divide the problem without losing sight of the whole system. Rather than committing to the first solution, I compare alternatives and test the assumptions that could have the greatest impact.",
+      "cn": "应对复杂问题时，我先定义成功结果会是什么样。然后识别已知信息、不确定性、约束和可能依赖。这让我在不失整体系统视角的情况下分解问题。我不立即承诺第一个方案，而是比较替代方案并检验可能影响最大的假设。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +193,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How do you approach a complex problem?"
+      "en": "How do you approach a complex problem?",
+      "cn": "你如何应对复杂问题？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Explain how you responded to an unexpected technical issue.",
+      "cn": "解释你如何应对意外技术问题。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How would you compare two problem-solving methods?",
+      "cn": "如何比较两种问题解决方法？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Can a problem have more than one equally valid solution?",
+      "cn": "问题能否有多个同等有效的解？"
     }
   ]
 }

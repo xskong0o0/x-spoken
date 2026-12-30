@@ -17,11 +17,67 @@
       "en": "common ground",
       "cn": "共同点",
       "priority": "core"
+    },
+    {
+      "en": "nice to meet you",
+      "cn": "很高兴见到你",
+      "priority": "core"
+    },
+    {
+      "en": "be based in",
+      "cn": "常驻于",
+      "priority": "core"
+    },
+    {
+      "en": "originally from",
+      "cn": "来自",
+      "priority": "core"
+    },
+    {
+      "en": "work in",
+      "cn": "从事",
+      "priority": "core"
+    },
+    {
+      "en": "be interested in",
+      "cn": "对…感兴趣",
+      "priority": "essential"
+    },
+    {
+      "en": "get to know",
+      "cn": "认识",
+      "priority": "essential"
+    },
+    {
+      "en": "keep it brief",
+      "cn": "简短介绍",
+      "priority": "essential"
+    },
+    {
+      "en": "Would you like to hear more about my current work?",
+      "cn": "你想了解更多我目前的工作吗？",
+      "priority": "core"
+    },
+    {
+      "en": "I’m particularly interested in how these ideas connect.",
+      "cn": "我特别想了解这些思想如何联系。",
+      "priority": "core"
+    },
+    {
+      "en": "It’s great to meet someone with a similar interest.",
+      "cn": "很高兴见到有相似兴趣的人。",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Introductions establish a shared context. A brief introduction can mention your name, role and one relevant interest; the setting determines how much detail is appropriate.",
+      "cn": "自我介绍建立共同语境。简短介绍可提及姓名、身份和一个相关兴趣，具体细节取决于场合。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +86,111 @@
       "en": "I tend to start with what I do, then mention something I enjoy.",
       "cn": "我通常先介绍职业，再谈一项兴趣。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I’m originally from China, and I’m currently studying in Ireland.",
+      "cn": "我来自中国，目前在爱尔兰学习。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "I usually tailor my introduction to the situation, starting with what is relevant to the person I am talking to.",
+      "cn": "我通常根据情境调整介绍，从与对方相关的信息说起。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "A thoughtful introduction is an act of selection: it presents the aspects of an identity that can create a meaningful connection.",
+      "cn": "有思想的自我介绍是一种选择：呈现能够建立有意义联系的身份特征。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "My background is in software engineering, and I’m now focusing on AI research.",
+      "cn": "我的背景是软件工程，现在专注于人工智能科研。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "My research interests centre on how intelligent systems learn and adapt across contexts.",
+      "cn": "我的研究兴趣集中在智能系统如何跨情境学习和适应。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "An identity is more complex than any short description of it; introductions necessarily simplify who we are.",
+      "cn": "身份比任何简短描述都更复杂，自我介绍必然简化我们的身份。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "I recently joined this team and I'm looking forward to working with you.",
+      "cn": "我最近加入团队，期待与你们合作。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "A professional introduction should reveal relevant capabilities while leaving room for genuine dialogue.",
+      "cn": "职业自我介绍应揭示相关能力，同时留有真正对话的空间。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "I'm working on machine learning, especially how models adapt to new tasks.",
+      "cn": "我研究机器学习，尤其模型如何适应新任务。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "An academic introduction situates a researcher within a landscape of questions rather than merely listing credentials.",
+      "cn": "学术介绍将研究者定位在问题的图景中，而非仅列资历。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "I like learning about ideas from different fields.",
+      "cn": "我喜欢了解不同领域的思想。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "The way we introduce ourselves reflects which aspects of identity we consider relevant in a particular conversation.",
+      "cn": "介绍自己的方式反映我们认为哪些身份特征与具体对话相关。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "When I introduce myself, I normally start with the aspect of my background that is relevant to the conversation. For example, at a research event I might talk about my engineering experience and explain what I am studying now. If the conversation is informal, I would rather mention a shared interest. I think a good introduction should make the next question easier to ask.",
+      "cn": "自我介绍时，我通常从与对话相关的背景说起。例如在科研活动中，我可能谈工程经历和目前研究内容。如果谈话非正式，我宁愿提到共同兴趣。我认为好的介绍应让对方更容易提出下一个问题。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +198,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How would you introduce yourself to someone you just met?"
+      "en": "How would you introduce yourself to someone you just met?",
+      "cn": "你如何向刚认识的人介绍自己？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Introduce yourself to a new colleague in thirty seconds.",
+      "cn": "用三十秒向新同事介绍自己。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "Introduce your research interests to a new academic contact.",
+      "cn": "向新认识的学术同行介绍研究兴趣。"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Which aspects of your identity matter most to you, and why?",
+      "cn": "身份的哪些方面对你最重要，为什么？"
     }
   ]
 }

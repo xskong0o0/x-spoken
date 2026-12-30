@@ -17,11 +17,42 @@
       "en": "attention to detail",
       "cn": "注重细节",
       "priority": "core"
+    },
+    {
+      "en": "make by hand",
+      "cn": "手工制作",
+      "priority": "core"
+    },
+    {
+      "en": "fold paper",
+      "cn": "折纸",
+      "priority": "core"
+    },
+    {
+      "en": "cut out a shape",
+      "cn": "剪出形状",
+      "priority": "core"
+    },
+    {
+      "en": "work with materials",
+      "cn": "处理材料",
+      "priority": "core"
+    },
+    {
+      "en": "trial and error",
+      "cn": "试错",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Crafts connect material properties, technique and creative intent. Constraints can generate distinctive forms rather than merely limiting design.",
+      "cn": "手工艺连接材料特性、技巧和创意意图。约束可产生独特形式，而不只是限制设计。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +61,54 @@
       "en": "Working with materials turns an abstract idea into something tangible.",
       "cn": "动手处理材料能把抽象想法变成具体事物。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy turning a simple sheet of paper into something new.",
+      "cn": "我享受把一张简单纸变成新东西。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Making things by hand develops an understanding of materials through repeated experimentation.",
+      "cn": "动手制作通过反复试验培养对材料的理解。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Craft makes the relationship between thought and material action directly observable.",
+      "cn": "手工艺使思想与材料行动之间的关系直接可观察。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "Prototyping by hand can expose design assumptions before production.",
+      "cn": "手工原型能在生产前暴露设计假设。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Craft practice can be studied through the interaction of skill, material and feedback.",
+      "cn": "手工实践可通过技能、材料和反馈的互动研究。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Creativity often emerges from working with constraints rather than escaping them.",
+      "cn": "创造力往往源于利用约束而非逃避约束。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +116,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Why is making things by hand satisfying?"
+      "en": "Why is making things by hand satisfying?",
+      "cn": "为什么手工制作令人满足？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Explain how a physical prototype helps a design team.",
+      "cn": "解释物理原型如何帮助设计团队。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How could embodied knowledge be investigated?",
+      "cn": "如何探究具身知识？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why are handmade objects meaningful?",
+      "cn": "手工作品为何有意义？"
     }
   ]
 }

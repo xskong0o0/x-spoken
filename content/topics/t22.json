@@ -17,11 +17,62 @@
       "en": "avoid distractions",
       "cn": "避免干扰",
       "priority": "core"
+    },
+    {
+      "en": "make a schedule",
+      "cn": "制定计划",
+      "priority": "core"
+    },
+    {
+      "en": "set priorities",
+      "cn": "确定优先级",
+      "priority": "core"
+    },
+    {
+      "en": "meet deadlines",
+      "cn": "按时完成",
+      "priority": "core"
+    },
+    {
+      "en": "take a break",
+      "cn": "休息",
+      "priority": "essential"
+    },
+    {
+      "en": "batch similar tasks",
+      "cn": "集中处理类似任务",
+      "priority": "essential"
+    },
+    {
+      "en": "time-consuming",
+      "cn": "耗时",
+      "priority": "essential"
+    },
+    {
+      "en": "block out time",
+      "cn": "划出时间",
+      "priority": "core"
+    },
+    {
+      "en": "deal with interruptions",
+      "cn": "处理干扰",
+      "priority": "core"
+    },
+    {
+      "en": "leave room for uncertainty",
+      "cn": "为不确定性留余地",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Time management involves attention, energy and dependencies as well as clock time. Prioritisation and realistic estimates help prevent overcommitment.",
+      "cn": "时间管理涉及注意力、精力、依赖关系及钟表时间。优先排序和现实估计有助于避免过度承诺。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +81,111 @@
       "en": "I prefer grouping related tasks to reduce the cost of switching between them.",
       "cn": "我喜欢将相关任务集中处理，以减少切换成本。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I plan my day around the most important task.",
+      "cn": "我围绕最重要的任务安排一天。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Effective planning balances urgency, importance and the resources available to complete tasks.",
+      "cn": "有效规划平衡紧迫性、重要性与完成任务可用的资源。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Managing time means deciding what deserves attention, because not every opportunity merits the same investment.",
+      "cn": "管理时间意味着决定什么值得关注，因为并非所有机会都值得同等投入。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I group related tasks to reduce unnecessary context switching.",
+      "cn": "我集中相关任务以减少不必要的上下文切换。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Productivity research should distinguish output from hours spent.",
+      "cn": "生产力研究应区分产出与投入时长。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Time is limited, but its significance depends on how attention is directed.",
+      "cn": "时间有限，但其意义取决于注意力投向何处。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "I'll finish the most urgent task first.",
+      "cn": "我先完成最紧急的任务。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Productivity should be assessed through purposeful outcomes and sustainable effort rather than the visible occupation of time.",
+      "cn": "生产力应通过有目的的成果和可持续努力评估，而非可见的时间占用。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "We're comparing different approaches to task scheduling.",
+      "cn": "我们正在比较不同任务调度方法。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Time-management research must distinguish task duration, attentional demands and the opportunity costs of interrupted work.",
+      "cn": "时间管理研究必须区分任务时长、注意需求和工作中断的机会成本。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "I'm not trying to be busy all the time.",
+      "cn": "我不是想一直忙碌。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "Prioritising meaningful goals sometimes requires deliberately leaving certain opportunities unexplored.",
+      "cn": "优先有意义目标有时需要有意识地不探索某些机会。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "I manage time by grouping related tasks and protecting periods of uninterrupted concentration. If a day includes both deep research and small administrative tasks, I prefer completing the research during a focused block rather than switching continuously between them. I also leave some room for unexpected work. The objective is meaningful progress, not filling every minute.",
+      "cn": "我通过集中相关任务并保护不受干扰的专注时间来管理时间。如果一天包含深入研究和小型行政事务，我更喜欢在专注时段完成研究，而非不断切换。我也为意外工作留出空间。目标是取得有意义的进展，而不是填满每一分钟。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +193,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How can someone manage time better?"
+      "en": "How can someone manage time better?",
+      "cn": "人们如何更好地管理时间？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you manage conflicting deadlines?",
+      "cn": "如何管理冲突的截止日期？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can the effects of task switching be measured?",
+      "cn": "如何衡量任务切换的影响？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Is efficiency always a desirable goal?",
+      "cn": "效率总是值得追求吗？"
     }
   ]
 }

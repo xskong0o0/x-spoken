@@ -17,11 +17,62 @@
       "en": "give feedback",
       "cn": "给反馈",
       "priority": "core"
+    },
+    {
+      "en": "get a point across",
+      "cn": "清楚表达观点",
+      "priority": "core"
+    },
+    {
+      "en": "listen carefully",
+      "cn": "仔细倾听",
+      "priority": "core"
+    },
+    {
+      "en": "ask for clarification",
+      "cn": "请求澄清",
+      "priority": "core"
+    },
+    {
+      "en": "avoid misunderstanding",
+      "cn": "避免误解",
+      "priority": "core"
+    },
+    {
+      "en": "body language",
+      "cn": "肢体语言",
+      "priority": "essential"
+    },
+    {
+      "en": "common ground",
+      "cn": "共同点",
+      "priority": "essential"
+    },
+    {
+      "en": "let me clarify",
+      "cn": "让我澄清一下",
+      "priority": "core"
+    },
+    {
+      "en": "what I mean is",
+      "cn": "我的意思是",
+      "priority": "core"
+    },
+    {
+      "en": "make sure we are on the same page",
+      "cn": "确保理解一致",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Communication involves both intended meaning and interpretation. Shared context, feedback and explicit clarification help reduce ambiguity.",
+      "cn": "沟通包含预期含义和解释。共享语境、反馈和明确澄清有助于减少歧义。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +81,111 @@
       "en": "Instead of assuming what someone means, I prefer to ask a clarifying question.",
       "cn": "相比猜测别人的意思，我更愿意提出澄清问题。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I like people to say what they mean clearly.",
+      "cn": "我喜欢人们清楚表达意思。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Good communication requires both clear expression and active listening, because the meaning received may differ from the meaning intended.",
+      "cn": "良好沟通需要清楚表达和主动倾听，因为接收含义可能不同于预期含义。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Communication is not just the transmission of information; it is the negotiation of shared understanding.",
+      "cn": "沟通不仅是传递信息，也是协商共同理解。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "Before making a decision, I make sure everyone understands the goal and constraints.",
+      "cn": "决策之前，我确保每个人理解目标与约束。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "An analysis of communication should distinguish message content, context and interpretation by the listener.",
+      "cn": "沟通分析应区分信息内容、语境与听者的解释。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Understanding another person involves recognising the assumptions that shape both their expression and our interpretation.",
+      "cn": "理解他人涉及认识影响其表达与我们解释的假设。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "Could you explain what you mean?",
+      "cn": "你能解释你的意思吗？",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Communication in complex organisations requires making implicit assumptions explicit so that coordination is based on shared meaning.",
+      "cn": "复杂组织沟通要求将隐含假设明确化，使协调基于共同含义。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "I'd like to understand how people interpret the same message differently.",
+      "cn": "我想了解人们如何不同地解释同一信息。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "A model of communication must account for the relationship between linguistic signals and the context in which interpretations are constructed.",
+      "cn": "沟通模型必须解释语言信号与诠释构建语境之间的关系。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "Just because we hear the same words doesn't mean we understand the same thing.",
+      "cn": "听到相同的话并不意味着理解相同事物。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "Shared understanding develops through interaction because the meaning of an expression is partly determined by context.",
+      "cn": "共同理解通过互动发展，因为表达含义部分由语境决定。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "I used to think that clear communication was mainly about explaining ideas well. Over time, I realised that understanding the listener's assumptions is just as important. For example, before discussing a complex design, I establish the goal, confirm the meaning of key terms and invite questions. This prevents people from agreeing to the same words while actually understanding them differently.",
+      "cn": "我曾认为清晰沟通主要是解释好思想。后来意识到理解听者假设也同样重要。例如讨论复杂设计前，我建立目标、确认关键词含义并邀请提问。这避免人们同意相同措辞却实际理解不同。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +193,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How can people communicate more effectively?"
+      "en": "How can people communicate more effectively?",
+      "cn": "人们如何更有效沟通？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you clarify an ambiguous requirement in a meeting?",
+      "cn": "如何在会议中澄清模糊需求？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What makes communication difficult to measure?",
+      "cn": "沟通为何难以衡量？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Is mutual understanding possible without shared beliefs?",
+      "cn": "没有共同信念能否相互理解？"
     }
   ]
 }

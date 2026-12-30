@@ -17,11 +17,47 @@
       "en": "scenic beauty",
       "cn": "景观之美",
       "priority": "core"
+    },
+    {
+      "en": "natural landscape",
+      "cn": "自然景观",
+      "priority": "core"
+    },
+    {
+      "en": "mountain range",
+      "cn": "山脉",
+      "priority": "core"
+    },
+    {
+      "en": "open countryside",
+      "cn": "开阔乡村",
+      "priority": "core"
+    },
+    {
+      "en": "observe light",
+      "cn": "观察光线",
+      "priority": "essential"
+    },
+    {
+      "en": "habitat",
+      "cn": "栖息地",
+      "priority": "essential"
+    },
+    {
+      "en": "land use",
+      "cn": "土地利用",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Landscapes reflect interactions between geology, climate, living organisms and human activity. Perception also depends on viewpoint, scale and light.",
+      "cn": "景观反映地质、气候、生物和人类活动的互动。感知也取决于视点、尺度和光线。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "I enjoy landscapes that reveal the relationship between light, land and water.",
       "cn": "我喜欢呈现光线、土地和水之间关系的风景。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy coastal landscapes and changing light.",
+      "cn": "我喜欢海岸景观与变化光线。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A landscape can be appreciated aesthetically while also being understood as a changing environment.",
+      "cn": "景观既可在审美上欣赏，也可被理解为变化环境。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Landscape perception joins physical reality with the selective attention of the observer.",
+      "cn": "景观感知将物理现实与观察者的选择性注意联系起来。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A site plan should respect the characteristics and accessibility of the surrounding landscape.",
+      "cn": "场地规划应尊重周边景观特征和可达性。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Landscape studies can analyse both physical processes and changes in land use.",
+      "cn": "景观研究可分析物理过程与土地利用变化。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Beauty in nature may arise partly from recognising patterns that exceed our own intentions.",
+      "cn": "自然之美可能部分源于认识超越我们意图的模式。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What kind of landscape inspires you?"
+      "en": "What kind of landscape inspires you?",
+      "cn": "什么样的景观启发你？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe a landscape suitable for a public outdoor space.",
+      "cn": "描述适合公共户外空间的景观。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What factors shape landscapes over time?",
+      "cn": "什么因素长期塑造景观？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why do people find some landscapes beautiful?",
+      "cn": "人为何觉得某些景观美？"
     }
   ]
 }

@@ -1,4 +1,4 @@
-# X Spoken — Framework 2.0
+# X Spoken — Knowledge Library 3.0
 
 Think deeply. Speak freely.
 
@@ -6,7 +6,7 @@ An independent English-speaking knowledge and private learning project, designed
 
 ## Run or deploy
 
-- **Standalone preview:** use X_Spoken_Framework_Preview.html, supplied separately. It embeds the public JSON and works without a local server; cloud mode is disabled. Browser audio/clipboard features may still require HTTPS or localhost.
+- **Standalone preview:** use X_Spoken_Knowledge_Preview.html, supplied separately. It embeds the public JSON and works without a local server; cloud mode is disabled. Browser audio/clipboard features may still require HTTPS or localhost.
 - **GitHub Pages:** upload every file and directory of this package to the root of your `x-spoken` repository. Under Settings → Pages, select main / (root). The resulting address should be https://xskong0o0.github.io/x-spoken/.
 - **Local development:** from this directory run `python3 -m http.server 8000`, then open http://localhost:8000. No bundler, installation, or server-side code is required. Directly opening index.html with file:// will not reliably allow JSON fetches; use the standalone preview instead.
 
@@ -14,10 +14,13 @@ An independent English-speaking knowledge and private learning project, designed
 
 - content/catalog.json: 12 domains, 96 stable topic IDs.
 - content/topics/t1.json … t96.json: individual data files, containing vocabulary, knowledge, expression, practice.
-- content/expressions.json: 16 reusable expression patterns with editorial learning priorities.
-- Education (t49) is the complete model lesson: 15 vocabulary/collocations, 4 knowledge sections, 12 distinct depth/context sample combinations plus the original sample, 8 prompts. The other 95 topics are intentionally labelled seed lessons; they are inherited from v1 and are NOT complete textbook chapters. Their original vocabulary, expressions, and prompts are preserved.
-- Priorities Core, Essential, Extended, Specialised are editorial teaching judgements, not measured corpus frequencies.
-- Depth: Everyday, Analytical, Intellectual. Context: Everyday, Professional, Academic, Intellectual. The app does not generate or pretend to have missing combinations. If not authored, it shows a clear empty-state.
+- content/expressions.json: 48 reusable expression patterns with editorial learning priorities.
+- All 96 topics have been expanded: 931 vocabulary/collocation entries, 101 background knowledge sections, 833 expression examples, 388 bilingual speaking prompts, and 23 extended model answers included in the expression count.
+- 23 Core topics provide all 12 Depth × Context combinations and a longer model answer. The other 73 have six independently authored combinations covering all three depths and four contexts. Missing combinations are not fabricated; the control adjusts to an available combination. Education remains the detailed model lesson.
+- Core / Essential / Extended / Specialised are editorial priorities based on general utility, transferability, and the intended learner's needs; these are not corpus-measured frequency rankings.
+- Original v2 topic IDs, vocabulary index positions, expression IDs and prompt IDs remain stable. Existing personal data remains separate. Updated public content makes no change to Firebase rules or authentication.
+- Depth: Everyday, Analytical, Intellectual. Context: Everyday, Professional, Academic, Intellectual.
+- content/stats.json records verified content counts. This release is a substantial original learning library, not a fully comprehensive textbook or a reproduction of IELTS Breaker.
 - To add a topic, create a JSON file under content/topics and append its stable ID, display names, priority, status and relative file path to the catalog. Keep existing IDs and vocabulary order stable. Expression and practice IDs are unique within each topic. No UI change required.
 - Original materials inspired by topic-based learning, not copied from IELTS Breaker.
 
@@ -47,4 +50,4 @@ Firebase references:
 
 ## Test
 
-`node tests/validate.cjs` validates content, seed/model coverage, IDs, 12 Education combinations, private state, guest migration, backup and cloud-adapter boundary (mocked). A real Firebase account and device browser test must be done after deployment.
+`node tests/validate.cjs` validates content, expanded/intensive coverage, IDs, 23 complete depth/context matrices, private state, guest migration, backup and cloud-adapter boundary (mocked). A real Firebase account and device browser test must be done after deployment.

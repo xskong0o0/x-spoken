@@ -17,11 +17,47 @@
       "en": "repair rather than replace",
       "cn": "修理而非更换",
       "priority": "core"
+    },
+    {
+      "en": "buy in bulk",
+      "cn": "批量购买",
+      "priority": "core"
+    },
+    {
+      "en": "repair instead of replace",
+      "cn": "修理而非更换",
+      "priority": "core"
+    },
+    {
+      "en": "compare alternatives",
+      "cn": "比较替代品",
+      "priority": "core"
+    },
+    {
+      "en": "read reviews",
+      "cn": "看评价",
+      "priority": "essential"
+    },
+    {
+      "en": "return policy",
+      "cn": "退货政策",
+      "priority": "essential"
+    },
+    {
+      "en": "informed choice",
+      "cn": "知情选择",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "A product's lifecycle includes purchase, use, maintenance and disposal. Comparing total costs and durability may change which option appears economical.",
+      "cn": "产品生命周期包括购买、使用、维护与处置。比较总成本和耐用性可能改变经济选择。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "I would rather buy something durable than replace a cheap product repeatedly.",
       "cn": "我宁愿买耐用的物品，也不愿反复更换便宜产品。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I prefer buying things that will last.",
+      "cn": "我更喜欢购买耐用商品。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Choosing durable products can reduce replacement costs and waste over time.",
+      "cn": "选择耐用产品可长期减少更换成本与浪费。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "A meaningful consumer choice considers consequences beyond the immediate transaction.",
+      "cn": "有意义的消费选择考虑即时交易之外的后果。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I evaluate long-term maintenance costs before recommending a purchase.",
+      "cn": "推荐采购前我会评估长期维护成本。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Product comparisons should state their assumptions about use and lifespan.",
+      "cn": "产品比较应说明使用与寿命假设。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Convenience should be weighed against the costs transferred to others or future generations.",
+      "cn": "便利应与转嫁给他人或后代的成本权衡。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How can consumers make better choices?"
+      "en": "How can consumers make better choices?",
+      "cn": "消费者如何做出更好的选择？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Choose between two products with different lifespans.",
+      "cn": "在两个寿命不同的产品间选择。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can lifecycle costs be compared?",
+      "cn": "如何比较生命周期成本？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What responsibility accompanies consumption?",
+      "cn": "消费伴随什么责任？"
     }
   ]
 }

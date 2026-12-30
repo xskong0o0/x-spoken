@@ -17,11 +17,47 @@
       "en": "ecosystem",
       "cn": "生态系统",
       "priority": "core"
+    },
+    {
+      "en": "grow from seed",
+      "cn": "从种子种植",
+      "priority": "core"
+    },
+    {
+      "en": "natural vegetation",
+      "cn": "自然植被",
+      "priority": "core"
+    },
+    {
+      "en": "plant species",
+      "cn": "植物物种",
+      "priority": "core"
+    },
+    {
+      "en": "soil conditions",
+      "cn": "土壤条件",
+      "priority": "essential"
+    },
+    {
+      "en": "photosynthesis",
+      "cn": "光合作用",
+      "priority": "essential"
+    },
+    {
+      "en": "green space",
+      "cn": "绿地",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Plants interact with light, water, soil and other organisms. Growth patterns depend on species and environmental conditions.",
+      "cn": "植物与光、水、土壤和其他生物互动。生长模式取决于物种和环境条件。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "Green spaces connect people with natural processes in everyday life.",
       "cn": "绿地让人们在日常生活中接触自然过程。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I like watching plants grow over time.",
+      "cn": "我喜欢观察植物随时间生长。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Plants illustrate how small changes in environmental conditions can affect living systems.",
+      "cn": "植物说明环境条件的小变化如何影响生命系统。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "The growth of plants makes visible the dependence of life on ongoing exchanges with its environment.",
+      "cn": "植物生长让生命对与环境持续交换的依赖变得可见。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A landscape plan should consider suitable species and maintenance requirements.",
+      "cn": "景观方案应考虑合适物种与维护要求。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "A plant-growth experiment can vary one factor while controlling others.",
+      "cn": "植物生长实验可改变一个因素同时控制其他因素。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Growth is a process shaped by both internal capacities and external conditions.",
+      "cn": "成长是由内在能力与外部条件共同塑造的过程。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Why are green spaces important?"
+      "en": "Why are green spaces important?",
+      "cn": "绿地为什么重要？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Discuss suitable greenery for a shared workspace.",
+      "cn": "讨论共享工作空间适合的绿植。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How could a researcher test the effect of light on growth?",
+      "cn": "研究者如何测试光线对生长的影响？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What does nature teach us about adaptation?",
+      "cn": "自然教会我们什么关于适应的知识？"
     }
   ]
 }

@@ -17,11 +17,52 @@
       "en": "personal best",
       "cn": "个人最佳",
       "priority": "core"
+    },
+    {
+      "en": "team sport",
+      "cn": "团队运动",
+      "priority": "core"
+    },
+    {
+      "en": "individual sport",
+      "cn": "个人运动",
+      "priority": "core"
+    },
+    {
+      "en": "play fairly",
+      "cn": "公平竞赛",
+      "priority": "core"
+    },
+    {
+      "en": "practice regularly",
+      "cn": "规律练习",
+      "priority": "core"
+    },
+    {
+      "en": "improve performance",
+      "cn": "提高表现",
+      "priority": "essential"
+    },
+    {
+      "en": "spectator sport",
+      "cn": "观赏性运动",
+      "priority": "essential"
+    },
+    {
+      "en": "competitive spirit",
+      "cn": "竞争精神",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Sport combines physical activity, rules and social participation. Different sports emphasise different abilities and forms of competition.",
+      "cn": "体育结合身体活动、规则与社会参与。不同运动强调不同能力和竞争形式。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "Sport can teach people to handle setbacks and cooperate under pressure.",
       "cn": "体育可以教人应对挫折并在压力下合作。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy sports that are fun to play with friends.",
+      "cn": "我喜欢和朋友一起玩的有趣运动。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Sport can develop coordination and cooperation while offering an opportunity for enjoyment.",
+      "cn": "体育可发展协调与合作，同时提供享乐机会。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Rules transform rivalry into a structured activity in which achievement can be recognised.",
+      "cn": "规则将竞争转化为成就可以被认可的结构化活动。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "Team sports offer examples of role coordination and shared goals.",
+      "cn": "团队运动提供角色协调和共同目标的实例。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Sport research should account for training conditions and participant differences.",
+      "cn": "体育研究应考虑训练条件和参与者差异。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Fair competition requires more than identical rules when opportunities differ.",
+      "cn": "机会不同时，公平竞争需要的不只是相同规则。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What can people learn through sport?"
+      "en": "What can people learn through sport?",
+      "cn": "人们能从体育学到什么？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "What can teams learn from sport?",
+      "cn": "团队能从体育学到什么？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How could performance be compared fairly?",
+      "cn": "如何公平比较表现？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why do people value competition?",
+      "cn": "人们为何重视竞争？"
     }
   ]
 }

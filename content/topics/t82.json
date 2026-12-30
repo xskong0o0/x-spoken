@@ -17,11 +17,47 @@
       "en": "greenhouse gases",
       "cn": "温室气体",
       "priority": "core"
+    },
+    {
+      "en": "climate patterns",
+      "cn": "气候模式",
+      "priority": "core"
+    },
+    {
+      "en": "long-term trends",
+      "cn": "长期趋势",
+      "priority": "core"
+    },
+    {
+      "en": "adapt to change",
+      "cn": "适应变化",
+      "priority": "core"
+    },
+    {
+      "en": "climate mitigation",
+      "cn": "气候减缓",
+      "priority": "essential"
+    },
+    {
+      "en": "extreme weather",
+      "cn": "极端天气",
+      "priority": "essential"
+    },
+    {
+      "en": "environmental resilience",
+      "cn": "环境韧性",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Climate concerns patterns of weather over long periods. Climate change can be investigated through observations, physical explanations and comparisons across time.",
+      "cn": "气候涉及长时间的天气模式。气候变化可通过观察、物理解释和跨时间比较研究。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "Weather describes short-term conditions, whereas climate concerns patterns over long periods.",
       "cn": "天气描述短期状况，而气候涉及长期模式。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Climate is about long-term conditions, not just today's weather.",
+      "cn": "气候涉及长期状况，而不只是今天的天气。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Understanding climate requires distinguishing individual weather events from long-term patterns and changes.",
+      "cn": "理解气候需要区分单次天气事件与长期模式和变化。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Climate change illustrates why decisions must account for delayed consequences and collective effects.",
+      "cn": "气候变化说明决策为何必须考虑延迟后果与集体影响。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would consider climate-related disruption when assessing long-term infrastructure needs.",
+      "cn": "评估长期基础设施需求时我会考虑气候相关干扰。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Climate research distinguishes observed trends from model projections and their uncertainties.",
+      "cn": "气候研究区分观察趋势与模型预测及其不确定性。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Climate responsibility raises questions about how present decisions shape the options available to future generations.",
+      "cn": "气候责任引发当前决策如何塑造后代可用选项的问题。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Why is it important to distinguish climate from weather?"
+      "en": "Why is it important to distinguish climate from weather?",
+      "cn": "区分气候与天气为何重要？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "What climate-related factors matter for long-term planning?",
+      "cn": "长期规划中哪些气候因素重要？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "Why do researchers use long-term records to study climate?",
+      "cn": "研究者为何用长期记录研究气候？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "How should responsibility extend across generations?",
+      "cn": "责任应如何跨代延伸？"
     }
   ]
 }

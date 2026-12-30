@@ -17,11 +17,67 @@
       "en": "dietary preference",
       "cn": "饮食偏好",
       "priority": "core"
+    },
+    {
+      "en": "book a table",
+      "cn": "订桌",
+      "priority": "core"
+    },
+    {
+      "en": "order a meal",
+      "cn": "点餐",
+      "priority": "core"
+    },
+    {
+      "en": "ask for the bill",
+      "cn": "要账单",
+      "priority": "core"
+    },
+    {
+      "en": "split the bill",
+      "cn": "分摊账单",
+      "priority": "core"
+    },
+    {
+      "en": "dietary requirements",
+      "cn": "饮食要求",
+      "priority": "essential"
+    },
+    {
+      "en": "recommend a dish",
+      "cn": "推荐菜品",
+      "priority": "essential"
+    },
+    {
+      "en": "customer service",
+      "cn": "客户服务",
+      "priority": "essential"
+    },
+    {
+      "en": "Could we have a table for two?",
+      "cn": "能给我们一张两人桌吗？",
+      "priority": "core"
+    },
+    {
+      "en": "What would you recommend?",
+      "cn": "你推荐什么？",
+      "priority": "core"
+    },
+    {
+      "en": "Could we have the bill, please?",
+      "cn": "请给我们账单好吗？",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Dining out is both a service and a social experience. A restaurant must coordinate food quality, timely service and differing guest preferences.",
+      "cn": "外出就餐既是服务也是社交体验。餐厅需协调食物质量、及时服务及不同顾客偏好。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +86,111 @@
       "en": "The atmosphere and service matter almost as much as the food itself.",
       "cn": "氛围和服务几乎与食物本身一样重要。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Could you recommend a dish for me?",
+      "cn": "你能给我推荐一道菜吗？",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A good restaurant experience depends on consistent food quality and attentive service.",
+      "cn": "良好的餐厅体验依赖稳定的菜品质量和周到服务。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Sharing a meal can create a conversational space beyond the practical need for food.",
+      "cn": "共同吃饭能够创造超越实际进食需求的交流空间。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would choose a venue that accommodates the team's dietary requirements.",
+      "cn": "我会选择满足团队饮食要求的场所。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Service studies can distinguish perceived quality from waiting time and cost.",
+      "cn": "服务研究可区分感知质量、等待时间和成本。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Hospitality reflects how a society gives attention to the needs of guests.",
+      "cn": "款待反映社会如何关注客人的需求。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "Could we book a table for the team?",
+      "cn": "我们能为团队订一桌吗？",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Hospitality decisions should reflect diverse participant needs rather than assuming a single preference represents the group.",
+      "cn": "款待决策应反映多样参与者需求，而非假定单一偏好代表群体。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "We're studying what makes people return to a restaurant.",
+      "cn": "我们正在研究什么让人回访一家餐厅。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Evaluating a dining experience requires distinguishing service performance from contextual and personal expectations.",
+      "cn": "评估就餐体验需要区分服务表现与语境及个人期待。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "Sharing food is a simple way to bring people together.",
+      "cn": "分享食物是让人聚在一起的简单方式。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "The social value of a meal can exceed its nutritional function because it provides a setting for connection.",
+      "cn": "一餐的社交价值可超越营养功能，因为它提供联系的场所。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A memorable restaurant does not need to be luxurious. I look for food that reflects thoughtful preparation, a welcoming atmosphere and respectful service. When I am travelling, I also enjoy trying dishes that reveal something about local cooking traditions. The overall experience matters more than a single impressive dish.",
+      "cn": "令人难忘的餐厅不必奢华。我寻找体现用心准备的食物、友好氛围和尊重顾客的服务。旅行时，我也喜欢尝试反映当地饮食传统的菜肴。整体体验比单个令人印象深刻的菜更重要。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +198,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes a restaurant memorable?"
+      "en": "What makes a restaurant memorable?",
+      "cn": "什么使一家餐厅令人难忘？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Book a restaurant for colleagues with different preferences.",
+      "cn": "为偏好不同的同事预订餐厅。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What factors influence customer satisfaction?",
+      "cn": "哪些因素影响顾客满意度？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why do people enjoy eating together?",
+      "cn": "为什么人们喜欢一起吃饭？"
     }
   ]
 }

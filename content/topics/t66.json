@@ -17,15 +17,60 @@
       "en": "human oversight",
       "cn": "人类监督",
       "priority": "core"
+    },
+    {
+      "en": "training data",
+      "cn": "训练数据",
+      "priority": "core"
+    },
+    {
+      "en": "generalise to new tasks",
+      "cn": "泛化到新任务",
+      "priority": "core"
+    },
+    {
+      "en": "model performance",
+      "cn": "模型表现",
+      "priority": "core"
+    },
+    {
+      "en": "evaluate failure cases",
+      "cn": "评估失败案例",
+      "priority": "essential"
+    },
+    {
+      "en": "reason under uncertainty",
+      "cn": "在不确定性下推理",
+      "priority": "essential"
+    },
+    {
+      "en": "test out-of-distribution performance",
+      "cn": "测试分布外表现",
+      "priority": "core"
+    },
+    {
+      "en": "ground decisions in evidence",
+      "cn": "将决策建立在证据上",
+      "priority": "core"
+    },
+    {
+      "en": "identify failure modes",
+      "cn": "识别失败模式",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
   "knowledge": [
     {
       "title": "Background",
       "en": "AI systems learn patterns from data and use those patterns to make predictions, generate content, or support decisions. Their effectiveness depends on the task, the quality of the data, and how reliably they behave in unfamiliar situations.",
       "cn": "AI 系统从数据中学习模式，并利用这些模式预测、生成内容或辅助决策。其有效性取决于任务、数据质量及面对陌生情境时的可靠性。"
+    },
+    {
+      "title": "Topic foundations",
+      "en": "AI systems learn or use representations to perform tasks such as prediction, generation and decision support. Evaluation should examine failure cases and performance beyond the training setting.",
+      "cn": "AI系统学习或使用表征完成预测、生成和辅助决策等任务。评估应考察失败案例及训练情境之外的表现。"
     }
   ],
   "expressions": [
@@ -36,6 +81,111 @@
       "en": "AI is most useful when it extends human capabilities while remaining accountable.",
       "cn": "当人工智能扩展人类能力并保持可问责性时，它最有用。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "AI can help people solve problems and save time.",
+      "cn": "AI能帮助人们解决问题并节省时间。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "AI is most useful when we match the system's capabilities to the task and evaluate its limitations explicitly.",
+      "cn": "将系统能力与任务匹配并明确评估局限时，AI最有价值。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "The significance of artificial intelligence lies not only in automating tasks but in exposing the distinction between successful behaviour and reliable understanding.",
+      "cn": "人工智能的意义不仅在于自动化任务，也在于揭示成功行为与可靠理解之间的区别。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would integrate an AI model into a workflow only after defining acceptance criteria and failure handling.",
+      "cn": "只有定义验收标准和失败处理后，我才会将AI模型集成到工作流程。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Generalisation must be evaluated using conditions that differ meaningfully from those observed during training.",
+      "cn": "应在与训练中所观察条件具有实质差异的情境下评估泛化。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Intelligent systems raise the question of whether performance, comprehension and agency are separable concepts.",
+      "cn": "智能系统引发一个问题：表现、理解与主体性是否是可分离概念。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "We need to test the AI tool before using it in our workflow.",
+      "cn": "我们需要先测试AI工具再用于工作流程。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Reliable AI deployment requires aligning system capabilities with decision responsibilities and establishing mechanisms for recognising and recovering from failure.",
+      "cn": "可靠AI部署要求系统能力与决策责任对齐，并建立识别和恢复失败的机制。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "We're testing how the model behaves when the evidence changes.",
+      "cn": "我们正在测试证据变化时模型如何表现。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Evaluation should separate apparent task competence from the stability of learned representations and the persistence of relevant state under distributional change.",
+      "cn": "评估应区分表面任务能力、学习表征的稳定性以及分布变化下相关状态的持续性。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "Being good at a task isn't the same as understanding everything about it.",
+      "cn": "擅长任务不等于理解关于它的一切。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "AI research raises questions about how representations, reasoning and action interact to produce behaviour that appears intelligent.",
+      "cn": "AI研究引发表征、推理与行动如何互动产生看似智能行为的问题。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "I see AI as a collection of methods that can expand human capabilities, but the value of an application depends on the problem and its constraints. For example, a model that generates fluent answers can still fail when important information changes. Before relying on it, I would evaluate whether it uses relevant evidence and handles unfamiliar cases reliably. Performance, uncertainty and the cost of failure should be considered together.",
+      "cn": "我将AI看作可以扩展人类能力的一系列方法，但应用价值取决于问题与约束。例如一个生成流畅答案的模型在重要信息变化时仍可能失败。依赖它前，我会评估它是否使用相关证据并可靠处理陌生案例。表现、不确定性与失败成本应一起考虑。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -43,7 +193,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Where can AI genuinely help people?"
+      "en": "Where can AI genuinely help people?",
+      "cn": "人工智能可以在哪里真正帮助人们？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you decide whether an AI system is suitable for a real task?",
+      "cn": "如何判断AI系统是否适合真实任务？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "Design an evaluation of generalisation or reliability.",
+      "cn": "设计一项泛化或可靠性评估。"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Does successful prediction imply understanding?",
+      "cn": "成功预测意味着理解吗？"
     }
   ]
 }

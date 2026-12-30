@@ -17,11 +17,47 @@
       "en": "ethical trade-off",
       "cn": "伦理权衡",
       "priority": "core"
+    },
+    {
+      "en": "potential benefit",
+      "cn": "潜在益处",
+      "priority": "core"
+    },
+    {
+      "en": "unintended consequence",
+      "cn": "意外后果",
+      "priority": "core"
+    },
+    {
+      "en": "ethical framework",
+      "cn": "伦理框架",
+      "priority": "core"
+    },
+    {
+      "en": "accountability",
+      "cn": "问责",
+      "priority": "essential"
+    },
+    {
+      "en": "evaluate trade-offs",
+      "cn": "评估取舍",
+      "priority": "essential"
+    },
+    {
+      "en": "stakeholder concerns",
+      "cn": "利益相关者顾虑",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Innovation creates new possibilities and sometimes new risks. Ethical evaluation considers who benefits, who bears costs and how consequences can be monitored.",
+      "cn": "创新创造新可能，有时也创造新风险。伦理评估考虑谁受益、谁承担成本及如何监测后果。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "We should consider not only what a technology can do, but also who benefits and who bears the risk.",
       "cn": "我们不仅要考虑技术能做什么，也要考虑谁获益、谁承担风险。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A new technology should be useful and responsible.",
+      "cn": "新技术应实用且负责任。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Responsible innovation considers foreseeable harms alongside potential benefits before and after deployment.",
+      "cn": "负责任创新在部署前后同时考虑可预见伤害和潜在益处。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Ethical innovation requires understanding not only what can be created but what kinds of relationships and responsibilities its creation produces.",
+      "cn": "伦理创新不仅要求理解能创造什么，还要理解创造产生怎样的关系与责任。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would document the trade-offs behind a design decision and make the evaluation process transparent.",
+      "cn": "我会记录设计决策背后的取舍，使评估过程透明。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Ethical analysis should distinguish empirical uncertainty from disagreement about normative priorities.",
+      "cn": "伦理分析应区分实证不确定性与规范优先级分歧。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Technical possibility is not by itself a sufficient justification for action.",
+      "cn": "技术可能性本身并不足以证明行动合理。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How should society evaluate new technologies?"
+      "en": "How should society evaluate new technologies?",
+      "cn": "社会应如何评估新技术？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe how a team should evaluate a potentially harmful innovation.",
+      "cn": "描述团队如何评估可能有害的创新。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How would you separate evidence from value judgements?",
+      "cn": "如何区分证据与价值判断？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Should everything technologically possible be pursued?",
+      "cn": "技术上可行的一切都应追求吗？"
     }
   ]
 }

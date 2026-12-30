@@ -17,11 +17,52 @@
       "en": "public interest",
       "cn": "公共利益",
       "priority": "core"
+    },
+    {
+      "en": "follow the news",
+      "cn": "关注新闻",
+      "priority": "core"
+    },
+    {
+      "en": "reliable source",
+      "cn": "可靠来源",
+      "priority": "core"
+    },
+    {
+      "en": "report a story",
+      "cn": "报道新闻",
+      "priority": "core"
+    },
+    {
+      "en": "verify information",
+      "cn": "核实信息",
+      "priority": "core"
+    },
+    {
+      "en": "editorial judgement",
+      "cn": "编辑判断",
+      "priority": "essential"
+    },
+    {
+      "en": "current affairs",
+      "cn": "时事",
+      "priority": "essential"
+    },
+    {
+      "en": "distinguish fact from opinion",
+      "cn": "区分事实与意见",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "News selects and reports events considered relevant to audiences. Reporting may be incomplete while events evolve, so sources and updates matter.",
+      "cn": "新闻选择并报道被认为与受众相关的事件。事件发展时报道可能不完整，因此来源和更新很重要。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "I compare independent sources and distinguish reported facts from interpretation.",
       "cn": "我比较独立来源，并区分被报道的事实与解释。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I try to compare different sources before forming an opinion.",
+      "cn": "形成观点前我尽量比较不同来源。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Reliable news consumption requires distinguishing verified information from claims that remain uncertain.",
+      "cn": "可靠新闻消费需要区分已核实信息与仍不确定的主张。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Public understanding is shaped not only by the events reported but by the selection and framing of those events.",
+      "cn": "公众理解不仅受报道事件影响，也受事件选择与框架影响。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I check the original source before sharing a news item with colleagues.",
+      "cn": "向同事分享新闻前我检查原始来源。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Media analysis can examine how framing and omission affect interpretation.",
+      "cn": "媒体分析可考察框架和省略如何影响诠释。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "An informed public depends on a shared commitment to evidence and correction.",
+      "cn": "知情公众依赖对证据与纠正的共同承诺。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How do you decide whether news is trustworthy?"
+      "en": "How do you decide whether news is trustworthy?",
+      "cn": "你如何判断新闻是否可信？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you verify a claim before circulating it at work?",
+      "cn": "在职场传播主张前如何核实？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can news framing be studied?",
+      "cn": "如何研究新闻框架？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What responsibilities arise from sharing information?",
+      "cn": "分享信息产生什么责任？"
     }
   ]
 }

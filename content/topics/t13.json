@@ -17,11 +17,47 @@
       "en": "consideration",
       "cn": "体谅",
       "priority": "core"
+    },
+    {
+      "en": "live nearby",
+      "cn": "住在附近",
+      "priority": "core"
+    },
+    {
+      "en": "shared facilities",
+      "cn": "公共设施",
+      "priority": "core"
+    },
+    {
+      "en": "noise levels",
+      "cn": "噪声程度",
+      "priority": "core"
+    },
+    {
+      "en": "help out",
+      "cn": "帮忙",
+      "priority": "essential"
+    },
+    {
+      "en": "get on well",
+      "cn": "相处良好",
+      "priority": "essential"
+    },
+    {
+      "en": "community spirit",
+      "cn": "社区精神",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Neighbourhood relationships balance cooperation and privacy. Clear expectations around shared spaces can prevent small disagreements from escalating.",
+      "cn": "邻里关系需要平衡合作与隐私。明确共享空间的期待可以避免小分歧升级。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "A good neighbour is considerate without intruding on other people's lives.",
       "cn": "好的邻居体谅他人，却不打扰别人的生活。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I appreciate quiet, considerate neighbours.",
+      "cn": "我欣赏安静、体贴的邻居。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A good neighbourhood allows people to be independent while helping each other when necessary.",
+      "cn": "良好的邻里环境让人独立生活，同时在必要时互相帮助。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Living alongside others requires recognising both our autonomy and the effects of our behaviour on shared space.",
+      "cn": "与他人共同生活需要认识自身自主权及行为对共享空间的影响。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "Shared property is easier to manage when everyone understands the rules and responsibilities.",
+      "cn": "大家理解规则和责任时，共享物业更易管理。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Neighbourhood research can examine how physical design and social norms influence interaction.",
+      "cn": "社区研究可考察物理设计与社会规范如何影响互动。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Coexistence need not require intimacy; it requires reciprocal respect.",
+      "cn": "共处不一定需要亲密关系，但需要相互尊重。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes someone a good neighbour?"
+      "en": "What makes someone a good neighbour?",
+      "cn": "什么让一个人成为好邻居？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you politely discuss a shared-space problem?",
+      "cn": "如何礼貌讨论共享空间问题？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How does neighbourhood design affect social contact?",
+      "cn": "社区设计如何影响社交接触？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What do strangers owe each other in shared spaces?",
+      "cn": "陌生人在共享空间对彼此有什么责任？"
     }
   ]
 }

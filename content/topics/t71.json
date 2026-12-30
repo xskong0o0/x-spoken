@@ -17,11 +17,47 @@
       "en": "long-term investment",
       "cn": "长期投入",
       "priority": "core"
+    },
+    {
+      "en": "orbit",
+      "cn": "轨道",
+      "priority": "core"
+    },
+    {
+      "en": "planetary science",
+      "cn": "行星科学",
+      "priority": "core"
+    },
+    {
+      "en": "explore the universe",
+      "cn": "探索宇宙",
+      "priority": "core"
+    },
+    {
+      "en": "collect samples",
+      "cn": "采集样本",
+      "priority": "essential"
+    },
+    {
+      "en": "mission constraints",
+      "cn": "任务约束",
+      "priority": "essential"
+    },
+    {
+      "en": "scientific observation",
+      "cn": "科学观察",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Space exploration uses observation, instruments and missions to investigate environments beyond Earth. Missions face constraints on communication, energy and distance.",
+      "cn": "太空探索利用观察、仪器与任务研究地球之外环境。任务面临通信、能源与距离约束。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "Exploration can expand scientific knowledge and inspire new ways of thinking.",
       "cn": "探索可以拓展科学知识，并激发新的思维方式。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I find the scale of the universe fascinating.",
+      "cn": "我觉得宇宙尺度令人着迷。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Space exploration combines scientific questions with difficult engineering constraints.",
+      "cn": "太空探索结合科学问题与困难工程约束。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Exploring the universe enlarges the context within which we understand life on Earth.",
+      "cn": "探索宇宙扩大我们理解地球生命的语境。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A space mission requires prioritising objectives under severe resource constraints.",
+      "cn": "太空任务需要在严苛资源约束下确定目标优先级。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Remote observations can support scientific inferences while leaving alternative explanations open.",
+      "cn": "远程观测可支持科学推断，同时保留其他解释可能。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "The scale of the cosmos invites humility about the limits of human knowledge.",
+      "cn": "宇宙的尺度促使我们对人类知识的局限保持谦逊。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Why do humans explore space?"
+      "en": "Why do humans explore space?",
+      "cn": "人类为什么探索太空？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you prioritise objectives in a constrained mission?",
+      "cn": "如何在受约束任务中排序目标？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can scientists investigate inaccessible environments?",
+      "cn": "科学家如何研究不可到达环境？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why do humans explore places they may never visit?",
+      "cn": "人为何探索可能永远无法到达的地方？"
     }
   ]
 }

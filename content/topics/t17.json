@@ -17,11 +17,62 @@
       "en": "make a place feel like home",
       "cn": "营造家的感觉",
       "priority": "core"
+    },
+    {
+      "en": "feel at home",
+      "cn": "感觉自在",
+      "priority": "core"
+    },
+    {
+      "en": "personal space",
+      "cn": "个人空间",
+      "priority": "core"
+    },
+    {
+      "en": "settle in",
+      "cn": "安顿下来",
+      "priority": "core"
+    },
+    {
+      "en": "make yourself comfortable",
+      "cn": "放轻松",
+      "priority": "essential"
+    },
+    {
+      "en": "household chores",
+      "cn": "家务",
+      "priority": "essential"
+    },
+    {
+      "en": "quiet surroundings",
+      "cn": "安静环境",
+      "priority": "essential"
+    },
+    {
+      "en": "create a comfortable space",
+      "cn": "创造舒适空间",
+      "priority": "core"
+    },
+    {
+      "en": "feel settled",
+      "cn": "感到安定",
+      "priority": "core"
+    },
+    {
+      "en": "make the most of a small space",
+      "cn": "充分利用小空间",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "A home combines physical shelter with familiarity, privacy and routine. What makes it comfortable differs among people.",
+      "cn": "家结合了遮蔽、熟悉感、隐私与规律。舒适条件因人而异。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +81,111 @@
       "en": "A sense of familiarity matters more to me than the size of a house.",
       "cn": "对我而言，熟悉感比房子的面积更重要。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I feel at home in a quiet and familiar place.",
+      "cn": "安静熟悉的地方让我自在。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A comfortable home supports daily routines while giving people space to rest.",
+      "cn": "舒适的家支持日常规律，并给人休息空间。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Home is not merely a location but a relationship between a person and their surroundings.",
+      "cn": "家不仅是地点，更是人与环境的关系。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A suitable home office should minimise distractions.",
+      "cn": "合适的家庭办公空间应减少干扰。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Housing studies distinguish physical conditions from perceived wellbeing.",
+      "cn": "住房研究区分物理条件与感知福祉。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Belonging can give ordinary spaces personal significance.",
+      "cn": "归属感赋予普通空间个人意义。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "I need a quiet place where I can work comfortably.",
+      "cn": "我需要一个能舒适工作的安静地方。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Remote-work policies should recognise the home as a personal environment rather than treating it solely as an extension of the workplace.",
+      "cn": "远程工作政策应承认家是个人环境，而不仅是职场延伸。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "I'm interested in what makes people feel comfortable at home.",
+      "cn": "我对什么使人在家感到舒适感兴趣。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "The concept of home combines material conditions with subjective and social dimensions of belonging.",
+      "cn": "家的概念结合物质条件与主观及社会归属维度。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "A house isn't always the same thing as a home.",
+      "cn": "房子不一定等同于家。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "The significance of home can emerge through familiarity, agency and the relationships associated with a place.",
+      "cn": "家的意义可通过熟悉感、自主性及与地点相关的关系产生。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A place feels like home when I can relax and have a sense of control over my surroundings. Size and decoration matter less to me than privacy, quiet and familiar routines. For example, a small room with a comfortable desk, good light and a few personal objects can be more welcoming than a large unfamiliar house.",
+      "cn": "当我能放松并对周围环境有掌控感时，一个地方就像家。对我而言面积和装饰不如隐私、安静与熟悉规律重要。例如，有舒适书桌、良好光线和几件私人物品的小房间可能比陌生大房子更温馨。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +193,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes a place feel like home?"
+      "en": "What makes a place feel like home?",
+      "cn": "什么使一个地方有家的感觉？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe a productive place to work at home.",
+      "cn": "描述适合在家工作的地方。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can comfort be evaluated?",
+      "cn": "如何评估舒适性？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What makes somewhere a home?",
+      "cn": "什么让某处成为家？"
     }
   ]
 }

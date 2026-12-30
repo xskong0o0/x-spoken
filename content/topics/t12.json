@@ -17,11 +17,57 @@
       "en": "set boundaries",
       "cn": "设定边界",
       "priority": "core"
+    },
+    {
+      "en": "disagree with",
+      "cn": "不同意",
+      "priority": "core"
+    },
+    {
+      "en": "stay calm",
+      "cn": "保持冷静",
+      "priority": "core"
+    },
+    {
+      "en": "find a compromise",
+      "cn": "寻求折中",
+      "priority": "essential"
+    },
+    {
+      "en": "take a step back",
+      "cn": "暂退一步",
+      "priority": "essential"
+    },
+    {
+      "en": "address the issue",
+      "cn": "处理问题",
+      "priority": "essential"
+    },
+    {
+      "en": "address it directly",
+      "cn": "直接处理",
+      "priority": "core"
+    },
+    {
+      "en": "agree on boundaries",
+      "cn": "就边界达成一致",
+      "priority": "core"
+    },
+    {
+      "en": "avoid making assumptions",
+      "cn": "避免作出假设",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Conflict may arise from incompatible goals, misunderstandings or competing resources. Separating observable events from assumptions about intent can help people address disagreements constructively.",
+      "cn": "冲突可能来自不相容目标、误解或资源竞争。区分可观察事件与对意图的假设有助于建设性处理分歧。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +76,111 @@
       "en": "A productive disagreement focuses on the issue rather than the person.",
       "cn": "有成效的分歧聚焦问题而不是针对个人。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I prefer to talk through a disagreement calmly.",
+      "cn": "我更愿意平静地讨论分歧。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Before resolving a conflict, it helps to identify whether the disagreement concerns facts, priorities or expectations.",
+      "cn": "化解冲突前，先确定分歧涉及事实、优先级还是期待会有帮助。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "The existence of disagreement does not itself imply hostility; it may reveal differences that deserve explicit examination.",
+      "cn": "分歧的存在本身不意味着敌意，可能揭示值得明确审视的差异。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would clarify responsibilities and agree on a fair process for resolving the issue.",
+      "cn": "我会澄清职责，并就公平解决问题的流程达成一致。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Conflict analysis should distinguish reported perceptions from independently established events.",
+      "cn": "冲突分析应区分当事人描述的感知与独立确认的事件。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "A constructive resolution respects difference while establishing boundaries within which people can coexist.",
+      "cn": "建设性的解决方案尊重差异，同时建立彼此共处的边界。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "Let's talk about the issue and find a way forward.",
+      "cn": "我们谈谈问题并找个推进方式吧。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "A fair conflict-resolution process makes legitimate interests visible while preventing a difference of opinion from becoming a judgement of character.",
+      "cn": "公平冲突解决流程让正当利益可见，同时防止意见差异变成对性格的判断。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "We are looking at how disagreements develop in groups.",
+      "cn": "我们正在研究小组分歧如何形成。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "An explanatory account of conflict should distinguish incompatible objectives from interpretive errors and institutional constraints.",
+      "cn": "解释冲突的论述应区分不相容目标、诠释错误和制度约束。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "It's possible to disagree and still respect each other.",
+      "cn": "即使意见不同也可以相互尊重。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "Respectful conflict can clarify underlying values and expose assumptions that otherwise remain implicit.",
+      "cn": "尊重性的冲突可澄清底层价值并揭示本会隐含的假设。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "When a disagreement arises, I prefer to focus on the specific issue rather than guessing what another person intended. I first identify what happened, explain how it affected me and listen to the other person's perspective. If our priorities differ, I look for a fair arrangement that respects both sides. A resolution does not require becoming close friends or agreeing about everything.",
+      "cn": "出现分歧时，我更愿意关注具体问题，而不是猜测别人意图。我先确定发生了什么，解释对我的影响并倾听另一方视角。如果优先事项不同，我寻找尊重双方的公平安排。解决问题不要求成为密友或同意一切。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +188,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How should disagreements be handled?"
+      "en": "How should disagreements be handled?",
+      "cn": "应该怎样处理分歧？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Role-play a disagreement about shared working space.",
+      "cn": "角色扮演共享工作空间的分歧。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How might observers distinguish conflict from misunderstanding?",
+      "cn": "观察者如何区分冲突和误解？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "When is compromise inappropriate?",
+      "cn": "何时不宜妥协？"
     }
   ]
 }

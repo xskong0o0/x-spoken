@@ -17,11 +17,52 @@
       "en": "demonstrate impact",
       "cn": "展示成果",
       "priority": "core"
+    },
+    {
+      "en": "walk me through",
+      "cn": "带我了解",
+      "priority": "core"
+    },
+    {
+      "en": "highlight strengths",
+      "cn": "突出优势",
+      "priority": "core"
+    },
+    {
+      "en": "describe a challenge",
+      "cn": "描述挑战",
+      "priority": "core"
+    },
+    {
+      "en": "ask follow-up questions",
+      "cn": "追问",
+      "priority": "essential"
+    },
+    {
+      "en": "give a concrete example",
+      "cn": "给出具体例子",
+      "priority": "core"
+    },
+    {
+      "en": "explain my contribution",
+      "cn": "解释我的贡献",
+      "priority": "core"
+    },
+    {
+      "en": "demonstrate transferable experience",
+      "cn": "展示可迁移经验",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Interviews assess fit through evidence, communication and mutual expectations. Concrete examples help interviewers understand how a candidate works.",
+      "cn": "面试通过证据、沟通与共同期待评估匹配程度。具体实例帮助面试官理解候选人如何工作。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,111 @@
       "en": "I prefer to explain a concrete problem, my approach and the outcome.",
       "cn": "我更愿意讲清一个具体问题、我的方法及结果。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I like to explain my experience through a real example.",
+      "cn": "我喜欢通过真实例子解释经历。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A strong interview answer connects the challenge, the actions taken and the resulting outcome.",
+      "cn": "有力的面试回答连接挑战、所采取的行动及结果。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "An interview is a two-way inquiry into whether capabilities, values and opportunities align.",
+      "cn": "面试是关于能力、价值与机会是否契合的双向探究。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "In my previous role, I took ownership of a complex system and coordinated the team to improve reliability.",
+      "cn": "此前我负责一个复杂系统并协调团队改善可靠性。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "A useful selection process should distinguish demonstrated competence from impression management.",
+      "cn": "有用的选拔流程应区分已展示能力与印象管理。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Being evaluated does not require reducing one's identity to a list of achievements.",
+      "cn": "接受评估不意味着将身份简化为成就列表。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "I'd be happy to explain a project I worked on.",
+      "cn": "我很乐意解释一个参与过的项目。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Interviews are more informative when they elicit evidence of judgement under constraints rather than polished claims detached from context.",
+      "cn": "面试引出约束下判断的证据，而非脱离语境的精致主张时，更富信息价值。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "We're studying how interview questions reveal relevant abilities.",
+      "cn": "我们在研究面试问题如何揭示相关能力。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Selection validity depends on aligning observed interview performance with the underlying capabilities the procedure aims to assess.",
+      "cn": "选拔有效性取决于将观察到的面试表现与程序旨在评估的底层能力对齐。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "An interview is also a chance for me to understand the role.",
+      "cn": "面试也是我了解岗位的机会。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "A selection encounter is reciprocal because both parties evaluate whether their purposes and expectations can be aligned.",
+      "cn": "选拔接触具有双向性，因为双方都评估目的与期待能否匹配。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "My strongest professional experiences combine technical depth with ownership. When describing a project, I explain the practical problem, the constraints and why I chose a particular approach. I then describe the outcome and what I learned, making clear which parts were my responsibility. I also ask questions about the role so that the interview becomes a genuine discussion of fit.",
+      "cn": "我最强的职业经历结合技术深度与责任承担。描述项目时，我解释实际问题、约束和选择特定方法的原因。然后说明结果和学到什么，明确哪些部分是我的责任。我也询问岗位问题，使面试成为关于契合度的真正讨论。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +183,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How can applicants communicate their strengths?"
+      "en": "How can applicants communicate their strengths?",
+      "cn": "申请者如何表达自己的优势？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Tell me about a difficult problem you solved.",
+      "cn": "介绍你解决过的一个困难问题。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How would you evaluate a candidate's reasoning ability?",
+      "cn": "如何评估候选人的推理能力？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What does professional fit mean beyond qualifications?",
+      "cn": "资格以外的职业契合意味着什么？"
     }
   ]
 }

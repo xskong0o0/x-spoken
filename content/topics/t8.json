@@ -17,11 +17,47 @@
       "en": "set priorities",
       "cn": "确定优先事项",
       "priority": "core"
+    },
+    {
+      "en": "stand for",
+      "cn": "代表",
+      "priority": "core"
+    },
+    {
+      "en": "live by",
+      "cn": "遵循",
+      "priority": "core"
+    },
+    {
+      "en": "make a difference",
+      "cn": "产生影响",
+      "priority": "core"
+    },
+    {
+      "en": "personal integrity",
+      "cn": "个人诚信",
+      "priority": "core"
+    },
+    {
+      "en": "core belief",
+      "cn": "核心信念",
+      "priority": "essential"
+    },
+    {
+      "en": "keep a promise",
+      "cn": "遵守诺言",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Values guide decisions when different goals compete. People may share a value but disagree about how it should be interpreted or applied.",
+      "cn": "当不同目标冲突时，价值观指导决策。人们可能共享某种价值，但对其解释或应用有分歧。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "I try to make decisions that I can still stand by in the long run.",
       "cn": "我尽量做出长期来看仍能坚持的决定。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I value honesty and the freedom to learn.",
+      "cn": "我重视诚实和学习的自由。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Values become meaningful when we use them to make decisions, especially when there is a trade-off.",
+      "cn": "当我们用价值观做决策，尤其面对权衡时，价值观才有实际意义。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "A value is not simply a stated preference; it is a principle whose meaning becomes visible in the choices we are willing to make.",
+      "cn": "价值观不仅是声明的偏好，更是通过我们愿意做出的选择显现意义的原则。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I aim to balance technical excellence with responsibility towards users and colleagues.",
+      "cn": "我努力在技术卓越与对用户和同事的责任之间取得平衡。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Research ethics requires translating abstract principles into concrete decisions about methods and consequences.",
+      "cn": "科研伦理要求将抽象原则转化为有关方法和后果的具体决策。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Conflicting values reveal why ethical judgement cannot always be reduced to maximising a single objective.",
+      "cn": "相互冲突的价值揭示伦理判断为什么不能总归结为最大化单一目标。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What principle guides your decisions?"
+      "en": "What principle guides your decisions?",
+      "cn": "什么原则指导你的决定？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe a decision in which your values shaped your professional choice.",
+      "cn": "描述价值观影响职业选择的一次决策。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can researchers make their value assumptions explicit?",
+      "cn": "研究者如何明确其价值假设？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Can two equally important values conflict?",
+      "cn": "两个同等重要的价值是否会冲突？"
     }
   ]
 }

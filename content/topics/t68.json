@@ -17,11 +17,52 @@
       "en": "iteration",
       "cn": "迭代",
       "priority": "core"
+    },
+    {
+      "en": "develop a prototype",
+      "cn": "开发原型",
+      "priority": "core"
+    },
+    {
+      "en": "solve a practical problem",
+      "cn": "解决实际问题",
+      "priority": "core"
+    },
+    {
+      "en": "patent an invention",
+      "cn": "申请发明专利",
+      "priority": "core"
+    },
+    {
+      "en": "test feasibility",
+      "cn": "测试可行性",
+      "priority": "core"
+    },
+    {
+      "en": "improve an existing design",
+      "cn": "改进现有设计",
+      "priority": "essential"
+    },
+    {
+      "en": "technical novelty",
+      "cn": "技术新颖性",
+      "priority": "essential"
+    },
+    {
+      "en": "commercial application",
+      "cn": "商业应用",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Invention proposes a new mechanism or solution; its practical adoption depends on feasibility, cost and context. A prototype helps test assumptions.",
+      "cn": "发明提出新机制或方案，实际应用取决于可行性、成本与语境。原型帮助检验假设。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "An invention becomes valuable when it addresses a need better than existing alternatives.",
       "cn": "当发明比现有方案更好地满足需求时，它就有价值。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I like inventions that solve everyday problems simply.",
+      "cn": "我喜欢简单解决日常问题的发明。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A useful invention transforms a novel idea into a mechanism capable of addressing a real need.",
+      "cn": "实用发明将新想法转化为解决真实需求的机制。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Invention expands the space of what is practically possible by turning imagination into testable form.",
+      "cn": "发明将想象转化为可检验形式从而扩大实际可能空间。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I test a prototype against a concrete use case before investing further resources.",
+      "cn": "投入更多资源前我针对具体用例测试原型。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Novelty and effectiveness should be evaluated as distinct properties of an invention.",
+      "cn": "新颖性和有效性应作为发明的不同属性进行评估。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Not every new possibility deserves adoption; usefulness depends on the consequences of realising it.",
+      "cn": "并非每种新可能都值得采用，实用性取决于实现它的后果。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes an invention valuable?"
+      "en": "What makes an invention valuable?",
+      "cn": "什么使发明有价值？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Pitch an invention that addresses a workplace problem.",
+      "cn": "介绍解决职场问题的发明。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How could an invention be compared with previous approaches?",
+      "cn": "如何将发明与以前方法比较？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Does innovation require originality or improvement?",
+      "cn": "创新要求原创还是改进？"
     }
   ]
 }

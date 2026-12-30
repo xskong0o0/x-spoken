@@ -17,11 +17,42 @@
       "en": "stay active",
       "cn": "保持活跃",
       "priority": "core"
+    },
+    {
+      "en": "work out",
+      "cn": "锻炼",
+      "priority": "core"
+    },
+    {
+      "en": "build strength",
+      "cn": "增强力量",
+      "priority": "core"
+    },
+    {
+      "en": "warm up",
+      "cn": "热身",
+      "priority": "core"
+    },
+    {
+      "en": "regular exercise",
+      "cn": "规律锻炼",
+      "priority": "essential"
+    },
+    {
+      "en": "set achievable goals",
+      "cn": "设定可实现目标",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Exercise takes many forms, and people exercise for fitness, enjoyment or social contact. Accessibility and personal circumstances affect participation.",
+      "cn": "运动有多种形式，人们因健身、享乐或社交而运动。可达性和个人情况影响参与。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +61,54 @@
       "en": "I prefer activities that fit naturally into my routine.",
       "cn": "我更喜欢能自然融入日常生活的活动。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy walking because it fits my routine.",
+      "cn": "我喜欢步行，因为它适合我的日常规律。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "People are more likely to maintain activities that they find enjoyable and accessible.",
+      "cn": "人们更可能坚持喜欢且容易开展的活动。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Movement can be valued as part of living well rather than solely as a measure of performance.",
+      "cn": "身体活动可作为健康生活的一部分，而不仅仅是表现指标。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A workplace can offer opportunities for movement without pressuring employees.",
+      "cn": "职场可以提供活动机会而不给员工施压。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Physical activity research should consider differences in participation and access.",
+      "cn": "身体活动研究应考虑参与和可达性的差别。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "The value of an activity need not be measured by competition.",
+      "cn": "活动的价值不必以竞争衡量。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +116,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes physical activity enjoyable?"
+      "en": "What makes physical activity enjoyable?",
+      "cn": "什么使身体活动令人享受？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Suggest an inclusive recreational activity for colleagues.",
+      "cn": "推荐适合不同同事的娱乐活动。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What factors influence exercise participation?",
+      "cn": "哪些因素影响运动参与？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why do people enjoy movement?",
+      "cn": "人为什么喜欢运动？"
     }
   ]
 }

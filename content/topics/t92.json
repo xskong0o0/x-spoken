@@ -17,11 +17,52 @@
       "en": "fair opportunity",
       "cn": "公平机会",
       "priority": "core"
+    },
+    {
+      "en": "equal opportunity",
+      "cn": "平等机会",
+      "priority": "core"
+    },
+    {
+      "en": "remove barriers",
+      "cn": "消除障碍",
+      "priority": "core"
+    },
+    {
+      "en": "fair access",
+      "cn": "公平获得",
+      "priority": "core"
+    },
+    {
+      "en": "social mobility",
+      "cn": "社会流动",
+      "priority": "core"
+    },
+    {
+      "en": "structural factors",
+      "cn": "结构性因素",
+      "priority": "essential"
+    },
+    {
+      "en": "allocate resources",
+      "cn": "分配资源",
+      "priority": "essential"
+    },
+    {
+      "en": "fair treatment",
+      "cn": "公平对待",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Equality can concern treatment, access or outcomes. Compared outcomes may reflect different starting conditions, barriers and personal choices.",
+      "cn": "平等可以关乎待遇、机会或结果。比较结果可能反映不同起点条件、障碍与个人选择。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "Fair opportunity involves examining barriers, not merely applying identical rules to everyone.",
       "cn": "公平机会涉及审视障碍，而不仅对每个人使用相同规则。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Everyone should have a fair chance to develop their abilities.",
+      "cn": "每个人都应有公平机会发展能力。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Equal opportunity requires examining whether people can realistically access the same opportunities, not merely whether rules are identical.",
+      "cn": "平等机会需考察人们实际上能否获取相同机会，而不只是规则是否一致。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Fairness requires clarifying which differences matter and which inequalities call for justification.",
+      "cn": "公平要求澄清哪些差异重要，哪些不平等需要合理说明。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would evaluate recruitment criteria for relevance and unnecessary barriers.",
+      "cn": "我会评估招聘标准的相关性与不必要障碍。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Research on opportunity should distinguish measured outcomes from causal explanations for those outcomes.",
+      "cn": "机会研究应区分测得结果与其因果解释。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Equal respect can sometimes require different forms of support rather than identical treatment.",
+      "cn": "平等尊重有时需要不同形式支持而非完全相同待遇。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What does fair opportunity mean?"
+      "en": "What does fair opportunity mean?",
+      "cn": "公平机会意味着什么？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How can a workplace broaden access to opportunities?",
+      "cn": "职场如何扩大机会获取？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What evidence is needed to identify structural barriers?",
+      "cn": "识别结构性障碍需要什么证据？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "How should equality and individual difference coexist?",
+      "cn": "平等与个体差异如何共存？"
     }
   ]
 }

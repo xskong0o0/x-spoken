@@ -17,11 +17,42 @@
       "en": "accountability",
       "cn": "问责",
       "priority": "core"
+    },
+    {
+      "en": "follow the rules",
+      "cn": "遵守规则",
+      "priority": "core"
+    },
+    {
+      "en": "individual rights",
+      "cn": "个人权利",
+      "priority": "core"
+    },
+    {
+      "en": "public accountability",
+      "cn": "公共问责",
+      "priority": "core"
+    },
+    {
+      "en": "fair procedure",
+      "cn": "公平程序",
+      "priority": "essential"
+    },
+    {
+      "en": "resolve a dispute",
+      "cn": "解决纠纷",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Laws establish enforceable rules and procedures, while ethical responsibilities may extend beyond legal requirements. Fair processes matter when interests conflict.",
+      "cn": "法律确立可执行规则与程序，道德责任可能超出法律要求。利益冲突时公平程序重要。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +61,54 @@
       "en": "Shared rules make behaviour more predictable and clarify responsibilities.",
       "cn": "共同规则让行为更可预测，也明确责任。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "People need clear rules to live together peacefully.",
+      "cn": "人们需要明确规则来和平共处。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Rules support predictable cooperation when they are accessible, fairly applied and open to legitimate review.",
+      "cn": "规则在可理解、公平实施且可合法审查时支持可预期合作。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "The legitimacy of rules depends not only on their existence but on the principles and procedures that justify them.",
+      "cn": "规则的合法性不仅取决于存在，还取决于证明其正当的原则和程序。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I clarify project responsibilities and document important decisions.",
+      "cn": "我澄清项目责任并记录重要决策。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Institutional research can distinguish formal rules from how they are implemented.",
+      "cn": "制度研究可区分正式规则与实施方式。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Responsibility involves answering for the foreseeable impact of one's choices, not merely complying with instructions.",
+      "cn": "责任涉及对选择的可预见影响负责，而不仅仅遵从指示。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +116,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Why do societies need shared rules?"
+      "en": "Why do societies need shared rules?",
+      "cn": "社会为什么需要共同规则？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Explain how clear procedures help a team resolve disagreements.",
+      "cn": "解释清晰程序如何帮助团队化解分歧。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How could actual implementation of rules be studied?",
+      "cn": "如何研究规则实际实施？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Can something be lawful yet morally questionable?",
+      "cn": "某事能否合法但在道德上存在疑问？"
     }
   ]
 }

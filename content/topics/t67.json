@@ -17,11 +17,42 @@
       "en": "skill transfer",
       "cn": "技能迁移",
       "priority": "core"
+    },
+    {
+      "en": "robot learning",
+      "cn": "机器人学习",
+      "priority": "core"
+    },
+    {
+      "en": "interact with the environment",
+      "cn": "与环境交互",
+      "priority": "core"
+    },
+    {
+      "en": "learn a policy",
+      "cn": "学习策略",
+      "priority": "core"
+    },
+    {
+      "en": "sensor feedback",
+      "cn": "传感反馈",
+      "priority": "essential"
+    },
+    {
+      "en": "simulation to reality",
+      "cn": "仿真到现实",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Robots act in physical environments using sensing, decision-making and control. Learning a skill in one setting does not guarantee success under changed conditions.",
+      "cn": "机器人利用感知、决策与控制在物理环境行动。在一种环境学习技能不保证在变化条件下成功。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +61,54 @@
       "en": "Robots must deal with changing environments and the consequences of their actions.",
       "cn": "机器人必须应对变化的环境以及其行动的后果。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A robot needs to sense its surroundings and act safely.",
+      "cn": "机器人需要感知周围环境并安全行动。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Robot learning must account for the relationship between perception, actions and changing physical conditions.",
+      "cn": "机器人学习必须考虑感知、动作与变化物理条件之间的关系。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Embodied intelligence highlights how action and perception jointly shape what an intelligent system can learn about its environment.",
+      "cn": "具身智能体现行动与感知如何共同塑造智能系统可学到的环境知识。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would validate a robot policy in progressively varied environments before deployment.",
+      "cn": "部署前我会在逐渐变化的环境中验证机器人策略。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Sim-to-real evaluation should distinguish changes in dynamics, sensing and task distribution.",
+      "cn": "仿真到现实评估应区分动力学、感知和任务分布变化。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "An intelligence that acts in the world must confront the consequences of its own decisions.",
+      "cn": "在世界中行动的智能必须面对自身决策的后果。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +116,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Why is learning in the physical world challenging?"
+      "en": "Why is learning in the physical world challenging?",
+      "cn": "为什么物理世界中的学习具有挑战性？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe a robot task and its deployment constraints.",
+      "cn": "描述机器人任务及部署约束。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can we evaluate transfer across physical environments?",
+      "cn": "如何评估跨物理环境迁移？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What does embodiment add to intelligence?",
+      "cn": "具身性给智能增加了什么？"
     }
   ]
 }

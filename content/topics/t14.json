@@ -17,11 +17,42 @@
       "en": "meaningful gesture",
       "cn": "有意义的举动",
       "priority": "core"
+    },
+    {
+      "en": "mark an occasion",
+      "cn": "纪念场合",
+      "priority": "core"
+    },
+    {
+      "en": "exchange gifts",
+      "cn": "交换礼物",
+      "priority": "core"
+    },
+    {
+      "en": "celebrate a milestone",
+      "cn": "庆祝里程碑",
+      "priority": "essential"
+    },
+    {
+      "en": "host a party",
+      "cn": "举办聚会",
+      "priority": "essential"
+    },
+    {
+      "en": "make memories",
+      "cn": "创造回忆",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Celebrations create shared moments and give symbolic meaning to events. Their forms vary across cultures and personal preferences.",
+      "cn": "庆祝活动创造共享时刻并赋予事件象征意义。形式因文化和偏好而异。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +61,54 @@
       "en": "Celebrations give people a chance to pause and appreciate shared experiences.",
       "cn": "庆祝活动让人们有机会停下来珍视共同经历。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy small celebrations with people I care about.",
+      "cn": "我喜欢与在意的人进行小型庆祝。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Celebrations help people recognise important moments and maintain relationships across time.",
+      "cn": "庆祝活动帮助人们识别重要时刻并长期维持关系。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "A ritual can transform an ordinary moment into a shared expression of what a community values.",
+      "cn": "仪式可以将普通时刻转化为共同表达社区价值的方式。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "Our team celebrated the completion of a difficult project by acknowledging everyone’s contribution.",
+      "cn": "团队通过认可每个人的贡献来庆祝困难项目的完成。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "The study of rituals can reveal how communities transmit values and collective memory.",
+      "cn": "仪式研究可以揭示社区如何传递价值和集体记忆。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Celebration gives meaning to time by choosing which moments deserve attention and remembrance.",
+      "cn": "庆祝通过选择值得关注和记忆的时刻赋予时间意义。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +116,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Why do people celebrate important milestones?"
+      "en": "Why do people celebrate important milestones?",
+      "cn": "人为什么庆祝重要里程碑？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you recognise a team achievement?",
+      "cn": "如何认可团队成就？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "Why do societies preserve celebratory rituals?",
+      "cn": "社会为什么保留庆祝仪式？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What makes an occasion meaningful?",
+      "cn": "是什么让一个场合有意义？"
     }
   ]
 }

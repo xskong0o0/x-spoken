@@ -17,11 +17,47 @@
       "en": "maturity",
       "cn": "成熟",
       "priority": "core"
+    },
+    {
+      "en": "get older",
+      "cn": "年龄增长",
+      "priority": "core"
+    },
+    {
+      "en": "gain experience",
+      "cn": "积累经验",
+      "priority": "core"
+    },
+    {
+      "en": "come of age",
+      "cn": "成年",
+      "priority": "core"
+    },
+    {
+      "en": "adapt to change",
+      "cn": "适应变化",
+      "priority": "essential"
+    },
+    {
+      "en": "age group",
+      "cn": "年龄群体",
+      "priority": "essential"
+    },
+    {
+      "en": "stay curious",
+      "cn": "保持好奇",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Growth includes physical change, experience and evolving responsibilities. Age provides some context but does not determine an individual's capabilities or ambitions.",
+      "cn": "成长包括身体变化、经验和责任演变。年龄提供部分语境，但不决定个体的能力或抱负。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "As people gain experience, they often become more selective about what matters.",
       "cn": "随着经验增加，人们往往更清楚什么值得重视。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "As I get older, I understand myself better.",
+      "cn": "随着年龄增长，我更了解自己。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Experience can improve judgement, while curiosity and practice help people continue developing at any age.",
+      "cn": "经验可以改善判断，而好奇心和练习帮助人们在任何年龄继续成长。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Maturity is less a fixed destination than an ongoing capacity to revise one's understanding of life.",
+      "cn": "成熟不太像一个固定终点，而是持续修正人生理解的能力。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I see career development as a long process of learning rather than a race against age.",
+      "cn": "我将职业发展视为长期学习，而不是与年龄赛跑。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Age-related differences should be distinguished from effects of experience, environment and cohort.",
+      "cn": "年龄差异应与经验、环境和世代造成的影响区分。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "A meaningful life is not measured only by time elapsed, but by how the possibilities of that time are realised.",
+      "cn": "有意义的人生并非只由经过的时间衡量，还取决于如何实现时间中的可能性。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How do priorities change as people get older?"
+      "en": "How do priorities change as people get older?",
+      "cn": "随着年龄增长，优先事项如何变化？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How can experienced and younger colleagues learn from each other?",
+      "cn": "不同年龄的同事如何相互学习？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What factors influence learning across the lifespan?",
+      "cn": "什么因素影响终身学习？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Does growth necessarily involve changing our values?",
+      "cn": "成长是否必然伴随价值观变化？"
     }
   ]
 }

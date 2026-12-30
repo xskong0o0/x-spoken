@@ -17,11 +17,47 @@
       "en": "purposeful simplicity",
       "cn": "有目的的简洁",
       "priority": "core"
+    },
+    {
+      "en": "user-centred design",
+      "cn": "以用户为中心的设计",
+      "priority": "core"
+    },
+    {
+      "en": "visual hierarchy",
+      "cn": "视觉层级",
+      "priority": "core"
+    },
+    {
+      "en": "identify constraints",
+      "cn": "识别约束",
+      "priority": "core"
+    },
+    {
+      "en": "prototype",
+      "cn": "原型",
+      "priority": "essential"
+    },
+    {
+      "en": "iterate a design",
+      "cn": "迭代设计",
+      "priority": "essential"
+    },
+    {
+      "en": "minimise clutter",
+      "cn": "减少杂乱",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Design translates goals and constraints into usable forms. Iteration tests whether an intended solution actually works for its users.",
+      "cn": "设计将目标与约束转化为可用形式。迭代测试预期方案是否真正适合用户。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "A good design solves a real problem while avoiding unnecessary complexity.",
       "cn": "良好的设计解决实际问题，同时避免不必要的复杂性。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I like designs that are simple and easy to understand.",
+      "cn": "我喜欢简洁易懂的设计。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A successful design balances usability, clarity and aesthetics without adding unnecessary complexity.",
+      "cn": "成功设计平衡易用性、清晰度与审美，而不增加不必要复杂性。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Design is the process of making intentions legible through the organisation of form and function.",
+      "cn": "设计是通过组织形式与功能让意图可被理解的过程。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I define user goals first, then prototype the simplest interaction that satisfies them.",
+      "cn": "我先定义用户目标，再为满足目标的最简交互制作原型。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Design evaluation should use realistic tasks and explicitly defined success criteria.",
+      "cn": "设计评估应使用真实任务和明确成功标准。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Simplicity emerges from deciding what matters, not simply from removing visible elements.",
+      "cn": "简洁源于决定什么重要，而非简单移除可见元素。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes a design good?"
+      "en": "What makes a design good?",
+      "cn": "什么使设计出色？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe a design improvement that reduces user effort.",
+      "cn": "描述降低用户操作负担的设计改进。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How would you evaluate an interface prototype?",
+      "cn": "如何评估界面原型？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Can functional efficiency and beauty reinforce one another?",
+      "cn": "功能效率与美能相互强化吗？"
     }
   ]
 }

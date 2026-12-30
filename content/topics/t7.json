@@ -17,11 +17,42 @@
       "en": "break a pattern",
       "cn": "打破模式",
       "priority": "core"
+    },
+    {
+      "en": "break a habit",
+      "cn": "改掉习惯",
+      "priority": "core"
+    },
+    {
+      "en": "stick to",
+      "cn": "坚持",
+      "priority": "core"
+    },
+    {
+      "en": "make time for",
+      "cn": "腾时间做",
+      "priority": "essential"
+    },
+    {
+      "en": "small steps",
+      "cn": "小步骤",
+      "priority": "essential"
+    },
+    {
+      "en": "set a reminder",
+      "cn": "设置提醒",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Habits reduce the amount of deliberation needed for repeated actions. A stable cue, manageable action and supportive environment often make repetition easier.",
+      "cn": "习惯减少重复行为所需的反复考虑。稳定线索、可行行动和支持性环境通常使重复更容易。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +61,54 @@
       "en": "Consistency matters more than intensity when I am building a new habit.",
       "cn": "培养新习惯时，持续性比强度更重要。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I try to read a little every day.",
+      "cn": "我尽量每天读一点书。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A good habit becomes easier to maintain when it fits naturally into an existing routine.",
+      "cn": "良好习惯自然融入既有规律时更容易坚持。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Habits are deliberate choices that can gradually become part of the environment in which future choices are made.",
+      "cn": "习惯可能源于有意识的选择，并逐渐成为未来做选择的环境的一部分。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I set aside a regular block of time for focused work.",
+      "cn": "我留出固定时间进行专注工作。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Habit formation can be examined by observing repetition and changes in behaviour across contexts.",
+      "cn": "可通过观察重复情况与不同情境中的行为变化来研究习惯形成。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Our routines reveal not only what we intend to value but what we actually make room for in life.",
+      "cn": "日常规律不仅揭示我们想重视什么，还揭示我们实际为生活中的什么腾出空间。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +116,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What habit has improved your life?"
+      "en": "What habit has improved your life?",
+      "cn": "什么习惯改善了你的生活？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Which routine helps your team work more effectively?",
+      "cn": "哪种规律让团队工作更有效？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How could you measure whether a habit persists?",
+      "cn": "如何衡量习惯是否持续？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "How much freedom do our habits give or take away?",
+      "cn": "习惯给我们多少自由，又带走多少？"
     }
   ]
 }

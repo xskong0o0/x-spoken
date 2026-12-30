@@ -17,11 +17,47 @@
       "en": "shared goal",
       "cn": "共同目标",
       "priority": "core"
+    },
+    {
+      "en": "work together",
+      "cn": "合作",
+      "priority": "core"
+    },
+    {
+      "en": "divide tasks",
+      "cn": "分配任务",
+      "priority": "core"
+    },
+    {
+      "en": "take responsibility",
+      "cn": "承担责任",
+      "priority": "core"
+    },
+    {
+      "en": "meet a deadline",
+      "cn": "按期完成",
+      "priority": "core"
+    },
+    {
+      "en": "share ideas",
+      "cn": "分享想法",
+      "priority": "essential"
+    },
+    {
+      "en": "clear roles",
+      "cn": "明确角色",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Teamwork combines specialised skills through coordination. Clear goals, ownership and feedback reduce duplication and make disagreements easier to address.",
+      "cn": "团队合作通过协调结合专业技能。清晰目标、责任归属和反馈减少重复并使分歧更易处理。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "A team works best when responsibilities are clear and feedback is welcomed.",
       "cn": "职责明确且欢迎反馈的团队效率最高。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I like working with people who do what they promise.",
+      "cn": "我喜欢与言出必行的人合作。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Effective teamwork depends on clear responsibilities and a shared understanding of the desired outcome.",
+      "cn": "有效的团队合作依赖明确职责与对预期结果的共同理解。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Collective effectiveness emerges when individual strengths can be coordinated without erasing individual judgement.",
+      "cn": "当个体优势能被协调而不抹去个体判断时，集体效能得以产生。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I break a project into clear deliverables and assign ownership to avoid duplicated effort.",
+      "cn": "我将项目分解为清晰交付物并分配责任，避免重复劳动。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Team performance should be evaluated alongside coordination costs and the distribution of contributions.",
+      "cn": "评估团队表现时应同时考虑协调成本及贡献分布。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "A group becomes a team not simply by sharing a task, but by developing a shared commitment to its outcome.",
+      "cn": "团队不仅因为共享任务而形成，还需要对结果形成共同承诺。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes a team effective?"
+      "en": "What makes a team effective?",
+      "cn": "什么使团队高效？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you handle unclear ownership in a project?",
+      "cn": "如何处理项目中责任归属不明确的问题？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can group contributions be evaluated fairly?",
+      "cn": "如何公平评估小组贡献？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "When does collaboration inhibit independent thinking?",
+      "cn": "合作何时会抑制独立思考？"
     }
   ]
 }

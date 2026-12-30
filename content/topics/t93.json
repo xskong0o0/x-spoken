@@ -17,11 +17,37 @@
       "en": "economic incentives",
       "cn": "经济激励",
       "priority": "core"
+    },
+    {
+      "en": "supply and demand",
+      "cn": "供给与需求",
+      "priority": "core"
+    },
+    {
+      "en": "economic growth",
+      "cn": "经济增长",
+      "priority": "core"
+    },
+    {
+      "en": "cost of living",
+      "cn": "生活成本",
+      "priority": "core"
+    },
+    {
+      "en": "labour market",
+      "cn": "劳动力市场",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Economics examines how people and institutions allocate limited resources under constraints. Economic indicators capture different aspects of activity and wellbeing.",
+      "cn": "经济学研究人和组织如何在约束下分配有限资源。经济指标捕捉经济活动与福祉的不同方面。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +56,54 @@
       "en": "Incentives influence behaviour, but they do not capture every human motivation.",
       "cn": "激励影响行为，却无法涵盖所有人类动机。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Prices often influence what people choose to buy.",
+      "cn": "价格经常影响人们选择购买什么。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Economic decisions involve trade-offs because using resources for one purpose limits their use for another.",
+      "cn": "经济决策涉及取舍，因为将资源用于一个目的会限制用于其他目的。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Economic systems reveal how individual incentives and institutional arrangements combine to produce collective outcomes.",
+      "cn": "经济系统揭示个体激励与制度安排如何结合产生集体结果。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I compare expected benefits with opportunity costs when allocating project resources.",
+      "cn": "分配项目资源时我比较预期收益与机会成本。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Economic comparisons should clarify assumptions, measurement choices and distributional effects.",
+      "cn": "经济比较应明确假设、测量选择与分配影响。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Economic efficiency is one objective, but it does not by itself determine a just outcome.",
+      "cn": "经济效率是一个目标，但不能单独决定公平结果。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +111,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How do incentives shape decisions?"
+      "en": "How do incentives shape decisions?",
+      "cn": "激励如何塑造决策？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you decide between competing uses of a limited budget?",
+      "cn": "如何在有限预算的竞争用途间决策？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "Why can different economic indicators suggest different conclusions?",
+      "cn": "不同经济指标为何可能提示不同结论？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Should economic growth always be the main objective?",
+      "cn": "经济增长应始终是主要目标吗？"
     }
   ]
 }

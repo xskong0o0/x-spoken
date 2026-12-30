@@ -1,18 +1,482 @@
 [
-{"id":"f01","function":"Give an opinion","cn":"提出观点","en":"From my perspective, ...","meaning":"从我的角度来看……","example":"From my perspective, the most important factor is long-term value.","exampleCN":"从我的角度来看，最重要的因素是长期价值。","priority":"core"},
-{"id":"f02","function":"Explain a reason","cn":"解释原因","en":"The main reason is that ...","meaning":"主要原因是……","example":"The main reason is that the current approach is difficult to maintain.","exampleCN":"主要原因是目前的方法难以维护。","priority":"core"},
-{"id":"f03","function":"Give an example","cn":"举例说明","en":"A good example of this is ...","meaning":"这方面一个很好的例子是……","example":"A good example of this is the way people use online learning. ","exampleCN":"一个很好的例子是人们使用在线学习的方式。","priority":"core"},
-{"id":"f04","function":"Compare","cn":"对比","en":"The key difference lies in ...","meaning":"关键区别在于……","example":"The key difference lies in how the two methods handle uncertainty.","exampleCN":"关键区别在于两种方法如何处理不确定性。","priority":"core"},
-{"id":"f05","function":"Clarify the essence","cn":"澄清本质","en":"Essentially, ...","meaning":"本质上……","example":"Essentially, we are trying to solve the same problem from different angles.","exampleCN":"本质上，我们正在从不同角度尝试解决同一个问题。","priority":"core"},
-{"id":"f06","function":"Describe a consequence","cn":"表达后果","en":"This leads to ...","meaning":"这导致……","example":"This leads to unnecessary complexity.","exampleCN":"这导致不必要的复杂性。","priority":"core"},
-{"id":"f07","function":"Qualify a claim","cn":"表达条件","en":"It largely depends on ...","meaning":"这很大程度取决于……","example":"It largely depends on the context in which the tool is used.","exampleCN":"这很大程度取决于工具的使用情境。","priority":"core"},
-{"id":"f08","function":"Add a consideration","cn":"补充观点","en":"Another factor to consider is ...","meaning":"另一个需要考虑的因素是……","example":"Another factor to consider is accessibility.","exampleCN":"另一个需要考虑的因素是可达性。","priority":"core"},
-{"id":"f09","function":"Identify uncertainty","cn":"指出不确定性","en":"What remains unclear is ...","meaning":"尚不清楚的是……","example":"What remains unclear is whether the results generalise.","exampleCN":"尚不清楚的是这些结果能否泛化。","priority":"essential"},
-{"id":"f10","function":"Weigh two sides","cn":"辩证分析","en":"On the one hand, ... On the other hand, ...","meaning":"一方面……另一方面……","example":"On the one hand, automation saves time. On the other hand, it introduces new responsibilities.","exampleCN":"一方面，自动化节省时间。另一方面，它引入了新的责任。","priority":"core"},
-{"id":"f11","function":"Balance priorities","cn":"权衡","en":"We need to strike a balance between ... and ...","meaning":"我们需要在……与……之间取得平衡。","example":"We need to strike a balance between simplicity and flexibility.","exampleCN":"我们需要在简洁性与灵活性之间取得平衡。","priority":"essential"},
-{"id":"f12","function":"Conclude","cn":"总结","en":"Ultimately, ...","meaning":"归根结底……","example":"Ultimately, the goal is to make better decisions.","exampleCN":"归根结底，目标是做出更好的决策。","priority":"core"},
-{"id":"f13","function":"Ask for clarification","cn":"请求澄清","en":"Could you clarify what you mean by ...?","meaning":"你能解释一下……是什么意思吗？","example":"Could you clarify what you mean by reliable performance?","exampleCN":"你能解释一下可靠表现是什么意思吗？","priority":"core"},
-{"id":"f14","function":"Disagree politely","cn":"礼貌表达分歧","en":"I see your point, but ...","meaning":"我理解你的观点，不过……","example":"I see your point, but I think we need stronger evidence.","exampleCN":"我理解你的观点，不过我认为我们需要更强的证据。","priority":"core"},
-{"id":"f15","function":"Reframe a problem","cn":"重新表述问题","en":"The real challenge is not ... but ...","meaning":"真正的挑战不在于……而在于……","example":"The real challenge is not collecting information but deciding what matters.","exampleCN":"真正的挑战不在于收集信息，而在于判断什么重要。","priority":"essential"},
-{"id":"f16","function":"Specify a limitation","cn":"限定适用范围","en":"This applies primarily to ...","meaning":"这主要适用于……","example":"This applies primarily to situations where the available data are limited.","exampleCN":"这主要适用于可用数据有限的情形。","priority":"essential"}
+  {
+    "id": "f01",
+    "function": "Give an opinion",
+    "cn": "提出观点",
+    "en": "From my perspective, ...",
+    "meaning": "从我的角度来看……",
+    "example": "From my perspective, the most important factor is long-term value.",
+    "exampleCN": "从我的角度来看，最重要的因素是长期价值。",
+    "priority": "core"
+  },
+  {
+    "id": "f02",
+    "function": "Explain a reason",
+    "cn": "解释原因",
+    "en": "The main reason is that ...",
+    "meaning": "主要原因是……",
+    "example": "The main reason is that the current approach is difficult to maintain.",
+    "exampleCN": "主要原因是目前的方法难以维护。",
+    "priority": "core"
+  },
+  {
+    "id": "f03",
+    "function": "Give an example",
+    "cn": "举例说明",
+    "en": "A good example of this is ...",
+    "meaning": "这方面一个很好的例子是……",
+    "example": "A good example of this is the way people use online learning. ",
+    "exampleCN": "一个很好的例子是人们使用在线学习的方式。",
+    "priority": "core"
+  },
+  {
+    "id": "f04",
+    "function": "Compare",
+    "cn": "对比",
+    "en": "The key difference lies in ...",
+    "meaning": "关键区别在于……",
+    "example": "The key difference lies in how the two methods handle uncertainty.",
+    "exampleCN": "关键区别在于两种方法如何处理不确定性。",
+    "priority": "core"
+  },
+  {
+    "id": "f05",
+    "function": "Clarify the essence",
+    "cn": "澄清本质",
+    "en": "Essentially, ...",
+    "meaning": "本质上……",
+    "example": "Essentially, we are trying to solve the same problem from different angles.",
+    "exampleCN": "本质上，我们正在从不同角度尝试解决同一个问题。",
+    "priority": "core"
+  },
+  {
+    "id": "f06",
+    "function": "Describe a consequence",
+    "cn": "表达后果",
+    "en": "This leads to ...",
+    "meaning": "这导致……",
+    "example": "This leads to unnecessary complexity.",
+    "exampleCN": "这导致不必要的复杂性。",
+    "priority": "core"
+  },
+  {
+    "id": "f07",
+    "function": "Qualify a claim",
+    "cn": "表达条件",
+    "en": "It largely depends on ...",
+    "meaning": "这很大程度取决于……",
+    "example": "It largely depends on the context in which the tool is used.",
+    "exampleCN": "这很大程度取决于工具的使用情境。",
+    "priority": "core"
+  },
+  {
+    "id": "f08",
+    "function": "Add a consideration",
+    "cn": "补充观点",
+    "en": "Another factor to consider is ...",
+    "meaning": "另一个需要考虑的因素是……",
+    "example": "Another factor to consider is accessibility.",
+    "exampleCN": "另一个需要考虑的因素是可达性。",
+    "priority": "core"
+  },
+  {
+    "id": "f09",
+    "function": "Identify uncertainty",
+    "cn": "指出不确定性",
+    "en": "What remains unclear is ...",
+    "meaning": "尚不清楚的是……",
+    "example": "What remains unclear is whether the results generalise.",
+    "exampleCN": "尚不清楚的是这些结果能否泛化。",
+    "priority": "essential"
+  },
+  {
+    "id": "f10",
+    "function": "Weigh two sides",
+    "cn": "辩证分析",
+    "en": "On the one hand, ... On the other hand, ...",
+    "meaning": "一方面……另一方面……",
+    "example": "On the one hand, automation saves time. On the other hand, it introduces new responsibilities.",
+    "exampleCN": "一方面，自动化节省时间。另一方面，它引入了新的责任。",
+    "priority": "core"
+  },
+  {
+    "id": "f11",
+    "function": "Balance priorities",
+    "cn": "权衡",
+    "en": "We need to strike a balance between ... and ...",
+    "meaning": "我们需要在……与……之间取得平衡。",
+    "example": "We need to strike a balance between simplicity and flexibility.",
+    "exampleCN": "我们需要在简洁性与灵活性之间取得平衡。",
+    "priority": "essential"
+  },
+  {
+    "id": "f12",
+    "function": "Conclude",
+    "cn": "总结",
+    "en": "Ultimately, ...",
+    "meaning": "归根结底……",
+    "example": "Ultimately, the goal is to make better decisions.",
+    "exampleCN": "归根结底，目标是做出更好的决策。",
+    "priority": "core"
+  },
+  {
+    "id": "f13",
+    "function": "Ask for clarification",
+    "cn": "请求澄清",
+    "en": "Could you clarify what you mean by ...?",
+    "meaning": "你能解释一下……是什么意思吗？",
+    "example": "Could you clarify what you mean by reliable performance?",
+    "exampleCN": "你能解释一下可靠表现是什么意思吗？",
+    "priority": "core"
+  },
+  {
+    "id": "f14",
+    "function": "Disagree politely",
+    "cn": "礼貌表达分歧",
+    "en": "I see your point, but ...",
+    "meaning": "我理解你的观点，不过……",
+    "example": "I see your point, but I think we need stronger evidence.",
+    "exampleCN": "我理解你的观点，不过我认为我们需要更强的证据。",
+    "priority": "core"
+  },
+  {
+    "id": "f15",
+    "function": "Reframe a problem",
+    "cn": "重新表述问题",
+    "en": "The real challenge is not ... but ...",
+    "meaning": "真正的挑战不在于……而在于……",
+    "example": "The real challenge is not collecting information but deciding what matters.",
+    "exampleCN": "真正的挑战不在于收集信息，而在于判断什么重要。",
+    "priority": "essential"
+  },
+  {
+    "id": "f16",
+    "function": "Specify a limitation",
+    "cn": "限定适用范围",
+    "en": "This applies primarily to ...",
+    "meaning": "这主要适用于……",
+    "example": "This applies primarily to situations where the available data are limited.",
+    "exampleCN": "这主要适用于可用数据有限的情形。",
+    "priority": "essential"
+  },
+  {
+    "id": "f17",
+    "function": "Introduce a topic",
+    "cn": "引入话题",
+    "en": "I'd like to talk about ...",
+    "meaning": "我想谈谈……",
+    "example": "I'd like to talk about the challenges of learning in a new environment.",
+    "exampleCN": "我想谈谈在新环境中学习的挑战。",
+    "priority": "core"
+  },
+  {
+    "id": "f18",
+    "function": "Explain meaning",
+    "cn": "解释含义",
+    "en": "What I mean by ... is ...",
+    "meaning": "我所说的……是指……",
+    "example": "What I mean by independence is the ability to make informed choices.",
+    "exampleCN": "我所说的独立是作出知情选择的能力。",
+    "priority": "core"
+  },
+  {
+    "id": "f19",
+    "function": "Clarify misunderstanding",
+    "cn": "澄清误解",
+    "en": "Let me put it another way.",
+    "meaning": "让我换个方式说。",
+    "example": "Let me put it another way: the issue is reliability, not speed.",
+    "exampleCN": "让我换个方式说：问题是可靠性，而非速度。",
+    "priority": "core"
+  },
+  {
+    "id": "f20",
+    "function": "Check understanding",
+    "cn": "确认理解",
+    "en": "Have I understood correctly that ...?",
+    "meaning": "我的理解是否正确，即……？",
+    "example": "Have I understood correctly that we need a simpler prototype?",
+    "exampleCN": "我的理解是否正确，我们需要一个更简单的原型？",
+    "priority": "core"
+  },
+  {
+    "id": "f21",
+    "function": "Ask for feedback",
+    "cn": "请求反馈",
+    "en": "What do you think about ...?",
+    "meaning": "你怎么看……？",
+    "example": "What do you think about the proposed design?",
+    "exampleCN": "你怎么看这个拟议设计？",
+    "priority": "core"
+  },
+  {
+    "id": "f22",
+    "function": "Agree with nuance",
+    "cn": "有保留地同意",
+    "en": "I agree in principle, although ...",
+    "meaning": "原则上我同意，不过……",
+    "example": "I agree in principle, although the details still need work.",
+    "exampleCN": "原则上我同意，不过细节仍需完善。",
+    "priority": "core"
+  },
+  {
+    "id": "f23",
+    "function": "Express uncertainty",
+    "cn": "表达不确定",
+    "en": "I'm not entirely sure whether ...",
+    "meaning": "我不完全确定是否……",
+    "example": "I'm not entirely sure whether this approach will scale.",
+    "exampleCN": "我不完全确定这个方法能否扩展。",
+    "priority": "core"
+  },
+  {
+    "id": "f24",
+    "function": "Identify a goal",
+    "cn": "明确目标",
+    "en": "The goal is to ...",
+    "meaning": "目标是……",
+    "example": "The goal is to improve access without adding complexity.",
+    "exampleCN": "目标是改善可达性而不增加复杂性。",
+    "priority": "core"
+  },
+  {
+    "id": "f25",
+    "function": "Specify a requirement",
+    "cn": "说明需求",
+    "en": "What we need is ...",
+    "meaning": "我们需要的是……",
+    "example": "What we need is a clear account of the relevant constraints.",
+    "exampleCN": "我们需要清楚说明相关约束。",
+    "priority": "core"
+  },
+  {
+    "id": "f26",
+    "function": "Describe a process",
+    "cn": "描述过程",
+    "en": "First, ... Then, ... Finally, ...",
+    "meaning": "首先……然后……最后……",
+    "example": "First, define the problem. Then, compare options. Finally, test the solution.",
+    "exampleCN": "首先定义问题，然后比较选项，最后测试方案。",
+    "priority": "core"
+  },
+  {
+    "id": "f27",
+    "function": "Describe experience",
+    "cn": "描述经历",
+    "en": "One experience that shaped my approach was ...",
+    "meaning": "塑造我方法的一段经历是……",
+    "example": "One experience that shaped my approach was working on a difficult team project.",
+    "exampleCN": "塑造我方法的一段经历是参与一个困难的团队项目。",
+    "priority": "core"
+  },
+  {
+    "id": "f28",
+    "function": "Make a preference",
+    "cn": "表达偏好",
+    "en": "I'd rather ... than ...",
+    "meaning": "我宁愿……而不是……",
+    "example": "I'd rather understand the reason than memorise the answer.",
+    "exampleCN": "我宁愿理解原因而不是背答案。",
+    "priority": "core"
+  },
+  {
+    "id": "f29",
+    "function": "Suggest a solution",
+    "cn": "提出方案",
+    "en": "One possible way forward is to ...",
+    "meaning": "一种可行的推进方式是……",
+    "example": "One possible way forward is to test a small prototype first.",
+    "exampleCN": "一种可行方式是先测试小型原型。",
+    "priority": "core"
+  },
+  {
+    "id": "f30",
+    "function": "Compare advantages",
+    "cn": "比较优势",
+    "en": "The advantage of ... is that ...",
+    "meaning": "……的优势在于……",
+    "example": "The advantage of a written proposal is that it allows time for reflection.",
+    "exampleCN": "书面提案的优势在于允许留出反思时间。",
+    "priority": "core"
+  },
+  {
+    "id": "f31",
+    "function": "Provide evidence",
+    "cn": "提供证据",
+    "en": "The available evidence suggests that ...",
+    "meaning": "现有证据表明……",
+    "example": "The available evidence suggests that the change helped in the tested cases.",
+    "exampleCN": "现有证据表明这一改变在测试案例中有帮助。",
+    "priority": "essential"
+  },
+  {
+    "id": "f32",
+    "function": "Limit a claim",
+    "cn": "限定主张",
+    "en": "This does not necessarily mean that ...",
+    "meaning": "这并不一定意味着……",
+    "example": "This does not necessarily mean that the same method will work elsewhere.",
+    "exampleCN": "这并不一定意味着同一方法在别处也有效。",
+    "priority": "core"
+  },
+  {
+    "id": "f33",
+    "function": "Distinguish concepts",
+    "cn": "区分概念",
+    "en": "We need to distinguish between ... and ...",
+    "meaning": "我们需要区分……与……",
+    "example": "We need to distinguish between correlation and causation.",
+    "exampleCN": "我们需要区分相关与因果。",
+    "priority": "essential"
+  },
+  {
+    "id": "f34",
+    "function": "State an assumption",
+    "cn": "声明假设",
+    "en": "This assumes that ...",
+    "meaning": "这假设……",
+    "example": "This assumes that the available information is complete.",
+    "exampleCN": "这假设可用信息完整。",
+    "priority": "essential"
+  },
+  {
+    "id": "f35",
+    "function": "Challenge an assumption",
+    "cn": "质疑假设",
+    "en": "What if that assumption does not hold?",
+    "meaning": "如果这一假设不成立怎么办？",
+    "example": "What if the assumption about user behaviour does not hold?",
+    "exampleCN": "如果关于用户行为的假设不成立怎么办？",
+    "priority": "essential"
+  },
+  {
+    "id": "f36",
+    "function": "Discuss trade-offs",
+    "cn": "讨论取舍",
+    "en": "There is a trade-off between ... and ...",
+    "meaning": "……与……之间存在取舍。",
+    "example": "There is a trade-off between speed and the depth of evaluation.",
+    "exampleCN": "速度与评估深度之间存在取舍。",
+    "priority": "essential"
+  },
+  {
+    "id": "f37",
+    "function": "Explain a limitation",
+    "cn": "说明局限",
+    "en": "One limitation of this approach is ...",
+    "meaning": "这种方法的一项局限是……",
+    "example": "One limitation of this approach is its reliance on a narrow evaluation set.",
+    "exampleCN": "这种方法的一项局限是依赖范围狭窄的评估集。",
+    "priority": "essential"
+  },
+  {
+    "id": "f38",
+    "function": "Describe impact",
+    "cn": "描述影响",
+    "en": "This makes it possible to ...",
+    "meaning": "这使得……成为可能。",
+    "example": "This makes it possible to compare alternatives more systematically.",
+    "exampleCN": "这使得能够更系统地比较替代方案。",
+    "priority": "core"
+  },
+  {
+    "id": "f39",
+    "function": "Express causality carefully",
+    "cn": "谨慎表达因果",
+    "en": "One possible explanation is that ...",
+    "meaning": "一种可能的解释是……",
+    "example": "One possible explanation is that the two groups differ in prior experience.",
+    "exampleCN": "一种可能解释是两组先前经历不同。",
+    "priority": "essential"
+  },
+  {
+    "id": "f40",
+    "function": "Introduce a contrast",
+    "cn": "引入对比",
+    "en": "By contrast, ...",
+    "meaning": "相比之下……",
+    "example": "By contrast, the second method prioritises consistency.",
+    "exampleCN": "相比之下，第二种方法优先考虑一致性。",
+    "priority": "core"
+  },
+  {
+    "id": "f41",
+    "function": "Rephrase a conclusion",
+    "cn": "重新表述结论",
+    "en": "In other words, ...",
+    "meaning": "换言之……",
+    "example": "In other words, we have solved one part of the larger problem.",
+    "exampleCN": "换言之，我们解决了更大问题中的一部分。",
+    "priority": "core"
+  },
+  {
+    "id": "f42",
+    "function": "Generalise cautiously",
+    "cn": "谨慎泛化",
+    "en": "Whether this generalises depends on ...",
+    "meaning": "这能否泛化取决于……",
+    "example": "Whether this generalises depends on the conditions in the new setting.",
+    "exampleCN": "这能否泛化取决于新情境的条件。",
+    "priority": "extended"
+  },
+  {
+    "id": "f43",
+    "function": "Define evaluation",
+    "cn": "定义评估",
+    "en": "We should evaluate ... in terms of ...",
+    "meaning": "我们应从……方面评估……",
+    "example": "We should evaluate the system in terms of reliability and usability.",
+    "exampleCN": "我们应从可靠性与易用性评估系统。",
+    "priority": "essential"
+  },
+  {
+    "id": "f44",
+    "function": "Recognise alternatives",
+    "cn": "认可替代解释",
+    "en": "An alternative interpretation is ...",
+    "meaning": "另一种解释是……",
+    "example": "An alternative interpretation is that the result reflects a difference in context.",
+    "exampleCN": "另一种解释是结果反映语境差异。",
+    "priority": "extended"
+  },
+  {
+    "id": "f45",
+    "function": "Describe a mechanism",
+    "cn": "描述机制",
+    "en": "The underlying mechanism may involve ...",
+    "meaning": "底层机制可能涉及……",
+    "example": "The underlying mechanism may involve a change in how information is represented.",
+    "exampleCN": "底层机制可能涉及信息表示方式的变化。",
+    "priority": "extended"
+  },
+  {
+    "id": "f46",
+    "function": "Raise an ethical question",
+    "cn": "提出伦理问题",
+    "en": "This raises the question of whether ...",
+    "meaning": "这提出了是否……的问题。",
+    "example": "This raises the question of whether access is distributed fairly.",
+    "exampleCN": "这提出了获取机会是否公平的问题。",
+    "priority": "extended"
+  },
+  {
+    "id": "f47",
+    "function": "Integrate perspectives",
+    "cn": "整合观点",
+    "en": "These two perspectives are not necessarily incompatible.",
+    "meaning": "这两个视角并非必然不相容。",
+    "example": "Efficiency and simplicity are not necessarily incompatible if the design is thoughtful.",
+    "exampleCN": "如果设计周到，效率与简洁并非必然不相容。",
+    "priority": "essential"
+  },
+  {
+    "id": "f48",
+    "function": "Reflect on a principle",
+    "cn": "反思原则",
+    "en": "The significance of ... lies not merely in ... but in ...",
+    "meaning": "……的意义不仅在于……还在于……",
+    "example": "The significance of education lies not merely in gaining knowledge but in developing intellectual autonomy.",
+    "exampleCN": "教育的意义不仅在于获取知识，还在于培养智识自主性。",
+    "priority": "extended"
+  }
 ]

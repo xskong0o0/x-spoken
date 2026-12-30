@@ -17,11 +17,37 @@
       "en": "creative process",
       "cn": "创作过程",
       "priority": "core"
+    },
+    {
+      "en": "come up with an idea",
+      "cn": "想出点子",
+      "priority": "core"
+    },
+    {
+      "en": "think outside the box",
+      "cn": "跳出常规",
+      "priority": "core"
+    },
+    {
+      "en": "explore possibilities",
+      "cn": "探索可能性",
+      "priority": "essential"
+    },
+    {
+      "en": "experiment freely",
+      "cn": "自由尝试",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Creativity can involve generating, combining and refining ideas under constraints. Novelty is more useful when connected to a purpose or context.",
+      "cn": "创造力可涉及在约束下生成、组合和完善想法。创新与目的或语境相连时更有用。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +56,54 @@
       "en": "Creativity often emerges from connecting ideas that were previously considered unrelated.",
       "cn": "创造力常源于连接原先被视为无关的想法。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy combining familiar ideas in unexpected ways.",
+      "cn": "我喜欢以出人意料的方式组合熟悉思想。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Creative work benefits from both divergent exploration and critical evaluation.",
+      "cn": "创意工作受益于发散探索与批判性评估。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Creativity often emerges from recognising relationships between ideas that were previously considered separate.",
+      "cn": "创造力往往源于发现原先被视为分离的思想之间的关系。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I encourage exploration early in a project before narrowing the solution space.",
+      "cn": "我鼓励项目初期探索，再逐步缩小方案空间。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Creativity research should distinguish novelty from usefulness and contextual relevance.",
+      "cn": "创造力研究应区分新颖性、实用性和语境相关性。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Originality is not necessarily the creation of something from nothing, but a transformation of existing possibilities.",
+      "cn": "原创不一定凭空创造，而是转化既有可能性。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +111,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Can creativity be developed?"
+      "en": "Can creativity be developed?",
+      "cn": "创造力能培养吗？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe how you would encourage creativity in a team.",
+      "cn": "描述如何鼓励团队创造力。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How could creative outcomes be evaluated?",
+      "cn": "如何评估创意成果？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Is creativity compatible with strict constraints?",
+      "cn": "创造力与严格约束兼容吗？"
     }
   ]
 }

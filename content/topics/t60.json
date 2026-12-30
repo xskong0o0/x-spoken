@@ -17,11 +17,52 @@
       "en": "cinematic technique",
       "cn": "电影技法",
       "priority": "core"
+    },
+    {
+      "en": "plot development",
+      "cn": "情节发展",
+      "priority": "core"
+    },
+    {
+      "en": "cinematography",
+      "cn": "电影摄影",
+      "priority": "core"
+    },
+    {
+      "en": "visual narrative",
+      "cn": "视觉叙事",
+      "priority": "core"
+    },
+    {
+      "en": "character development",
+      "cn": "人物发展",
+      "priority": "core"
+    },
+    {
+      "en": "film editing",
+      "cn": "剪辑",
+      "priority": "essential"
+    },
+    {
+      "en": "screenplay",
+      "cn": "剧本",
+      "priority": "essential"
+    },
+    {
+      "en": "thought-provoking",
+      "cn": "发人深省",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Film combines image, movement, editing, dialogue and sound. Meaning emerges from both individual frames and their sequence.",
+      "cn": "电影结合图像、运动、剪辑、对白与声音。意义从单个镜头及其序列产生。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "A short film can be compelling when every visual detail serves the central idea.",
       "cn": "当每个视觉细节都服务于核心思想时，短片就能引人入胜。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy short films with surprising ideas.",
+      "cn": "我喜欢思想出人意料的短片。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A powerful film can communicate a complex idea through carefully chosen images and timing.",
+      "cn": "有力的电影能通过精心选择的图像与时机传达复杂思想。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Cinema constructs an experience of time, making sequence itself a medium of meaning.",
+      "cn": "电影构建时间体验，使序列本身成为意义媒介。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A concise visual sequence can communicate a project narrative more effectively than excessive text.",
+      "cn": "简洁视觉序列可比过多文字更有效传达项目叙事。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Film analysis can examine how editing changes the interpretation of a scene.",
+      "cn": "电影分析可考察剪辑如何改变场景诠释。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Fiction enables us to consider possibilities without requiring them to be historical facts.",
+      "cn": "虚构让我们考虑可能性，而不要求它们是历史事实。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes a short film powerful?"
+      "en": "What makes a short film powerful?",
+      "cn": "什么使短片有感染力？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Pitch an original short film idea.",
+      "cn": "介绍一个原创短片创意。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How does editing influence meaning?",
+      "cn": "剪辑如何影响意义？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why can fictional stories feel real?",
+      "cn": "虚构故事为何令人感到真实？"
     }
   ]
 }

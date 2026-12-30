@@ -17,11 +17,62 @@
       "en": "spontaneous expression",
       "cn": "自发表达",
       "priority": "core"
+    },
+    {
+      "en": "build vocabulary",
+      "cn": "积累词汇",
+      "priority": "core"
+    },
+    {
+      "en": "practise speaking",
+      "cn": "练习口语",
+      "priority": "core"
+    },
+    {
+      "en": "learn in context",
+      "cn": "在语境中学习",
+      "priority": "core"
+    },
+    {
+      "en": "make mistakes",
+      "cn": "犯错",
+      "priority": "core"
+    },
+    {
+      "en": "natural expression",
+      "cn": "自然表达",
+      "priority": "essential"
+    },
+    {
+      "en": "language proficiency",
+      "cn": "语言熟练度",
+      "priority": "essential"
+    },
+    {
+      "en": "express an idea in my own words",
+      "cn": "用自己的话表达思想",
+      "priority": "core"
+    },
+    {
+      "en": "retrieve language spontaneously",
+      "cn": "自发提取语言",
+      "priority": "core"
+    },
+    {
+      "en": "practise across contexts",
+      "cn": "跨语境练习",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Language learning combines exposure, retrieval, feedback and use. Knowing a word's meaning differs from using it accurately and spontaneously.",
+      "cn": "语言学习结合接触、提取、反馈与使用。知道词义不同于准确、自发地运用它。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +81,111 @@
       "en": "I find that organising ideas before speaking is more useful than memorising isolated sentences.",
       "cn": "我发现说话前组织思路比背孤立句子更有用。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I learn useful phrases and try to use them in conversation.",
+      "cn": "我学习实用短语并尝试在交谈中使用。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Learning expressions in context can help bridge the gap between recognising language and producing it independently.",
+      "cn": "在语境中学习表达有助于弥合识别语言与自主输出的差距。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Language is not merely a code to memorise but a means of organising and communicating thought.",
+      "cn": "语言不只是一套需要记忆的符号，也是组织和沟通思想的手段。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I practise explaining familiar professional problems in clear English.",
+      "cn": "我练习用清晰英语解释熟悉的职业问题。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Language assessment should distinguish receptive knowledge from productive ability.",
+      "cn": "语言评估应区分接受性知识与产出能力。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Learning another language may make us more aware of how language shapes expression.",
+      "cn": "学习另一种语言可能让我们更意识到语言如何塑造表达。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "I'm practising how to explain my work in English.",
+      "cn": "我在练习用英语解释工作。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Professional language development should prioritise reusable communicative functions that enable reasoning across unfamiliar situations.",
+      "cn": "职业语言发展应优先支持跨陌生情境推理的可复用沟通功能。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "We're testing whether learners can use phrases in new contexts.",
+      "cn": "我们在测试学习者能否在新语境运用短语。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Language-learning evaluation should distinguish memorised performance from the productive capacity to generalise expressions across contexts.",
+      "cn": "语言学习评估应区分记忆表现与跨语境泛化表达的产出能力。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "Knowing a word doesn't always mean you can use it.",
+      "cn": "知道单词不总意味着能运用。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "As learners develop greater expressive flexibility, language becomes a tool for constructing explanations rather than recalling predetermined answers.",
+      "cn": "学习者表达灵活性增强时，语言成为构建解释而非回忆预定答案的工具。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "I think the most efficient way to improve speaking is to learn expressions that can be reused across many situations and then practise expressing actual ideas. For example, rather than memorising one answer to an education question, I learn patterns for comparing alternatives, explaining reasons and giving examples. These transfer to work, research and ordinary conversation. Consistent active use helps make the language more natural.",
+      "cn": "我认为提升口语的高效方法是学习可跨多个情境复用的表达，并练习表达真实思想。例如，与其背一个教育问题答案，我学习比较选项、解释原因和举例的句式。这些可以迁移到工作、科研与日常交谈。持续主动运用帮助语言更加自然。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +193,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How can someone become a more confident speaker?"
+      "en": "How can someone become a more confident speaker?",
+      "cn": "一个人如何成为更自信的英语表达者？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Explain your strategy for improving professional English.",
+      "cn": "解释提升职业英语的策略。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How would you measure transfer from vocabulary learning to speaking?",
+      "cn": "如何衡量词汇学习到口语的迁移？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What is the relationship between language and thought?",
+      "cn": "语言和思想有什么关系？"
     }
   ]
 }

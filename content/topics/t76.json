@@ -17,11 +17,52 @@
       "en": "knowledge exchange",
       "cn": "知识交流",
       "priority": "core"
+    },
+    {
+      "en": "join a community",
+      "cn": "加入社区",
+      "priority": "core"
+    },
+    {
+      "en": "share knowledge",
+      "cn": "分享知识",
+      "priority": "core"
+    },
+    {
+      "en": "community guidelines",
+      "cn": "社区规范",
+      "priority": "core"
+    },
+    {
+      "en": "constructive discussion",
+      "cn": "建设性讨论",
+      "priority": "core"
+    },
+    {
+      "en": "moderation",
+      "cn": "管理审核",
+      "priority": "essential"
+    },
+    {
+      "en": "common interests",
+      "cn": "共同兴趣",
+      "priority": "essential"
+    },
+    {
+      "en": "build trust",
+      "cn": "建立信任",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Online communities allow people with shared interests to interact across distance. Norms and moderation affect safety, trust and quality of discussion.",
+      "cn": "线上社区让有共同兴趣的人跨距离互动。规范和管理影响安全、信任和讨论质量。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "The best communities reward helpful contributions rather than mere popularity.",
       "cn": "最好的社区奖励有帮助的贡献，而不仅仅是人气。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy online groups where people share useful ideas.",
+      "cn": "我喜欢分享有用想法的线上群组。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A healthy online community encourages constructive disagreement while maintaining clear boundaries.",
+      "cn": "健康线上社区鼓励建设性分歧，同时保持明确边界。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Digital communities show that belonging can emerge from shared purposes rather than physical proximity.",
+      "cn": "数字社区说明归属可源于共同目的而非物理距离。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "Clear contribution guidelines can improve collaboration in an online project.",
+      "cn": "清晰贡献指南可以改善线上项目协作。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Community research can examine participation patterns and moderation outcomes.",
+      "cn": "社区研究可考察参与模式和管理结果。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "A community's character is shaped by the behaviour it encourages and the behaviour it tolerates.",
+      "cn": "社区性质由其鼓励和容忍的行为塑造。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes an online community valuable?"
+      "en": "What makes an online community valuable?",
+      "cn": "什么使线上社区有价值？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you establish norms for a project community?",
+      "cn": "如何为项目社区建立规范？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What makes online discussions constructive?",
+      "cn": "什么让线上讨论具有建设性？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Can belonging exist without agreement?",
+      "cn": "没有一致意见也能有归属吗？"
     }
   ]
 }

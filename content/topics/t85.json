@@ -17,11 +17,42 @@
       "en": "animal welfare",
       "cn": "动物福利",
       "priority": "core"
+    },
+    {
+      "en": "wildlife",
+      "cn": "野生动物",
+      "priority": "core"
+    },
+    {
+      "en": "natural habitat",
+      "cn": "自然栖息地",
+      "priority": "core"
+    },
+    {
+      "en": "domesticated animals",
+      "cn": "家养动物",
+      "priority": "essential"
+    },
+    {
+      "en": "adapt to surroundings",
+      "cn": "适应环境",
+      "priority": "essential"
+    },
+    {
+      "en": "protect species",
+      "cn": "保护物种",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Animals show diverse behaviours and adaptations shaped by their environments. Studying behaviour requires careful observation without assuming human-like motives.",
+      "cn": "动物表现出受环境塑造的多样行为与适应。研究行为需仔细观察而不假定类人动机。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +61,54 @@
       "en": "Observing animals reminds us that intelligence takes many different forms.",
       "cn": "观察动物提醒我们，智能有多种不同形式。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy observing animals in their natural surroundings.",
+      "cn": "我喜欢在自然环境中观察动物。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Protecting wildlife requires attention to habitats as well as individual animals.",
+      "cn": "保护野生动物需要同时关注栖息地与个体动物。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Animals challenge the assumption that intelligence and meaningful experience must take familiar human forms.",
+      "cn": "动物挑战智能和有意义体验必须采用熟悉人类形式的假设。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A development plan should account for potential effects on local wildlife.",
+      "cn": "开发计划应考虑对当地野生动物的潜在影响。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Animal behaviour research should distinguish observed actions from inferred mental states.",
+      "cn": "动物行为研究应区分观察到的行为与推断的心理状态。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Respect for other living beings invites reflection on the boundaries of human responsibility.",
+      "cn": "尊重其他生命引发对人类责任边界的反思。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +116,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What can humans learn by observing animals?"
+      "en": "What can humans learn by observing animals?",
+      "cn": "人类能通过观察动物学到什么？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How could a project reduce disruption to wildlife?",
+      "cn": "项目如何减少对野生动物的干扰？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "Why is careful interpretation important in animal behaviour research?",
+      "cn": "动物行为研究为何需要谨慎解释？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What responsibilities do humans have towards other species?",
+      "cn": "人对其他物种有什么责任？"
     }
   ]
 }

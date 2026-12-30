@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "groups": [
     {
       "id": "g1",
@@ -11,7 +11,7 @@
           "name": "Introductions",
           "cn": "自我介绍",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t1.json"
         },
         {
@@ -19,7 +19,7 @@
           "name": "Personality",
           "cn": "性格",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t2.json"
         },
         {
@@ -27,7 +27,7 @@
           "name": "Childhood",
           "cn": "童年",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t3.json"
         },
         {
@@ -35,7 +35,7 @@
           "name": "Age & Growth",
           "cn": "年龄与成长",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t4.json"
         },
         {
@@ -43,7 +43,7 @@
           "name": "Appearance",
           "cn": "外貌",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t5.json"
         },
         {
@@ -51,7 +51,7 @@
           "name": "Emotions",
           "cn": "情绪",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t6.json"
         },
         {
@@ -59,7 +59,7 @@
           "name": "Habits",
           "cn": "习惯",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t7.json"
         },
         {
@@ -67,7 +67,7 @@
           "name": "Personal Values",
           "cn": "个人价值观",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t8.json"
         }
       ]
@@ -82,7 +82,7 @@
           "name": "Family",
           "cn": "家庭",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t9.json"
         },
         {
@@ -90,7 +90,7 @@
           "name": "Friendship",
           "cn": "友谊",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t10.json"
         },
         {
@@ -98,7 +98,7 @@
           "name": "Communication",
           "cn": "沟通",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t11.json"
         },
         {
@@ -106,7 +106,7 @@
           "name": "Conflict",
           "cn": "冲突",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t12.json"
         },
         {
@@ -114,7 +114,7 @@
           "name": "Neighbours",
           "cn": "邻里",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t13.json"
         },
         {
@@ -122,7 +122,7 @@
           "name": "Celebrations",
           "cn": "庆祝活动",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t14.json"
         },
         {
@@ -130,7 +130,7 @@
           "name": "Teamwork",
           "cn": "团队合作",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t15.json"
         },
         {
@@ -138,7 +138,7 @@
           "name": "Community Service",
           "cn": "社区服务",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t16.json"
         }
       ]
@@ -153,7 +153,7 @@
           "name": "Home",
           "cn": "家",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t17.json"
         },
         {
@@ -161,7 +161,7 @@
           "name": "Housing",
           "cn": "住房",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t18.json"
         },
         {
@@ -169,7 +169,7 @@
           "name": "Shopping",
           "cn": "购物",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t19.json"
         },
         {
@@ -177,7 +177,7 @@
           "name": "Clothing",
           "cn": "服饰",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t20.json"
         },
         {
@@ -185,7 +185,7 @@
           "name": "Money",
           "cn": "金钱",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t21.json"
         },
         {
@@ -193,7 +193,7 @@
           "name": "Time Management",
           "cn": "时间管理",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t22.json"
         },
         {
@@ -201,7 +201,7 @@
           "name": "Getting Around",
           "cn": "出行",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t23.json"
         },
         {
@@ -209,7 +209,7 @@
           "name": "Consumer Choices",
           "cn": "消费选择",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t24.json"
         }
       ]
@@ -224,7 +224,7 @@
           "name": "Cooking",
           "cn": "烹饪",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t25.json"
         },
         {
@@ -232,7 +232,7 @@
           "name": "Eating Out",
           "cn": "外出就餐",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t26.json"
         },
         {
@@ -240,7 +240,7 @@
           "name": "Food Culture",
           "cn": "饮食文化",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t27.json"
         },
         {
@@ -248,7 +248,7 @@
           "name": "Food Systems",
           "cn": "食物系统",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t28.json"
         },
         {
@@ -256,7 +256,7 @@
           "name": "Drinks & Cafés",
           "cn": "饮品与咖啡馆",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t29.json"
         },
         {
@@ -264,7 +264,7 @@
           "name": "Shopping for Food",
           "cn": "采购食材",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t30.json"
         },
         {
@@ -272,7 +272,7 @@
           "name": "Preferences",
           "cn": "个人偏好",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t31.json"
         },
         {
@@ -280,7 +280,7 @@
           "name": "Sustainable Living",
           "cn": "可持续生活",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t32.json"
         }
       ]
@@ -295,7 +295,7 @@
           "name": "Exercise",
           "cn": "运动锻炼",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t33.json"
         },
         {
@@ -303,7 +303,7 @@
           "name": "Rest",
           "cn": "休息",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t34.json"
         },
         {
@@ -311,7 +311,7 @@
           "name": "Healthcare",
           "cn": "医疗",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t35.json"
         },
         {
@@ -319,7 +319,7 @@
           "name": "Mental Wellbeing",
           "cn": "心理福祉",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t36.json"
         },
         {
@@ -327,7 +327,7 @@
           "name": "Accessibility",
           "cn": "无障碍",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t37.json"
         },
         {
@@ -335,7 +335,7 @@
           "name": "Public Health",
           "cn": "公共卫生",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t38.json"
         },
         {
@@ -343,7 +343,7 @@
           "name": "Caregiving",
           "cn": "照护",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t39.json"
         },
         {
@@ -351,7 +351,7 @@
           "name": "Safety",
           "cn": "安全",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t40.json"
         }
       ]
@@ -366,7 +366,7 @@
           "name": "Hobbies",
           "cn": "兴趣爱好",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t41.json"
         },
         {
@@ -374,7 +374,7 @@
           "name": "Sports",
           "cn": "体育",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t42.json"
         },
         {
@@ -382,7 +382,7 @@
           "name": "Photography",
           "cn": "摄影",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t43.json"
         },
         {
@@ -390,7 +390,7 @@
           "name": "Crafts",
           "cn": "手工艺",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t44.json"
         },
         {
@@ -398,7 +398,7 @@
           "name": "Outdoor Activities",
           "cn": "户外活动",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t45.json"
         },
         {
@@ -406,7 +406,7 @@
           "name": "Travel",
           "cn": "旅行",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t46.json"
         },
         {
@@ -414,7 +414,7 @@
           "name": "Accommodation",
           "cn": "住宿",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t47.json"
         },
         {
@@ -422,7 +422,7 @@
           "name": "Entertainment",
           "cn": "娱乐",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t48.json"
         }
       ]
@@ -445,7 +445,7 @@
           "name": "Studying Abroad",
           "cn": "海外学习",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t50.json"
         },
         {
@@ -453,7 +453,7 @@
           "name": "Language Learning",
           "cn": "语言学习",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t51.json"
         },
         {
@@ -461,7 +461,7 @@
           "name": "Research",
           "cn": "科研",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t52.json"
         },
         {
@@ -469,7 +469,7 @@
           "name": "Job Interviews",
           "cn": "面试",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t53.json"
         },
         {
@@ -477,7 +477,7 @@
           "name": "Career Development",
           "cn": "职业发展",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t54.json"
         },
         {
@@ -485,7 +485,7 @@
           "name": "Workplace",
           "cn": "职场",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t55.json"
         },
         {
@@ -493,7 +493,7 @@
           "name": "Problem Solving",
           "cn": "解决问题",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t56.json"
         }
       ]
@@ -508,7 +508,7 @@
           "name": "Reading",
           "cn": "阅读",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t57.json"
         },
         {
@@ -516,7 +516,7 @@
           "name": "Art",
           "cn": "艺术",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t58.json"
         },
         {
@@ -524,7 +524,7 @@
           "name": "Music",
           "cn": "音乐",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t59.json"
         },
         {
@@ -532,7 +532,7 @@
           "name": "Film",
           "cn": "电影",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t60.json"
         },
         {
@@ -540,7 +540,7 @@
           "name": "History",
           "cn": "历史",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t61.json"
         },
         {
@@ -548,7 +548,7 @@
           "name": "Traditions",
           "cn": "传统",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t62.json"
         },
         {
@@ -556,7 +556,7 @@
           "name": "Design",
           "cn": "设计",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t63.json"
         },
         {
@@ -564,7 +564,7 @@
           "name": "Creativity",
           "cn": "创造力",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t64.json"
         }
       ]
@@ -579,7 +579,7 @@
           "name": "Science",
           "cn": "科学",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t65.json"
         },
         {
@@ -587,7 +587,7 @@
           "name": "Artificial Intelligence",
           "cn": "人工智能",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t66.json"
         },
         {
@@ -595,7 +595,7 @@
           "name": "Robotics",
           "cn": "机器人",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t67.json"
         },
         {
@@ -603,7 +603,7 @@
           "name": "Invention",
           "cn": "发明",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t68.json"
         },
         {
@@ -611,7 +611,7 @@
           "name": "Digital Tools",
           "cn": "数字工具",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t69.json"
         },
         {
@@ -619,7 +619,7 @@
           "name": "Privacy",
           "cn": "隐私",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t70.json"
         },
         {
@@ -627,7 +627,7 @@
           "name": "Space Exploration",
           "cn": "太空探索",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t71.json"
         },
         {
@@ -635,7 +635,7 @@
           "name": "Innovation & Ethics",
           "cn": "创新与伦理",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t72.json"
         }
       ]
@@ -650,7 +650,7 @@
           "name": "News",
           "cn": "新闻",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t73.json"
         },
         {
@@ -658,7 +658,7 @@
           "name": "Social Media",
           "cn": "社交媒体",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t74.json"
         },
         {
@@ -666,7 +666,7 @@
           "name": "Advertising",
           "cn": "广告",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t75.json"
         },
         {
@@ -674,7 +674,7 @@
           "name": "Online Communities",
           "cn": "线上社区",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t76.json"
         },
         {
@@ -682,7 +682,7 @@
           "name": "Information Literacy",
           "cn": "信息素养",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t77.json"
         },
         {
@@ -690,7 +690,7 @@
           "name": "Digital Communication",
           "cn": "数字沟通",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t78.json"
         },
         {
@@ -698,7 +698,7 @@
           "name": "Storytelling",
           "cn": "故事叙述",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t79.json"
         },
         {
@@ -706,7 +706,7 @@
           "name": "Publishing",
           "cn": "出版与分享",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t80.json"
         }
       ]
@@ -721,7 +721,7 @@
           "name": "Weather",
           "cn": "天气",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t81.json"
         },
         {
@@ -729,7 +729,7 @@
           "name": "Climate",
           "cn": "气候",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t82.json"
         },
         {
@@ -737,7 +737,7 @@
           "name": "Water",
           "cn": "水资源",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t83.json"
         },
         {
@@ -745,7 +745,7 @@
           "name": "Landscapes",
           "cn": "自然景观",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t84.json"
         },
         {
@@ -753,7 +753,7 @@
           "name": "Animals",
           "cn": "动物",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t85.json"
         },
         {
@@ -761,7 +761,7 @@
           "name": "Plants",
           "cn": "植物",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t86.json"
         },
         {
@@ -769,7 +769,7 @@
           "name": "Environmental Protection",
           "cn": "环境保护",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t87.json"
         },
         {
@@ -777,7 +777,7 @@
           "name": "Natural Hazards",
           "cn": "自然灾害",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t88.json"
         }
       ]
@@ -792,7 +792,7 @@
           "name": "City Life",
           "cn": "城市生活",
           "priority": "core",
-          "status": "seed",
+          "status": "intensive",
           "file": "content/topics/t89.json"
         },
         {
@@ -800,7 +800,7 @@
           "name": "Social Change",
           "cn": "社会变化",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t90.json"
         },
         {
@@ -808,7 +808,7 @@
           "name": "Law & Responsibility",
           "cn": "法律与责任",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t91.json"
         },
         {
@@ -816,7 +816,7 @@
           "name": "Equality & Opportunity",
           "cn": "平等与机会",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t92.json"
         },
         {
@@ -824,7 +824,7 @@
           "name": "Economy",
           "cn": "经济",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t93.json"
         },
         {
@@ -832,7 +832,7 @@
           "name": "Philosophy",
           "cn": "哲学",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t94.json"
         },
         {
@@ -840,7 +840,7 @@
           "name": "Success",
           "cn": "成功",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t95.json"
         },
         {
@@ -848,7 +848,7 @@
           "name": "The Future",
           "cn": "未来",
           "priority": "essential",
-          "status": "seed",
+          "status": "expanded",
           "file": "content/topics/t96.json"
         }
       ]

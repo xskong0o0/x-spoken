@@ -77,6 +77,21 @@
       "en": "transferable knowledge",
       "cn": "可迁移知识",
       "priority": "extended"
+    },
+    {
+      "en": "connect theory with practice",
+      "cn": "连接理论与实践",
+      "priority": "core"
+    },
+    {
+      "en": "apply knowledge to new problems",
+      "cn": "将知识应用于新问题",
+      "priority": "core"
+    },
+    {
+      "en": "question existing assumptions",
+      "cn": "质疑既有假设",
+      "priority": "core"
     }
   ],
   "status": "model",
@@ -207,6 +222,15 @@
       "en": "Education is fundamentally a process of epistemic emancipation: developing the capacity to interrogate inherited assumptions, revise one’s worldview and produce knowledge independently.",
       "cn": "教育本质上是一种认识上的解放过程：培养审视继承的假设、修正世界观和独立创造知识的能力。",
       "priority": "extended"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "I believe education should cultivate the ability to learn independently. Acquiring facts is necessary, but facts alone are not sufficient when the problems we encounter change. For example, a student who understands why an algorithm works is better prepared to adapt it to a new task than someone who has memorised the procedure. Education should help people question, connect and apply knowledge.",
+      "cn": "我认为教育应培养自主学习能力。获取事实是必要的，但当问题变化时仅靠事实不够。例如，理解算法为何运行的学生比死记过程的学生更有准备将其调整到新任务。教育应帮助人质疑、连接和运用知识。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -214,7 +238,8 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What should education achieve?"
+      "en": "What should education achieve?",
+      "cn": "教育应当实现什么？"
     },
     {
       "id": "p2",

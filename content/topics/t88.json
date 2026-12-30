@@ -17,11 +17,47 @@
       "en": "disaster preparedness",
       "cn": "灾害准备",
       "priority": "core"
+    },
+    {
+      "en": "natural hazard",
+      "cn": "自然灾害风险",
+      "priority": "core"
+    },
+    {
+      "en": "flood risk",
+      "cn": "洪水风险",
+      "priority": "core"
+    },
+    {
+      "en": "preparedness",
+      "cn": "应急准备",
+      "priority": "core"
+    },
+    {
+      "en": "emergency services",
+      "cn": "应急服务",
+      "priority": "essential"
+    },
+    {
+      "en": "community resilience",
+      "cn": "社区韧性",
+      "priority": "essential"
+    },
+    {
+      "en": "recovery effort",
+      "cn": "恢复工作",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Natural hazards become disasters when they intersect with exposed and vulnerable communities. Preparedness, infrastructure and communication can affect consequences.",
+      "cn": "自然危险与暴露且脆弱社区交汇时才成为灾害。准备、基础设施与沟通影响后果。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "Resilient communities plan ahead and make reliable information widely accessible.",
       "cn": "有韧性的社区提前规划并让可靠信息广泛可及。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Clear warnings help people understand when conditions may be dangerous.",
+      "cn": "清晰预警帮助人们理解何时条件可能危险。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Reducing disaster risk involves addressing exposure and vulnerability as well as monitoring hazards.",
+      "cn": "降低灾害风险涉及处理暴露与脆弱性，以及监测危险。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Disasters reveal how social conditions can determine the consequences of physical events.",
+      "cn": "灾害揭示社会条件如何决定物理事件的后果。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A business continuity plan should account for credible disruptions and communication needs.",
+      "cn": "业务连续性计划应考虑可信干扰和沟通需求。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Risk studies distinguish the likelihood of an event from its potential consequences.",
+      "cn": "风险研究区分事件发生可能性与潜在后果。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Resilience concerns the capacity of communities to adapt and recover, not merely withstand disturbance.",
+      "cn": "韧性关乎社区适应与恢复能力，而不仅是抵御干扰。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How can communities prepare for natural hazards?"
+      "en": "How can communities prepare for natural hazards?",
+      "cn": "社区如何为自然危险做准备？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "What should a general business continuity plan consider?",
+      "cn": "一般业务连续性计划应考虑什么？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How do exposure and vulnerability affect disaster risk?",
+      "cn": "暴露和脆弱性如何影响灾害风险？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "How can communities share responsibility in difficult circumstances?",
+      "cn": "社区如何在困难情况下共同承担责任？"
     }
   ]
 }

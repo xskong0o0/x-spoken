@@ -17,11 +17,47 @@
       "en": "changing norms",
       "cn": "变化中的规范",
       "priority": "core"
+    },
+    {
+      "en": "social norms",
+      "cn": "社会规范",
+      "priority": "core"
+    },
+    {
+      "en": "changing attitudes",
+      "cn": "变化态度",
+      "priority": "core"
+    },
+    {
+      "en": "collective action",
+      "cn": "集体行动",
+      "priority": "core"
+    },
+    {
+      "en": "social movement",
+      "cn": "社会运动",
+      "priority": "essential"
+    },
+    {
+      "en": "adapt to new circumstances",
+      "cn": "适应新情况",
+      "priority": "essential"
+    },
+    {
+      "en": "long-term transformation",
+      "cn": "长期转型",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Social change can arise through technology, institutions, cultural shifts and collective action. Different groups may experience changes differently.",
+      "cn": "社会变化可源于技术、制度、文化转变与集体行动。不同群体体验变化方式不同。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "Social change often results from a combination of technological, economic and cultural forces.",
       "cn": "社会变化常源于技术、经济与文化力量的共同作用。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Society changes as people's needs and ideas change.",
+      "cn": "人们需求和思想变化，社会也随之变化。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Social transformation often results from interactions between individual choices and institutional conditions.",
+      "cn": "社会转型往往源于个体选择与制度条件的相互作用。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Social change reveals that many apparently fixed arrangements are historically contingent.",
+      "cn": "社会变化揭示许多看似固定的安排具有历史偶然性。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "Organisations need to adapt practices as social expectations and technologies evolve.",
+      "cn": "随着社会期待与技术演变，组织需要调整实践。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Analysing social change requires distinguishing trends, mechanisms and competing explanations.",
+      "cn": "分析社会变化需要区分趋势、机制和竞争性解释。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Progress is not identical to change; it requires a judgement about what improves human conditions.",
+      "cn": "进步不等于变化，它需要判断什么改善人类条件。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How do societies change over time?"
+      "en": "How do societies change over time?",
+      "cn": "社会如何随时间变化？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How should workplaces respond to changing expectations?",
+      "cn": "职场如何回应变化期待？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can researchers identify drivers of social change?",
+      "cn": "研究者如何识别社会变化驱动因素？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What distinguishes social progress from mere novelty?",
+      "cn": "社会进步与单纯新变化有何区别？"
     }
   ]
 }

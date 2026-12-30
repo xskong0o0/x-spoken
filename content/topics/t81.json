@@ -17,11 +17,42 @@
       "en": "daylight hours",
       "cn": "白昼时长",
       "priority": "core"
+    },
+    {
+      "en": "weather forecast",
+      "cn": "天气预报",
+      "priority": "core"
+    },
+    {
+      "en": "heavy rain",
+      "cn": "大雨",
+      "priority": "core"
+    },
+    {
+      "en": "clear skies",
+      "cn": "晴空",
+      "priority": "core"
+    },
+    {
+      "en": "strong winds",
+      "cn": "强风",
+      "priority": "core"
+    },
+    {
+      "en": "changeable weather",
+      "cn": "多变天气",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Weather describes short-term atmospheric conditions including temperature, wind and precipitation. Forecasts are predictions that can change with new information.",
+      "cn": "天气描述温度、风与降水等短期大气状况。预报是可随新信息变化的预测。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +61,54 @@
       "en": "Weather influences not only what people do but also how they plan their time.",
       "cn": "天气不仅影响人们做什么，也影响他们如何规划时间。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "The weather here changes quite quickly.",
+      "cn": "这里的天气变化很快。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Weather affects daily plans through its influence on travel, comfort and outdoor activities.",
+      "cn": "天气通过影响出行、舒适度和户外活动而影响日常计划。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Weather reminds us that even familiar environments involve processes beyond individual control.",
+      "cn": "天气提醒我们即使熟悉环境也包含超越个人控制的过程。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I check expected weather conditions when planning an outdoor event.",
+      "cn": "规划户外活动时我检查预期天气状况。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Forecast evaluation compares predicted conditions with subsequent observations.",
+      "cn": "预报评估将预测条件与随后观察比较。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Uncertainty is an essential feature of planning in changing environments.",
+      "cn": "不确定性是变化环境中规划的重要特征。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +116,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How does weather affect daily life?"
+      "en": "How does weather affect daily life?",
+      "cn": "天气如何影响日常生活？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you adjust an event plan for changing weather?",
+      "cn": "如何根据变化天气调整活动计划？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can forecast accuracy be evaluated?",
+      "cn": "如何评估预报准确性？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "How should people act when circumstances are uncertain?",
+      "cn": "情况不确定时人应如何行动？"
     }
   ]
 }

@@ -17,11 +17,52 @@
       "en": "artistic expression",
       "cn": "艺术表达",
       "priority": "core"
+    },
+    {
+      "en": "visual expression",
+      "cn": "视觉表达",
+      "priority": "core"
+    },
+    {
+      "en": "artistic technique",
+      "cn": "艺术技巧",
+      "priority": "core"
+    },
+    {
+      "en": "creative work",
+      "cn": "创作",
+      "priority": "core"
+    },
+    {
+      "en": "interpret a work",
+      "cn": "诠释作品",
+      "priority": "core"
+    },
+    {
+      "en": "negative space",
+      "cn": "留白",
+      "priority": "essential"
+    },
+    {
+      "en": "form and content",
+      "cn": "形式与内容",
+      "priority": "essential"
+    },
+    {
+      "en": "abstract art",
+      "cn": "抽象艺术",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Art can represent, reinterpret or question experience. Form, material and historical context can influence how viewers understand a work.",
+      "cn": "艺术可以再现、重新诠释或质疑经验。形式、材料与历史语境影响观众理解。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "Art can communicate experiences that are difficult to express literally.",
       "cn": "艺术可以传达难以用字面语言描述的体验。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I like artwork that leaves room for interpretation.",
+      "cn": "我喜欢留有诠释空间的艺术作品。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Art can communicate experiences that are difficult to express directly in words.",
+      "cn": "艺术能传达难以直接用语言表达的体验。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Art transforms perception by making familiar forms available to unfamiliar ways of seeing.",
+      "cn": "艺术通过让熟悉形式可以被陌生方式观看而改变感知。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I use visual simplicity to communicate a design's central idea.",
+      "cn": "我运用视觉简洁传达设计核心思想。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Art analysis may examine the relationship between form, context and interpretation.",
+      "cn": "艺术分析可考察形式、语境与诠释的关系。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "A work's ambiguity can invite reflection rather than indicate a failure of communication.",
+      "cn": "作品的模糊性可以邀请反思，而非表明沟通失败。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Why does art matter?"
+      "en": "Why does art matter?",
+      "cn": "艺术为什么重要？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe a work of art that inspires your design.",
+      "cn": "描述一件启发设计的艺术作品。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can the interpretation of art be studied?",
+      "cn": "如何研究艺术诠释？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Does art need to have a purpose?",
+      "cn": "艺术必须有目的吗？"
     }
   ]
 }

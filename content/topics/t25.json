@@ -17,11 +17,62 @@
       "en": "homemade meal",
       "cn": "家常饭",
       "priority": "core"
+    },
+    {
+      "en": "follow a recipe",
+      "cn": "按食谱做",
+      "priority": "core"
+    },
+    {
+      "en": "season to taste",
+      "cn": "按口味调味",
+      "priority": "core"
+    },
+    {
+      "en": "cook from scratch",
+      "cn": "从头烹饪",
+      "priority": "core"
+    },
+    {
+      "en": "leftovers",
+      "cn": "剩菜",
+      "priority": "essential"
+    },
+    {
+      "en": "meal preparation",
+      "cn": "备餐",
+      "priority": "essential"
+    },
+    {
+      "en": "use up",
+      "cn": "用完",
+      "priority": "essential"
+    },
+    {
+      "en": "chop the vegetables",
+      "cn": "切蔬菜",
+      "priority": "core"
+    },
+    {
+      "en": "make use of leftovers",
+      "cn": "利用剩菜",
+      "priority": "core"
+    },
+    {
+      "en": "adjust the flavour",
+      "cn": "调整味道",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Cooking combines technique, timing and available ingredients. Planning can reduce effort and waste, while tasting helps adjust a dish.",
+      "cn": "烹饪结合技巧、时间和现有食材。规划可减少劳动和浪费，品尝帮助调整菜肴。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +81,111 @@
       "en": "Cooking gives me room to experiment while making something practical.",
       "cn": "烹饪让我在创造实用成果的同时可以尝试新方法。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy cooking simple meals at home.",
+      "cn": "我喜欢在家做简单餐食。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Cooking becomes easier when preparation and timing are organised effectively.",
+      "cn": "合理组织准备和时间使烹饪更容易。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Cooking illustrates how knowledge becomes practical through observation, adjustment and repeated experience.",
+      "cn": "烹饪说明知识如何通过观察、调整和重复实践变得实用。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "For a group meal, I would plan ingredients and timing in advance.",
+      "cn": "为多人用餐我会提前规划食材和时间。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Food preparation can be analysed as a process with resource constraints and feedback.",
+      "cn": "备餐可被分析为具有资源约束与反馈的过程。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Everyday acts of making food connect necessity with creativity.",
+      "cn": "日常烹饪将必要性与创造力相连接。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "I'll prepare the ingredients first, then cook them together.",
+      "cn": "我先准备食材，再一起烹饪。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Process planning in cooking illustrates how coordinating dependencies can reduce resource consumption without diminishing quality.",
+      "cn": "烹饪流程规划说明协调依赖如何减少资源消耗而不降低质量。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "We're looking at how different preparation methods affect the result.",
+      "cn": "我们在研究不同准备方法如何影响结果。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Cooking provides a practical domain for studying the relationship between structured procedures and adaptive feedback.",
+      "cn": "烹饪为研究结构化流程与适应性反馈的关系提供实践领域。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "Making a meal can be a creative experience.",
+      "cn": "制作一餐可以是一种创意体验。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "Cooking illustrates that useful knowledge involves knowing how to respond when conditions differ from instructions.",
+      "cn": "烹饪说明实用知识涉及条件与说明不同时知道如何回应。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "I enjoy cooking because it combines creativity with practical problem solving. I normally check the ingredients I already have and decide how they can be used together. For example, if several ingredients need similar preparation, I organise those steps together to save effort. It is satisfying to make something delicious while avoiding unnecessary waste.",
+      "cn": "我喜欢烹饪，因为它结合创造力与实际问题解决。我通常检查已有食材，决定如何组合使用。例如几种食材需要类似准备时，我集中处理以节省精力。做出美味又避免浪费会令人满足。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +193,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What do you enjoy about cooking?"
+      "en": "What do you enjoy about cooking?",
+      "cn": "你喜欢烹饪的什么方面？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Plan food preparation for a small team event.",
+      "cn": "规划一次小型团队活动的备餐。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How could cooking efficiency be studied?",
+      "cn": "如何研究烹饪效率？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why can making something be satisfying?",
+      "cn": "为什么动手制作会令人满足？"
     }
   ]
 }

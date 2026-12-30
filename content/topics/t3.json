@@ -17,11 +17,47 @@
       "en": "look back on",
       "cn": "回顾",
       "priority": "core"
+    },
+    {
+      "en": "grow up",
+      "cn": "长大",
+      "priority": "core"
+    },
+    {
+      "en": "early memories",
+      "cn": "早期记忆",
+      "priority": "core"
+    },
+    {
+      "en": "play outdoors",
+      "cn": "在户外玩",
+      "priority": "core"
+    },
+    {
+      "en": "formative experience",
+      "cn": "塑造性经历",
+      "priority": "essential"
+    },
+    {
+      "en": "bring up",
+      "cn": "养育",
+      "priority": "essential"
+    },
+    {
+      "en": "carefree",
+      "cn": "无忧无虑",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Childhood experiences can influence interests and expectations, but memories are selective and later experiences can alter how people interpret the past.",
+      "cn": "童年经历可能影响兴趣和期待，但记忆具有选择性，后来经历会改变我们对过去的理解。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "Looking back, I realise that small experiences can have a lasting impact.",
       "cn": "回想起来，我意识到小小的经历也可能有长远影响。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "When I was a child, I loved drawing and making things.",
+      "cn": "小时候我喜欢画画和做东西。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Looking back, some of my childhood interests helped shape the way I approach problems today.",
+      "cn": "回顾起来，我童年的一些兴趣影响了我今天解决问题的方式。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Childhood is not merely a period we leave behind; it becomes part of the narrative through which we understand ourselves.",
+      "cn": "童年不仅是过去的一段时期，还成为我们理解自身的叙事的一部分。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "My early experiences with creative projects taught me the value of patient experimentation.",
+      "cn": "早期创意项目的经历让我学会了耐心尝试的价值。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Retrospective accounts of childhood should be interpreted with awareness of recall bias.",
+      "cn": "解读童年回忆时应意识到回忆偏差。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Our relationship with the past changes as our present understanding develops.",
+      "cn": "随着当下理解的发展，我们与过去的关系也在变化。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What childhood experience shaped you?"
+      "en": "What childhood experience shaped you?",
+      "cn": "哪些童年经历塑造了你？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe an early experience that developed a useful skill.",
+      "cn": "描述一次培养实用技能的早期经历。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "Why might childhood memories change over time?",
+      "cn": "为什么童年记忆可能随时间改变？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "How much of who we are comes from childhood?",
+      "cn": "我们如今的身份有多少来自童年？"
     }
   ]
 }

@@ -17,11 +17,47 @@
       "en": "housing shortage",
       "cn": "住房短缺",
       "priority": "core"
+    },
+    {
+      "en": "affordable rent",
+      "cn": "可负担租金",
+      "priority": "core"
+    },
+    {
+      "en": "sign a lease",
+      "cn": "签租约",
+      "priority": "core"
+    },
+    {
+      "en": "deposit",
+      "cn": "押金",
+      "priority": "core"
+    },
+    {
+      "en": "utility bills",
+      "cn": "水电账单",
+      "priority": "core"
+    },
+    {
+      "en": "share a flat",
+      "cn": "合租",
+      "priority": "essential"
+    },
+    {
+      "en": "maintenance",
+      "cn": "维护",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Housing decisions involve cost, location, quality and security. A low rent may involve other costs such as travel or poor conditions.",
+      "cn": "住房决策涉及成本、位置、质量和稳定性。低租金可能伴随交通等其他成本。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "I would weigh location, cost and everyday convenience against each other.",
       "cn": "我会权衡位置、成本与日常便利性。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I look for a quiet place within my budget.",
+      "cn": "我寻找预算内安静的地方。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Choosing housing involves balancing affordability, accessibility and living conditions.",
+      "cn": "选择住房涉及权衡可负担性、可达性和居住条件。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Housing is both a material necessity and a foundation for participation in society.",
+      "cn": "住房既是物质必需品，也是参与社会的基础。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would compare commuting costs before accepting a relocation package.",
+      "cn": "接受搬迁方案前我会比较通勤成本。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Housing affordability cannot be assessed from rent alone.",
+      "cn": "不能仅用租金评估住房可负担性。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "A right to shelter raises questions about how scarce resources should be distributed.",
+      "cn": "住所权引发如何分配稀缺资源的问题。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What should people consider before renting a home?"
+      "en": "What should people consider before renting a home?",
+      "cn": "租房前应该考虑什么？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Explain your housing requirements to a relocation adviser.",
+      "cn": "向搬迁顾问说明住房要求。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What measures capture housing affordability?",
+      "cn": "什么指标反映住房可负担性？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Should housing be treated mainly as a home or an investment?",
+      "cn": "住房应主要被视为家还是投资？"
     }
   ]
 }

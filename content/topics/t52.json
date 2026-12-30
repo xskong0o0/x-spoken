@@ -17,11 +17,62 @@
       "en": "reproducibility",
       "cn": "可复现性",
       "priority": "core"
+    },
+    {
+      "en": "identify a gap",
+      "cn": "发现空白",
+      "priority": "core"
+    },
+    {
+      "en": "form a hypothesis",
+      "cn": "提出假设",
+      "priority": "core"
+    },
+    {
+      "en": "gather evidence",
+      "cn": "收集证据",
+      "priority": "core"
+    },
+    {
+      "en": "reproduce results",
+      "cn": "复现结果",
+      "priority": "essential"
+    },
+    {
+      "en": "draw a conclusion",
+      "cn": "得出结论",
+      "priority": "essential"
+    },
+    {
+      "en": "acknowledge limitations",
+      "cn": "承认局限",
+      "priority": "essential"
+    },
+    {
+      "en": "isolate a variable",
+      "cn": "隔离变量",
+      "priority": "core"
+    },
+    {
+      "en": "establish a baseline",
+      "cn": "建立基线",
+      "priority": "core"
+    },
+    {
+      "en": "test competing explanations",
+      "cn": "检验竞争解释",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Research begins with a question and develops a method for gathering relevant evidence. Claims should be proportionate to the strength and scope of the evidence.",
+      "cn": "研究始于问题并开发收集相关证据的方法。主张应与证据的强度和范围匹配。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +81,111 @@
       "en": "A valuable question identifies a gap that is both important and possible to investigate.",
       "cn": "有价值的问题识别出既重要又可研究的空白。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I like finding questions that are worth investigating.",
+      "cn": "我喜欢发现值得研究的问题。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A strong research project connects a clearly defined question with a method capable of addressing it.",
+      "cn": "出色研究将明确界定的问题与能回答它的方法连接。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Research is a disciplined process of transforming uncertainty into knowledge that remains open to revision.",
+      "cn": "研究是将不确定性转化为仍可修正的知识的严谨过程。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I define the problem, establish evaluation criteria and investigate alternative solutions.",
+      "cn": "我定义问题、建立评估标准并研究替代方案。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "The evidence supports this conclusion under the evaluated conditions, but broader generalisation requires further testing.",
+      "cn": "证据在评估条件下支持结论，但更广泛泛化需要进一步测试。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Intellectual honesty requires acknowledging the boundaries of what our evidence allows us to claim.",
+      "cn": "智识诚实要求承认我们的证据允许主张的边界。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "Could we agree on the research question first?",
+      "cn": "我们能先就研究问题达成一致吗？",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Research collaboration is more productive when methodological choices are justified by shared objectives rather than prior commitment to a technique.",
+      "cn": "当方法选择由共享目标而非对技巧的先前承诺证明合理时，科研合作更有效。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "Our experiment tests whether the method works in unfamiliar settings.",
+      "cn": "我们的实验测试方法是否在陌生环境有效。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Robust research design requires aligning the granularity of empirical evidence with the conceptual scope of the intended claim.",
+      "cn": "稳健研究设计需要使实证证据粒度与预期主张的概念范围匹配。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "A good question can be more valuable than a quick answer.",
+      "cn": "好问题可能比快速答案更有价值。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "Research becomes intellectually productive when it not only answers an existing question but changes the questions that can be asked.",
+      "cn": "科研不仅回答已有问题，还改变可以提出的问题时，才在思想上富有成效。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A valuable research question identifies a gap that matters and can be investigated. I prefer starting from a concrete failure or limitation, examining possible causes and then designing an evaluation that distinguishes competing explanations. For example, if a system performs well under familiar conditions but fails after a change, I would investigate which assumption breaks. The aim is evidence that clarifies the problem, not simply a larger performance number.",
+      "cn": "有价值的研究问题识别重要且可调查的空白。我偏好从具体失败或局限开始，审视可能原因，再设计区分竞争解释的评估。例如系统熟悉条件表现好、变化后失败，我会调查哪个假设失效。目标是澄清问题的证据，而不只是更大的性能数字。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +193,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes a research question valuable?"
+      "en": "What makes a research question valuable?",
+      "cn": "什么使一个研究问题有价值？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Present a research idea to a potential collaborator.",
+      "cn": "向潜在合作者介绍研究想法。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How would you justify an experimental design?",
+      "cn": "如何论证实验设计合理？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What makes a research question meaningful?",
+      "cn": "是什么让研究问题有意义？"
     }
   ]
 }

@@ -17,11 +17,52 @@
       "en": "shared meal",
       "cn": "共餐",
       "priority": "core"
+    },
+    {
+      "en": "traditional dish",
+      "cn": "传统菜肴",
+      "priority": "core"
+    },
+    {
+      "en": "local ingredients",
+      "cn": "当地食材",
+      "priority": "core"
+    },
+    {
+      "en": "food traditions",
+      "cn": "饮食传统",
+      "priority": "core"
+    },
+    {
+      "en": "regional cuisine",
+      "cn": "地方菜系",
+      "priority": "core"
+    },
+    {
+      "en": "share a meal",
+      "cn": "共享一餐",
+      "priority": "essential"
+    },
+    {
+      "en": "acquired taste",
+      "cn": "后天养成的口味",
+      "priority": "essential"
+    },
+    {
+      "en": "culinary heritage",
+      "cn": "饮食文化遗产",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Food traditions reflect ingredients, migration, trade and local practices. Recipes evolve as people encounter new environments and tastes.",
+      "cn": "饮食传统反映食材、迁移、贸易与当地实践。人们接触新环境与口味时食谱也会演变。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "Traditional dishes often reflect the landscape, history and daily life of a region.",
       "cn": "传统菜肴常反映一个地区的地理、历史和日常生活。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Trying local dishes is one way I learn about a culture.",
+      "cn": "品尝当地菜肴是我了解文化的一种方式。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Food culture preserves shared history while adapting to new influences.",
+      "cn": "饮食文化保留共同历史，同时适应新影响。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "A recipe can carry cultural memory even as its ingredients and techniques change.",
+      "cn": "即使食材和技巧变化，食谱仍可承载文化记忆。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "At an international gathering, I would explain a dish without assuming everyone knows its background.",
+      "cn": "国际聚会时我会介绍菜肴而不假设人人了解背景。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Culinary practices can reveal patterns of migration and cultural exchange.",
+      "cn": "烹饪实践可以揭示迁移与文化交流模式。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "A living tradition is sustained through reinterpretation, not necessarily through exact repetition.",
+      "cn": "活的传统通过重新诠释而延续，不一定依赖原样重复。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What can food reveal about a culture?"
+      "en": "What can food reveal about a culture?",
+      "cn": "饮食能揭示文化的哪些方面？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Introduce a traditional dish to an international colleague.",
+      "cn": "向国际同事介绍一道传统菜。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How does migration influence cuisine?",
+      "cn": "迁移如何影响菜系？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Does changing a tradition weaken it?",
+      "cn": "改变传统会削弱它吗？"
     }
   ]
 }

@@ -17,11 +17,62 @@
       "en": "share interests",
       "cn": "分享兴趣",
       "priority": "core"
+    },
+    {
+      "en": "make friends",
+      "cn": "交朋友",
+      "priority": "core"
+    },
+    {
+      "en": "stay in touch",
+      "cn": "保持联系",
+      "priority": "core"
+    },
+    {
+      "en": "have things in common",
+      "cn": "有共同点",
+      "priority": "core"
+    },
+    {
+      "en": "rely on",
+      "cn": "依靠",
+      "priority": "core"
+    },
+    {
+      "en": "give someone space",
+      "cn": "给某人空间",
+      "priority": "essential"
+    },
+    {
+      "en": "drift apart",
+      "cn": "渐行渐远",
+      "priority": "essential"
+    },
+    {
+      "en": "have a meaningful conversation",
+      "cn": "进行有意义的对话",
+      "priority": "core"
+    },
+    {
+      "en": "be genuinely interested in",
+      "cn": "真正对…感兴趣",
+      "priority": "core"
+    },
+    {
+      "en": "respect differences",
+      "cn": "尊重差异",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Friendships often develop through repeated interaction, shared experiences and reciprocal trust. Their quality need not be measured by the frequency of contact alone.",
+      "cn": "友谊通常通过反复互动、共同经历和相互信任发展。友谊质量不必仅以联系频率衡量。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +81,111 @@
       "en": "I appreciate friends who can disagree with me without making it personal.",
       "cn": "我欣赏能与我意见不同却不针对个人的朋友。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I prefer a few close friends to a large circle of acquaintances.",
+      "cn": "相比众多泛泛之交，我更喜欢少数亲密朋友。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A lasting friendship often depends on trust and understanding rather than constant communication.",
+      "cn": "长久的友谊往往依赖信任和理解，而不是频繁沟通。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Friendship is a voluntary relationship in which being understood can matter more than being constantly present.",
+      "cn": "友谊是一种自愿关系，其中被理解可能比始终陪伴更加重要。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I value professional friendships that encourage honest feedback and mutual growth.",
+      "cn": "我重视鼓励坦诚反馈和共同成长的职业友谊。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Social network studies should distinguish the number of relationships from their perceived quality.",
+      "cn": "社交网络研究应区分关系数量与感知质量。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "A genuine friendship can hold differences without demanding complete agreement.",
+      "cn": "真正的友谊可以容纳差异，而不要求完全一致。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "I get along well with my colleagues.",
+      "cn": "我与同事相处融洽。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Trust between colleagues can support genuine cooperation, provided friendship does not obscure accountability.",
+      "cn": "只要友谊不掩盖责任，同事之间的信任就能支持真正合作。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "I'm interested in how people form lasting friendships.",
+      "cn": "我对人们如何形成持久友谊感兴趣。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Friendship networks are shaped by both opportunities for interaction and the meanings participants attach to their relationships.",
+      "cn": "友谊网络由互动机会与参与者赋予关系的意义共同塑造。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "I think a true friend respects your differences.",
+      "cn": "我认为真正朋友尊重你的差异。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "Friendship can coexist with disagreement because mutual respect does not require identical beliefs.",
+      "cn": "友谊可与分歧共存，因为相互尊重不要求信念相同。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "I look for sincerity, reliability and curiosity in a friend. We do not have to share all the same interests, but I appreciate someone who listens carefully and can disagree without making it personal. I also value friendships where neither person feels obliged to stay in constant contact. That gives both people the freedom to remain themselves.",
+      "cn": "我重视朋友的真诚、可靠和好奇心。我们无须拥有完全相同的兴趣，但我欣赏认真倾听且能不针对个人地表达分歧的人。我也珍视双方都不必持续联系的友谊，这让双方有保持自我的自由。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +193,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What do you look for in a friend?"
+      "en": "What do you look for in a friend?",
+      "cn": "你希望朋友具备什么品质？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "What makes professional relationships develop into friendships?",
+      "cn": "什么让职业关系发展为友谊？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How might researchers investigate the quality of friendship?",
+      "cn": "研究者如何探究友谊质量？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Can distance strengthen some friendships?",
+      "cn": "距离能否强化某些友谊？"
     }
   ]
 }

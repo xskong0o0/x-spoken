@@ -17,11 +17,67 @@
       "en": "mutual support",
       "cn": "相互支持",
       "priority": "core"
+    },
+    {
+      "en": "close-knit family",
+      "cn": "关系紧密的家庭",
+      "priority": "core"
+    },
+    {
+      "en": "get along with",
+      "cn": "相处融洽",
+      "priority": "core"
+    },
+    {
+      "en": "look after",
+      "cn": "照顾",
+      "priority": "core"
+    },
+    {
+      "en": "family gathering",
+      "cn": "家庭聚会",
+      "priority": "core"
+    },
+    {
+      "en": "share responsibilities",
+      "cn": "分担责任",
+      "priority": "essential"
+    },
+    {
+      "en": "keep in touch",
+      "cn": "保持联系",
+      "priority": "essential"
+    },
+    {
+      "en": "support each other",
+      "cn": "相互支持",
+      "priority": "essential"
+    },
+    {
+      "en": "check in with someone",
+      "cn": "问候某人",
+      "priority": "core"
+    },
+    {
+      "en": "respect personal boundaries",
+      "cn": "尊重个人边界",
+      "priority": "core"
+    },
+    {
+      "en": "be there for someone",
+      "cn": "陪伴和支持某人",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Families differ in structure, expectations and roles. Support and belonging may be important, while respecting personal boundaries can also sustain relationships.",
+      "cn": "家庭在结构、期待和角色上有所不同。支持与归属重要，尊重个人边界也能维持关系。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +86,111 @@
       "en": "Trust grows when family members respect each other's independence.",
       "cn": "家人尊重彼此独立性时，信任会增长。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "My family and I keep in touch regularly.",
+      "cn": "我和家人经常保持联系。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Strong family relationships depend on mutual support as well as respect for individual independence.",
+      "cn": "牢固的家庭关系依赖相互支持，也需要尊重个人独立性。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Family can be a source of belonging without requiring people to surrender their individuality.",
+      "cn": "家庭可以提供归属感，而不要求人们放弃个性。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I try to plan my responsibilities so that work and family commitments are manageable.",
+      "cn": "我尽量规划责任，让工作和家庭事务都可管理。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Family research should account for cultural variation and different household arrangements.",
+      "cn": "家庭研究应考虑文化差异与不同家庭安排。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Care becomes meaningful when it respects the person receiving it rather than imposing a predetermined idea of their needs.",
+      "cn": "照护在尊重接受者而非强加对其需求的预设时才更有意义。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "I need to arrange my work around a family commitment.",
+      "cn": "我需要围绕家庭事务安排工作。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "A responsible workplace recognises that care responsibilities are part of human life, rather than treating them as exceptions to productive work.",
+      "cn": "负责任职场承认照护责任属于人的生活，而非生产性工作的例外。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "I'm interested in how family roles change across societies.",
+      "cn": "我对家庭角色如何随社会变化感兴趣。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Family research needs to distinguish institutions of care from the particular household arrangements through which care is provided.",
+      "cn": "家庭研究需区分照护制度与提供照护的特定家庭安排。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "Family can mean different things to different people.",
+      "cn": "家庭对不同人可能意味着不同事物。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "Family ties can provide continuity across life changes while creating responsibilities that must be negotiated.",
+      "cn": "家庭纽带可在生活变化中提供连续性，同时创造需协商的责任。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "For me, a strong family relationship is based on mutual respect. People can disagree or live in different countries and still care about each other. Small actions, such as checking in or giving someone space when they need it, often matter more than big gestures. A healthy relationship makes support available without turning it into an obligation to agree on everything.",
+      "cn": "对我而言，牢固家庭关系基于相互尊重。人们可以有分歧或身处不同国家，仍然关心彼此。问候或给需要空间的人留出空间等小举动往往比大举动更重要。健康关系让支持存在，却不要求就一切达成一致。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +198,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes a family relationship strong?"
+      "en": "What makes a family relationship strong?",
+      "cn": "什么使家庭关系牢固？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How can flexible work support family responsibilities?",
+      "cn": "灵活工作如何支持家庭责任？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How do researchers compare family structures across cultures?",
+      "cn": "研究者如何跨文化比较家庭结构？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What is the relationship between belonging and independence?",
+      "cn": "归属与独立有什么关系？"
     }
   ]
 }

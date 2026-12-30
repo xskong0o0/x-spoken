@@ -17,11 +17,52 @@
       "en": "audience engagement",
       "cn": "读者参与",
       "priority": "core"
+    },
+    {
+      "en": "publish a paper",
+      "cn": "发表论文",
+      "priority": "core"
+    },
+    {
+      "en": "peer review",
+      "cn": "同行评审",
+      "priority": "core"
+    },
+    {
+      "en": "editorial process",
+      "cn": "编辑流程",
+      "priority": "core"
+    },
+    {
+      "en": "submit a manuscript",
+      "cn": "提交稿件",
+      "priority": "core"
+    },
+    {
+      "en": "revise a draft",
+      "cn": "修订草稿",
+      "priority": "essential"
+    },
+    {
+      "en": "reach an audience",
+      "cn": "接触受众",
+      "priority": "essential"
+    },
+    {
+      "en": "public dissemination",
+      "cn": "公开传播",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Publishing makes material available to an audience through editing and distribution. Different publication venues use different evaluation and access practices.",
+      "cn": "出版通过编辑和分发使资料向受众开放。不同出版渠道有不同评估和访问实践。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "Sharing work allows ideas to be challenged, refined and reused.",
       "cn": "分享作品使想法能够被质疑、改进与再利用。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I like sharing ideas in a form that others can read and use.",
+      "cn": "我喜欢以他人可阅读使用的形式分享思想。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Publishing requires adapting a work to its audience while maintaining the integrity of its content.",
+      "cn": "出版需要让作品适合受众，同时保持内容完整性。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Publication transforms private enquiry into a contribution that others can examine, challenge and develop.",
+      "cn": "发表将私人探究转化为他人可以审视、质疑和发展的贡献。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I revise documents for clarity and ensure important qualifications are visible.",
+      "cn": "我修订文档以提高清晰度，并确保重要限定条件可见。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Peer review provides evaluation and feedback but does not guarantee that a claim is correct.",
+      "cn": "同行评审提供评估和反馈，但不保证主张正确。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Sharing knowledge creates responsibilities concerning accuracy, attribution and access.",
+      "cn": "共享知识产生准确性、归属和获取方面的责任。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Why do people publish their work?"
+      "en": "Why do people publish their work?",
+      "cn": "人们为什么发表作品？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe how you prepare a document for publication.",
+      "cn": "描述如何准备出版文档。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What are the strengths and limits of peer review?",
+      "cn": "同行评审的优势与局限是什么？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why do people publish their work?",
+      "cn": "人们为何发表作品？"
     }
   ]
 }

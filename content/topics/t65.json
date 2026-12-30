@@ -17,11 +17,37 @@
       "en": "scientific method",
       "cn": "科学方法",
       "priority": "core"
+    },
+    {
+      "en": "explain a phenomenon",
+      "cn": "解释现象",
+      "priority": "core"
+    },
+    {
+      "en": "replicate a study",
+      "cn": "重复研究",
+      "priority": "essential"
+    },
+    {
+      "en": "causal relationship",
+      "cn": "因果关系",
+      "priority": "essential"
+    },
+    {
+      "en": "revise a theory",
+      "cn": "修正理论",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Science develops explanations that are constrained by evidence and open to revision. Observations and experiments can support or challenge predictions.",
+      "cn": "科学发展受证据约束并可修正的解释。观察与实验可支持或挑战预测。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +56,54 @@
       "en": "A scientific claim should be open to testing and revision.",
       "cn": "科学主张应可以被检验与修正。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy finding out why things work the way they do.",
+      "cn": "我喜欢探究事物为何如此运行。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Scientific explanations become stronger when they make testable predictions and account for relevant evidence.",
+      "cn": "能做出可检验预测并解释相关证据的科学解释更有说服力。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Science advances by constructing explanations that remain accountable to observations rather than immune to criticism.",
+      "cn": "科学通过构建对观察负责而非免于批评的解释取得进步。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I use evidence and small experiments to test assumptions before choosing a solution.",
+      "cn": "选择方案前我利用证据与小实验检验假设。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "A correlation alone does not establish a causal relationship.",
+      "cn": "单凭相关性无法建立因果关系。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Scientific uncertainty is not necessarily a weakness; it makes the boundaries of knowledge explicit.",
+      "cn": "科学不确定性不一定是弱点，它明确知识边界。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +111,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What distinguishes science from opinion?"
+      "en": "What distinguishes science from opinion?",
+      "cn": "科学与意见的区别是什么？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe a practical experiment you could run at work.",
+      "cn": "描述你能在工作中开展的实际实验。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What makes a hypothesis testable?",
+      "cn": "什么让假设可检验？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why is revisability important to knowledge?",
+      "cn": "可修正性为何对知识重要？"
     }
   ]
 }

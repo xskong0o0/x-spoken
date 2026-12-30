@@ -17,11 +17,67 @@
       "en": "collaborative environment",
       "cn": "协作环境",
       "priority": "core"
+    },
+    {
+      "en": "take ownership",
+      "cn": "承担责任",
+      "priority": "core"
+    },
+    {
+      "en": "give constructive feedback",
+      "cn": "给予建设性反馈",
+      "priority": "core"
+    },
+    {
+      "en": "set expectations",
+      "cn": "明确期待",
+      "priority": "core"
+    },
+    {
+      "en": "prioritise tasks",
+      "cn": "任务排序",
+      "priority": "core"
+    },
+    {
+      "en": "coordinate with colleagues",
+      "cn": "与同事协调",
+      "priority": "essential"
+    },
+    {
+      "en": "work independently",
+      "cn": "独立工作",
+      "priority": "essential"
+    },
+    {
+      "en": "deliver results",
+      "cn": "交付成果",
+      "priority": "essential"
+    },
+    {
+      "en": "raise a concern early",
+      "cn": "尽早提出顾虑",
+      "priority": "core"
+    },
+    {
+      "en": "make dependencies visible",
+      "cn": "使依赖关系可见",
+      "priority": "core"
+    },
+    {
+      "en": "agree on deliverables",
+      "cn": "就交付物达成一致",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Workplaces coordinate expertise through roles, communication and shared objectives. Culture influences how people report problems and receive feedback.",
+      "cn": "职场通过角色、沟通与共享目标协调专业知识。文化影响人们如何报告问题和接受反馈。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +86,111 @@
       "en": "Clarity about goals and ownership helps people focus on meaningful work.",
       "cn": "明确目标与责任有助于人们专注于有意义的工作。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I work best when responsibilities are clear.",
+      "cn": "职责清晰时我工作得最好。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A productive workplace combines autonomy with transparent expectations and constructive feedback.",
+      "cn": "高效职场结合自主性、透明期待和建设性反馈。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Organisational effectiveness depends on institutions that allow individuals to exercise judgement while coordinating collective action.",
+      "cn": "组织效能依赖允许个体判断并协调集体行动的制度。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I clarify priorities, dependencies and ownership before starting a project.",
+      "cn": "项目开始前我澄清优先级、依赖关系和责任归属。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Organisational studies should distinguish reported culture from observed practices.",
+      "cn": "组织研究应区分报告的文化与观察到的实践。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Meaningful work involves agency as well as output.",
+      "cn": "有意义的工作涉及自主性与产出。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "Let's clarify who's responsible for each task.",
+      "cn": "我们来澄清谁负责每项任务。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Effective organisations design coordination mechanisms that protect individual judgement while making dependencies and accountability explicit.",
+      "cn": "有效组织设计协调机制，保护个体判断同时使依赖关系与问责明确。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "We're examining what supports effective collaboration at work.",
+      "cn": "我们在研究什么支持高效职场协作。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Analysis of organisations should distinguish formal role structures from the informal coordination processes through which work actually proceeds.",
+      "cn": "组织分析应区分正式角色结构与工作实际通过的非正式协调流程。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "Being busy doesn't always mean doing useful work.",
+      "cn": "忙碌不总意味着在做有用的工作。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "The quality of working life depends on whether people can exercise meaningful agency within collective responsibilities.",
+      "cn": "工作生活质量取决于人们能否在集体责任中行使有意义自主性。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A productive workplace does not require everyone to be constantly busy. I value clear objectives, meaningful autonomy and feedback that identifies real problems. In a complex project, I would make dependencies visible and encourage colleagues to raise concerns early. This allows coordinated work without unnecessary meetings or micromanagement.",
+      "cn": "高效职场不要求每个人始终忙碌。我重视清晰目标、有意义的自主性和识别实际问题的反馈。在复杂项目中，我会让依赖关系可见并鼓励同事尽早提出顾虑。这让工作得以协调而无需不必要会议或微观管理。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +198,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes a workplace productive?"
+      "en": "What makes a workplace productive?",
+      "cn": "什么使职场高效？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How do you manage conflicting requirements at work?",
+      "cn": "如何管理职场冲突需求？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What evidence would demonstrate a productive workplace?",
+      "cn": "什么证据能证明职场高效？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "How should organisations balance autonomy and accountability?",
+      "cn": "组织如何平衡自主与问责？"
     }
   ]
 }

@@ -17,11 +17,42 @@
       "en": "local market",
       "cn": "当地市场",
       "priority": "core"
+    },
+    {
+      "en": "check the price",
+      "cn": "查看价格",
+      "priority": "core"
+    },
+    {
+      "en": "use-by date",
+      "cn": "食用期限",
+      "priority": "core"
+    },
+    {
+      "en": "buy seasonal food",
+      "cn": "购买时令食品",
+      "priority": "essential"
+    },
+    {
+      "en": "stock up on",
+      "cn": "储备",
+      "priority": "essential"
+    },
+    {
+      "en": "compare ingredients",
+      "cn": "比较配料",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Grocery choices reflect price, availability, storage and personal preferences. Planning around existing ingredients can reduce unnecessary purchases.",
+      "cn": "食品采购反映价格、供应、储存和个人偏好。围绕现有食材规划可减少不必要购买。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +61,54 @@
       "en": "Markets can offer a more direct connection with local food producers.",
       "cn": "市场可以让人与当地食品生产者建立更直接的联系。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I check what I already have before shopping.",
+      "cn": "购物前我会检查已有的食材。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A shopping list helps organise purchases around actual needs rather than impulse.",
+      "cn": "购物清单帮助围绕实际需求而非冲动组织采购。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Small everyday decisions can accumulate into meaningful patterns of resource use.",
+      "cn": "日常小决策可以累积为有意义的资源使用模式。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A purchasing plan can reduce unnecessary inventory and improve availability.",
+      "cn": "采购计划可减少不必要库存并改善供应。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Consumer research can explore how price and convenience affect food selection.",
+      "cn": "消费研究可探究价格与便利如何影响食品选择。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Mindful consumption involves recognising the resources behind ordinary goods.",
+      "cn": "有意识消费涉及认识普通商品背后的资源。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +116,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Do you prefer markets or supermarkets?"
+      "en": "Do you prefer markets or supermarkets?",
+      "cn": "你更喜欢市场还是超市？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Create a shopping plan for a community event.",
+      "cn": "为社区活动制定采购计划。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How do retail layouts influence choices?",
+      "cn": "零售布局如何影响选择？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What distinguishes thoughtful consumption from habit?",
+      "cn": "有意识消费与习惯有何不同？"
     }
   ]
 }

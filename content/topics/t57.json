@@ -17,11 +17,52 @@
       "en": "intellectual curiosity",
       "cn": "求知欲",
       "priority": "core"
+    },
+    {
+      "en": "read widely",
+      "cn": "广泛阅读",
+      "priority": "core"
+    },
+    {
+      "en": "take notes",
+      "cn": "记笔记",
+      "priority": "core"
+    },
+    {
+      "en": "read critically",
+      "cn": "批判性阅读",
+      "priority": "core"
+    },
+    {
+      "en": "central argument",
+      "cn": "核心论点",
+      "priority": "core"
+    },
+    {
+      "en": "gain insight",
+      "cn": "获得洞察",
+      "priority": "essential"
+    },
+    {
+      "en": "read for pleasure",
+      "cn": "为了乐趣阅读",
+      "priority": "essential"
+    },
+    {
+      "en": "revisit a text",
+      "cn": "重读文本",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Reading involves decoding language, constructing meaning and connecting ideas with prior knowledge. Different goals call for different reading strategies.",
+      "cn": "阅读涉及解码语言、构建意义及连接已有知识。不同目标需要不同阅读策略。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "A valuable book changes the questions I ask rather than merely giving me answers.",
       "cn": "有价值的书改变我提出的问题，而不仅仅提供答案。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy books that make me think in new ways.",
+      "cn": "我喜欢让我以新方式思考的书。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Critical reading involves examining an author's evidence rather than accepting every claim at face value.",
+      "cn": "批判性阅读涉及审视作者证据而非照单全收。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Reading can become a dialogue between the writer's perspective and the reader's evolving understanding.",
+      "cn": "阅读可以成为作者视角与读者演变理解之间的对话。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I read technical material to identify transferable insights, not just details.",
+      "cn": "我阅读技术资料是为了识别可迁移洞察，而非只看细节。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "A literature review synthesises evidence rather than merely summarising individual texts.",
+      "cn": "文献综述整合证据，而非仅总结单篇文本。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "A text can unsettle familiar ideas and expand the questions we are able to ask.",
+      "cn": "文本能够动摇熟悉观念并拓宽我们能提出的问题。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes a book worth reading?"
+      "en": "What makes a book worth reading?",
+      "cn": "什么让一本书值得阅读？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you organise reading for a project?",
+      "cn": "如何组织项目阅读？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What distinguishes a literature review from a reading list?",
+      "cn": "文献综述与阅读列表有何区别？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why can rereading a book change its meaning?",
+      "cn": "为什么重读会改变书的意义？"
     }
   ]
 }

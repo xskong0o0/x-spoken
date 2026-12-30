@@ -17,11 +17,67 @@
       "en": "financial security",
       "cn": "财务安全",
       "priority": "core"
+    },
+    {
+      "en": "stick to a budget",
+      "cn": "遵守预算",
+      "priority": "core"
+    },
+    {
+      "en": "living expenses",
+      "cn": "生活开销",
+      "priority": "core"
+    },
+    {
+      "en": "save for",
+      "cn": "为…储蓄",
+      "priority": "core"
+    },
+    {
+      "en": "pay a bill",
+      "cn": "支付账单",
+      "priority": "core"
+    },
+    {
+      "en": "unexpected expense",
+      "cn": "意外开支",
+      "priority": "essential"
+    },
+    {
+      "en": "spend wisely",
+      "cn": "明智消费",
+      "priority": "essential"
+    },
+    {
+      "en": "financial goals",
+      "cn": "财务目标",
+      "priority": "essential"
+    },
+    {
+      "en": "keep track of expenses",
+      "cn": "记录开销",
+      "priority": "core"
+    },
+    {
+      "en": "set aside money",
+      "cn": "留出资金",
+      "priority": "core"
+    },
+    {
+      "en": "consider the total cost",
+      "cn": "考虑总成本",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Money supports exchange and future planning. Personal budgeting separates recurring expenses, flexible spending and uncertain future needs.",
+      "cn": "金钱支持交换和未来规划。个人预算区分经常性开销、灵活消费与不确定的未来需求。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +86,111 @@
       "en": "I see money mainly as a resource that gives people more choices.",
       "cn": "我主要把金钱看作一种让人拥有更多选择的资源。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I keep track of what I spend each month.",
+      "cn": "我记录每月花销。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Budgeting helps people align spending with priorities and prepare for unexpected expenses.",
+      "cn": "预算帮助人们使开销与优先事项一致并准备意外支出。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Money is a means of enabling choices rather than an end that defines the value of life.",
+      "cn": "金钱是实现选择的手段，不是定义人生价值的终点。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A project budget should reflect both expected costs and uncertainty.",
+      "cn": "项目预算应反映预期成本与不确定性。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Economic measures of wealth do not necessarily capture subjective wellbeing.",
+      "cn": "经济财富指标不一定反映主观福祉。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Financial freedom involves the ability to pursue meaningful goals, not simply accumulate resources.",
+      "cn": "财务自由涉及追求有意义目标的能力，而不只是积累资源。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "We need to stay within the agreed budget.",
+      "cn": "我们需要遵守商定预算。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Resource allocation should reflect organisational goals and the uncertainty surrounding expected outcomes, rather than rigid cost targets alone.",
+      "cn": "资源配置应反映组织目标与预期结果的不确定性，而非仅僵化成本目标。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "I'm studying how people make financial choices under constraints.",
+      "cn": "我在研究人们如何在约束下作财务选择。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Economic analysis of household decisions must account for both material constraints and the subjective priorities that guide allocation.",
+      "cn": "家庭决策经济分析需考虑物质约束与指导配置的主观优先事项。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "Having money gives you more choices, but it doesn't choose for you.",
+      "cn": "拥有金钱给你更多选择，但不会替你选择。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "The relationship between wealth and wellbeing depends on how resources support autonomy and meaningful activity.",
+      "cn": "财富与福祉的关系取决于资源如何支持自主性与有意义活动。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Money matters because it gives people choices. In everyday life, I try to distinguish essential spending from purchases that are merely attractive in the moment. For example, I would prioritise expenses that support my education or remove practical obstacles. I see budgeting as a way to align limited resources with personal priorities rather than a goal in itself.",
+      "cn": "金钱重要是因为它给人选择。在日常生活中，我尽量区分必要开销与仅在当下有吸引力的购买。例如，我会优先考虑支持教育或消除实际障碍的开销。我将预算视为使有限资源与个人优先事项一致的方式，而非目标本身。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +198,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What does money mean to you?"
+      "en": "What does money mean to you?",
+      "cn": "金钱对你意味着什么？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How would you manage a limited project budget?",
+      "cn": "如何管理有限的项目预算？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can economic wellbeing be measured?",
+      "cn": "经济福祉如何衡量？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What does enough money mean to you?",
+      "cn": "对你来说多少钱才足够？"
     }
   ]
 }

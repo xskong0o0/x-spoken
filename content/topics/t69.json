@@ -17,11 +17,42 @@
       "en": "usability",
       "cn": "易用性",
       "priority": "core"
+    },
+    {
+      "en": "sync across devices",
+      "cn": "跨设备同步",
+      "priority": "core"
+    },
+    {
+      "en": "user-friendly",
+      "cn": "用户友好",
+      "priority": "core"
+    },
+    {
+      "en": "data backup",
+      "cn": "数据备份",
+      "priority": "essential"
+    },
+    {
+      "en": "integration",
+      "cn": "集成",
+      "priority": "essential"
+    },
+    {
+      "en": "reduce manual effort",
+      "cn": "减少手动工作",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Digital tools can reorganise work by reducing repeated operations and connecting information. Their value depends on fit with actual needs and usability.",
+      "cn": "数字工具通过减少重复操作和连接信息重组工作。价值取决于匹配实际需求与易用性。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +61,54 @@
       "en": "A tool saves time only if its benefits outweigh the effort required to use it.",
       "cn": "只有当工具的收益大于使用成本时，它才节省时间。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I like tools that save time without adding complexity.",
+      "cn": "我喜欢节省时间而不增加复杂性的工具。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A digital tool is valuable when it reduces friction while preserving control over the task.",
+      "cn": "数字工具在减少阻碍同时保留对任务控制时有价值。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Tools do more than extend abilities; they shape how people organise attention and action.",
+      "cn": "工具不仅扩展能力，还塑造人如何组织注意与行动。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I separate reusable data from application logic so tools can evolve independently.",
+      "cn": "我将可复用数据与应用逻辑分离，使工具独立演进。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Tool evaluations should measure task outcomes rather than merely feature counts.",
+      "cn": "工具评估应衡量任务结果而不只是功能数量。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "A technology that demands constant attention may undermine the activity it was meant to support.",
+      "cn": "要求持续关注的技术可能削弱它本来要支持的活动。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +116,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "When does technology actually save time?"
+      "en": "When does technology actually save time?",
+      "cn": "技术何时真正节省时间？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Explain a workflow you would automate.",
+      "cn": "解释你想自动化的工作流程。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can digital usability be evaluated?",
+      "cn": "如何评估数字易用性？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "When does a tool become a distraction?",
+      "cn": "工具何时成为干扰？"
     }
   ]
 }

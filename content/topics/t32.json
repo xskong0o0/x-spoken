@@ -17,11 +17,37 @@
       "en": "reduce waste",
       "cn": "减少浪费",
       "priority": "core"
+    },
+    {
+      "en": "save energy",
+      "cn": "节能",
+      "priority": "core"
+    },
+    {
+      "en": "repair items",
+      "cn": "修理物品",
+      "priority": "core"
+    },
+    {
+      "en": "sustainable choices",
+      "cn": "可持续选择",
+      "priority": "essential"
+    },
+    {
+      "en": "long-term impact",
+      "cn": "长期影响",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Sustainable living involves reducing avoidable resource use and considering wider impacts. Feasible choices depend on infrastructure, cost and available alternatives.",
+      "cn": "可持续生活涉及减少可避免资源使用并考虑更广影响。可行选择取决于基础设施、成本和替代方案。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +56,54 @@
       "en": "Small improvements become meaningful when people repeat them consistently.",
       "cn": "当人们持续重复小改进时，它们就具有意义。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I try to reuse things whenever possible.",
+      "cn": "只要可能，我尽量重复利用物品。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Sustainable choices become easier when efficient systems make them convenient.",
+      "cn": "高效系统让可持续选择变得便利时，人们更易采用。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Sustainability links present convenience with the conditions of future lives.",
+      "cn": "可持续性将当下便利与未来生活条件连接。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I look for designs that reduce unnecessary resource consumption throughout their lifecycle.",
+      "cn": "我寻找减少整个生命周期不必要资源消耗的设计。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Environmental assessment should compare impacts across the entire lifecycle.",
+      "cn": "环境评估应比较整个生命周期的影响。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Responsibility extends beyond direct consequences to the conditions our choices create for others.",
+      "cn": "责任超越直接后果，还包括选择为他人创造的条件。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +111,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What changes can make daily life more sustainable?"
+      "en": "What changes can make daily life more sustainable?",
+      "cn": "哪些改变能让日常生活更可持续？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How could a workplace reduce resource waste?",
+      "cn": "职场如何减少资源浪费？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "Why is lifecycle analysis useful?",
+      "cn": "生命周期分析为何有用？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "How should present and future needs be balanced?",
+      "cn": "如何平衡当下与未来需求？"
     }
   ]
 }

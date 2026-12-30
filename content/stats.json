@@ -1,0 +1,23 @@
+{
+  "topics": 96,
+  "domains": 12,
+  "vocabulary": 931,
+  "knowledge": 101,
+  "expressions": 833,
+  "prompts": 388,
+  "patterns": 48,
+  "long_answers": 23,
+  "status": {
+    "intensive": 22,
+    "expanded": 73,
+    "model": 1
+  },
+  "depth_context_pairs": {
+    "12": 23,
+    "6": 73
+  },
+  "vocab_range": [
+    7,
+    18
+  ]
+}

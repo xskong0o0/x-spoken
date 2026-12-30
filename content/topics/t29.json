@@ -17,11 +17,52 @@
       "en": "quiet atmosphere",
       "cn": "安静氛围",
       "priority": "core"
+    },
+    {
+      "en": "grab a coffee",
+      "cn": "喝杯咖啡",
+      "priority": "core"
+    },
+    {
+      "en": "order at the counter",
+      "cn": "在柜台点单",
+      "priority": "core"
+    },
+    {
+      "en": "takeaway cup",
+      "cn": "外带杯",
+      "priority": "core"
+    },
+    {
+      "en": "brew tea",
+      "cn": "泡茶",
+      "priority": "core"
+    },
+    {
+      "en": "coffee shop",
+      "cn": "咖啡馆",
+      "priority": "essential"
+    },
+    {
+      "en": "meet up",
+      "cn": "碰面",
+      "priority": "essential"
+    },
+    {
+      "en": "quiet corner",
+      "cn": "安静角落",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Cafés can function as social, study and leisure spaces. Their atmosphere depends on design, service and the patterns of use by customers.",
+      "cn": "咖啡馆可承担社交、学习和休闲功能。氛围取决于设计、服务和顾客使用方式。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "A café can provide a comfortable space for conversation or quiet work.",
       "cn": "咖啡馆可以提供适合交谈或安静工作的舒适空间。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I sometimes go to a café to read or meet a friend.",
+      "cn": "我有时去咖啡馆阅读或见朋友。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A café can provide a flexible space between home and work.",
+      "cn": "咖啡馆可以提供家与工作之间的灵活空间。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Ordinary public spaces can support informal encounters that enrich daily life.",
+      "cn": "普通公共空间可以支持丰富日常生活的非正式相遇。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A quiet café can be suitable for an informal professional conversation.",
+      "cn": "安静咖啡馆适合非正式职业交流。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Public-space research can examine how seating and noise influence use.",
+      "cn": "公共空间研究可考察座位和噪声如何影响使用。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "The value of a place may lie in how it allows people to spend unstructured time.",
+      "cn": "一个地方的价值可能在于它让人如何度过不受安排的时间。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Why do people enjoy spending time in cafés?"
+      "en": "Why do people enjoy spending time in cafés?",
+      "cn": "为什么人喜欢在咖啡馆消磨时间？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Suggest a suitable place for an informal meeting.",
+      "cn": "推荐适合非正式会议的地方。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What makes a café comfortable for different users?",
+      "cn": "什么让咖啡馆适合不同用户？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why do some public spaces feel welcoming?",
+      "cn": "为什么有些公共空间让人感觉受欢迎？"
     }
   ]
 }

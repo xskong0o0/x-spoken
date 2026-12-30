@@ -17,11 +17,52 @@
       "en": "travel budget",
       "cn": "旅行预算",
       "priority": "core"
+    },
+    {
+      "en": "book a room",
+      "cn": "预订房间",
+      "priority": "core"
+    },
+    {
+      "en": "check in",
+      "cn": "办理入住",
+      "priority": "core"
+    },
+    {
+      "en": "check out",
+      "cn": "退房",
+      "priority": "core"
+    },
+    {
+      "en": "shared accommodation",
+      "cn": "共享住宿",
+      "priority": "core"
+    },
+    {
+      "en": "private room",
+      "cn": "单独房间",
+      "priority": "essential"
+    },
+    {
+      "en": "amenities",
+      "cn": "便利设施",
+      "priority": "essential"
+    },
+    {
+      "en": "cancellation policy",
+      "cn": "取消政策",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Accommodation choices reflect budget, location, privacy and duration. Clear information about facilities and cancellation conditions helps guests choose.",
+      "cn": "住宿选择反映预算、位置、隐私和时长。明确设施与取消条件有助于客人选择。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "I look for quiet surroundings and a location that makes exploring easy.",
       "cn": "我寻找安静的环境和便于探索的位置。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I look for a quiet room near public transport.",
+      "cn": "我寻找靠近公共交通的安静房间。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Accommodation should be evaluated by its suitability for the trip rather than price alone.",
+      "cn": "住宿应根据与行程的适合程度而非单独价格评估。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Temporary spaces reveal the basic conditions we need to feel secure and settled.",
+      "cn": "临时空间揭示让我们感到安全安定所需的基本条件。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "For a conference trip, I would prioritise location and reliable facilities.",
+      "cn": "参加会议时我会优先考虑位置与可靠设施。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Hospitality research can compare advertised amenities and guest experience.",
+      "cn": "住宿研究可比较宣传设施与顾客体验。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Privacy and hospitality can coexist when boundaries are respected.",
+      "cn": "尊重边界时，隐私和款待可以共存。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What matters when choosing accommodation?"
+      "en": "What matters when choosing accommodation?",
+      "cn": "选择住宿时什么最重要？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Explain your accommodation needs to a booking agent.",
+      "cn": "向预订代理说明住宿需求。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How could hotel service quality be evaluated?",
+      "cn": "如何评估酒店服务质量？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What makes temporary accommodation feel comfortable?",
+      "cn": "是什么让临时住宿令人舒适？"
     }
   ]
 }

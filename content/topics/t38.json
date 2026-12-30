@@ -17,11 +17,52 @@
       "en": "health literacy",
       "cn": "健康素养",
       "priority": "core"
+    },
+    {
+      "en": "public health campaign",
+      "cn": "公共卫生宣传",
+      "priority": "core"
+    },
+    {
+      "en": "health education",
+      "cn": "健康教育",
+      "priority": "core"
+    },
+    {
+      "en": "prevention programme",
+      "cn": "预防项目",
+      "priority": "core"
+    },
+    {
+      "en": "health inequalities",
+      "cn": "健康差异",
+      "priority": "core"
+    },
+    {
+      "en": "community wellbeing",
+      "cn": "社区福祉",
+      "priority": "essential"
+    },
+    {
+      "en": "reliable information",
+      "cn": "可靠信息",
+      "priority": "essential"
+    },
+    {
+      "en": "public services",
+      "cn": "公共服务",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Public health focuses on population wellbeing and the conditions that influence it. Initiatives may address information, infrastructure and access to services.",
+      "cn": "公共卫生关注群体福祉及影响它的条件。项目可能涉及信息、基础设施与服务获取。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "Good communication helps people understand choices and make informed decisions.",
       "cn": "良好的沟通帮助人们理解选项并作出知情决定。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Good health information should be easy to understand.",
+      "cn": "好的健康信息应易于理解。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Public health initiatives need to consider both individual choices and the environments in which those choices occur.",
+      "cn": "公共卫生倡议需同时考虑个人选择及选择发生的环境。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Population wellbeing depends partly on how a society organises collective resources and responsibilities.",
+      "cn": "群体福祉部分取决于社会如何组织集体资源与责任。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "A communication campaign should make its intended audience and objective clear.",
+      "cn": "宣传活动应明确目标受众与目标。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Evaluating a public health intervention requires considering reach, outcomes and context.",
+      "cn": "评估公共卫生干预需考虑覆盖范围、结果与情境。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Collective care raises questions about how freedom and shared responsibility can coexist.",
+      "cn": "集体照护引发自由与共同责任如何共存的问题。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Why is clear public information important?"
+      "en": "Why is clear public information important?",
+      "cn": "清晰的公共信息为什么重要？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Design the message for a general wellbeing awareness campaign.",
+      "cn": "设计一般福祉宣传活动的信息。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How could campaign effectiveness be assessed?",
+      "cn": "如何评估活动效果？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What responsibilities arise when decisions affect others?",
+      "cn": "决策影响他人时产生什么责任？"
     }
   ]
 }

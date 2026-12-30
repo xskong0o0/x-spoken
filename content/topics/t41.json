@@ -17,11 +17,47 @@
       "en": "sense of achievement",
       "cn": "成就感",
       "priority": "core"
+    },
+    {
+      "en": "take up a hobby",
+      "cn": "开始一项爱好",
+      "priority": "core"
+    },
+    {
+      "en": "in my spare time",
+      "cn": "业余时间",
+      "priority": "core"
+    },
+    {
+      "en": "for enjoyment",
+      "cn": "为了乐趣",
+      "priority": "core"
+    },
+    {
+      "en": "develop a skill",
+      "cn": "培养技能",
+      "priority": "essential"
+    },
+    {
+      "en": "lose track of time",
+      "cn": "忘记时间",
+      "priority": "essential"
+    },
+    {
+      "en": "do something hands-on",
+      "cn": "动手做事",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Hobbies can provide enjoyment, skill development and opportunities for concentration. They need not be professionally productive to have value.",
+      "cn": "爱好可以提供乐趣、技能发展与专注机会。不必产生职业产出才有价值。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +66,54 @@
       "en": "I enjoy hobbies that let me explore freely without an external deadline.",
       "cn": "我喜欢能自由探索、不受外在截止日期限制的爱好。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy photography and making things in my spare time.",
+      "cn": "业余时间我喜欢摄影和动手制作。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "A hobby can support personal growth precisely because it allows exploration without external pressure.",
+      "cn": "爱好能够支持个人成长，正是因为它允许没有外在压力的探索。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Leisure creates room for activities whose value is intrinsic rather than instrumental.",
+      "cn": "休闲为具有内在价值而非工具价值的活动创造空间。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "My creative hobbies sometimes inspire better ways to approach design problems.",
+      "cn": "我的创意爱好有时启发更好的设计问题解决方式。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Research on leisure can explore motivation independently of economic rewards.",
+      "cn": "休闲研究可探索独立于经济奖励的动机。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "What we choose to do freely reveals something about what brings us meaning.",
+      "cn": "我们自由选择的活动揭示什么给我们带来意义。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +121,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What makes a hobby rewarding?"
+      "en": "What makes a hobby rewarding?",
+      "cn": "什么让一项爱好有回报？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe a hobby that informs your professional skills.",
+      "cn": "描述对职业技能有启发的爱好。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can intrinsic motivation be studied?",
+      "cn": "如何研究内在动机？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Should hobbies remain free from productivity goals?",
+      "cn": "爱好应不受生产力目标约束吗？"
     }
   ]
 }

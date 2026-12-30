@@ -17,11 +17,37 @@
       "en": "meaningful achievement",
       "cn": "有意义的成就",
       "priority": "core"
+    },
+    {
+      "en": "reach a goal",
+      "cn": "达成目标",
+      "priority": "core"
+    },
+    {
+      "en": "long-term commitment",
+      "cn": "长期投入",
+      "priority": "core"
+    },
+    {
+      "en": "learn from failure",
+      "cn": "从失败中学习",
+      "priority": "core"
+    },
+    {
+      "en": "measure progress",
+      "cn": "衡量进展",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Success can be defined through achievement, learning, relationships or personal values. External measures may not capture what an individual finds meaningful.",
+      "cn": "成功可通过成就、学习、关系或个人价值定义。外部指标可能无法捕捉个人认为有意义的东西。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +56,54 @@
       "en": "I define success by meaningful progress towards goals I genuinely value.",
       "cn": "我以朝真正重视的目标取得有意义的进展来定义成功。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Success means making progress towards something I care about.",
+      "cn": "成功意味着朝自己在意的目标取得进展。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Meaningful success depends on whether achievements align with long-term goals and personal values.",
+      "cn": "有意义的成功取决于成就是否符合长期目标与个人价值。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Success is less a fixed destination than a judgement about whether a life has been directed towards worthwhile ends.",
+      "cn": "成功不太像固定终点，而是对人生是否朝值得追求目标前进的判断。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I define success by measurable outcomes and whether the experience builds lasting capabilities.",
+      "cn": "我通过可衡量结果以及经历是否建立持久能力定义成功。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Measures of success should reflect stated objectives rather than arbitrary proxies.",
+      "cn": "成功指标应反映声明目标而非任意替代指标。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "An achievement loses some of its significance when the pursuit of it undermines the values that made it worthwhile.",
+      "cn": "当追求成就损害让它值得的价值时，成就就失去部分意义。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +111,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How do you define success?"
+      "en": "How do you define success?",
+      "cn": "你如何定义成功？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "How do you define success in a long-term project?",
+      "cn": "如何定义长期项目的成功？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "What makes a success metric appropriate?",
+      "cn": "什么使成功指标合适？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Can failure be part of a successful life?",
+      "cn": "失败能否成为成功人生的一部分？"
     }
   ]
 }

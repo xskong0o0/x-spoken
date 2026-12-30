@@ -17,11 +17,37 @@
       "en": "self-image",
       "cn": "自我形象",
       "priority": "core"
+    },
+    {
+      "en": "well-dressed",
+      "cn": "衣着得体",
+      "priority": "core"
+    },
+    {
+      "en": "personal style",
+      "cn": "个人风格",
+      "priority": "core"
+    },
+    {
+      "en": "body language",
+      "cn": "肢体语言",
+      "priority": "essential"
+    },
+    {
+      "en": "look presentable",
+      "cn": "仪表得体",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Appearance communicates signals, but those signals are incomplete and may reflect cultural expectations. Judging competence solely from appearance can be misleading.",
+      "cn": "外貌会传递信号，但并不完整，也可能反映文化期待。仅凭外貌判断能力可能造成误导。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +56,54 @@
       "en": "Appearance may shape an initial impression, but behaviour matters far more over time.",
       "cn": "外貌可能影响初次印象，但长远来看行为更重要。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I like clothes that are simple and comfortable.",
+      "cn": "我喜欢简洁舒适的衣服。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "First impressions can be useful, but they should not replace getting to know someone’s abilities and character.",
+      "cn": "第一印象可能有用，但不能代替了解一个人的能力与性格。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Appearance reveals how a person presents themselves, not necessarily the entirety of who they are.",
+      "cn": "外表展示的是一个人如何呈现自己，而不一定代表其全部身份。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I dress appropriately for a meeting while keeping my personal style simple.",
+      "cn": "我开会时穿着得体，同时保持简约风格。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Studies of social perception should distinguish visual cues from actual individual attributes.",
+      "cn": "社会知觉研究应区分视觉线索与实际个体属性。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "The desire to be seen and the need to be understood are related but not identical.",
+      "cn": "渴望被看见与需要被理解相关，但并不相同。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +111,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Does appearance influence first impressions?"
+      "en": "Does appearance influence first impressions?",
+      "cn": "外貌会影响第一印象吗？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "What matters in the way you present yourself at work?",
+      "cn": "你在职场呈现自己时重视什么？"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How might appearance influence first-impression research?",
+      "cn": "外貌如何影响第一印象的研究？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Why do societies attach meaning to appearance?",
+      "cn": "社会为什么赋予外表意义？"
     }
   ]
 }

@@ -33,7 +33,7 @@ function mapHtml(){
  return mobileMapHtml()+'<div class="map-viewport"><svg class="network-map" viewBox="0 0 '+W+' '+height+'" role="group" aria-label="Topic knowledge network">'+paths+'<circle cx="550" cy="'+cy+'" r="67" fill="white"/><circle cx="550" cy="'+cy+'" r="65" fill="none" stroke="#e5e5e5" stroke-width=".6"/><a class="node" href="#topics" aria-label="Browse all topics"><text class="center" x="550" y="'+(cy-3)+'" text-anchor="middle">Explore</text><text class="sub" x="550" y="'+(cy+20)+'" text-anchor="middle">'+entries.length+' topics</text></a>'+nodes+'</svg></div>'
 }
 function renderExplore(){
- $("main").innerHTML='<div class="explore-heading"><div><h1>Topic universe '+cn("话题知识网络")+'</h1><p class="small">Think deeply. Speak freely.</p></div>'+searchBox()+'</div><div id="explore-body">'+mapHtml()+'<div class="map-footer"><span>'+catalog.groups.length+' domains · '+entries.length+' topics · '+entries.filter(t=>t.status==="model").length+' full model lesson</span><div class="actions">'+link("Start with Education","lesson/t49","text-link")+" "+link("Browse all topics →","topics")+'</div></div></div>';
+ $("main").innerHTML='<div class="explore-heading"><div><h1>Topic universe '+cn("话题知识网络")+'</h1><p class="small">Think deeply. Speak freely.</p></div>'+searchBox()+'</div><div id="explore-body">'+mapHtml()+'<div class="map-footer"><span>'+catalog.groups.length+' domains · '+entries.length+' topics · '+entries.filter(t=>t.status==="model"||t.status==="intensive").length+' intensive topics</span><div class="actions">'+link("Start with Education","lesson/t49","text-link")+" "+link("Core topics","topics/core")+" "+link("Browse all topics →","topics")+'</div></div></div>';
 }
 function matches(t,q){return (t.name+" "+t.cn+" "+t.groupName).toLowerCase().includes(q.toLowerCase())}
 function itemsHtml(filterGroup,q,prio){
@@ -42,20 +42,21 @@ function itemsHtml(filterGroup,q,prio){
   if(filterGroup&&filterGroup!==g.id)continue;
   const list=g.topics.map(t=>byId.get(t.id)).filter(t=>matches(t,q)&&(prio==="all"||t.priority===prio));
   if(!list.length)continue;
-  out+='<section class="topic-group"><h2>'+esc(g.name)+' '+cn(g.cn,true)+'</h2>'+list.map(t=>'<a class="topic-item '+(P.get(t.id).learned?"learned":"")+'" href="#lesson/'+t.id+'"><span class="marker">'+(P.get(t.id).learned?"✓":"·")+'</span><span class="label">'+esc(t.name)+' '+cn(t.cn,true)+'</span><span class="priority">'+(t.status==="model"?"Model lesson":esc(t.priority))+'</span></a>').join("")+'</section>';
+  out+='<section class="topic-group"><h2>'+esc(g.name)+' '+cn(g.cn,true)+'</h2>'+list.map(t=>'<a class="topic-item '+(P.get(t.id).learned?"learned":"")+'" href="#lesson/'+t.id+'"><span class="marker">'+(P.get(t.id).learned?"✓":"·")+'</span><span class="label">'+esc(t.name)+' '+cn(t.cn,true)+'</span><span class="priority">'+(t.status==="model"||t.status==="intensive"?"Core · intensive":esc(t.priority))+'</span></a>').join("")+'</section>';
  }
  return out?'<div class="topic-grid">'+out+'</div>':'<p class="no-data">No matching topics.</p>'
 }
 function renderTopics(groupId){
+ if(groupId==="core")groupId=undefined;
  const group=catalog.groups.find(g=>g.id===groupId);
- $("main").innerHTML=heading(group?esc(group.name)+" "+cn(group.cn):"Topics "+cn("话题"),group?group.topics.length+' topics':'Explore the public knowledge base.',searchBox())+'<div class="filter-line">'+options(priorities,"priority",priority)+(group?link("All domains","topics","text-link"):"")+'</div><div id="topic-results">'+itemsHtml(groupId,search,priority)+'</div><p class="preview-label">Core / Essential are editorial learning priorities, not measured corpus frequency. Topics marked as seeds will be expanded.</p>';
+ $("main").innerHTML=heading(group?esc(group.name)+" "+cn(group.cn):"Topics "+cn("话题"),group?group.topics.length+' topics':'Explore the public knowledge base.',searchBox())+'<div class="filter-line">'+options(priorities,"priority",priority)+(group?link("All domains","topics","text-link"):"")+'</div><div id="topic-results">'+itemsHtml(groupId,search,priority)+'</div><p class="preview-label">Core / Essential are editorial learning priorities, not measured corpus frequency. Core intensive topics contain a complete 3 × 4 expression matrix.</p>';
 }
 async function loadTopic(id){if(!byId.has(id))throw Error("Topic not found");if(!topicCache.has(id))topicCache.set(id,await C.topic(byId.get(id)));return topicCache.get(id)}
 function saveControl(topicId,itemId){let saved=!!P.get(topicId).saved[itemId];return btn(saved?"Saved ✓":"Save","save",'data-record="'+topicId+'" data-item="'+itemId+'" aria-pressed="'+saved+'"','icon-action'+(saved?" saved":""))}
 function speechControl(text){return btn("Listen","speak",'data-text="'+attr(text)+'"',"icon-action")}
 function renderLesson(){
  const t=activeTopic,entry=byId.get(t.id),rec=P.get(t.id);
- $("main").innerHTML='<article class="reading"><div class="lesson-head"><div class="spread"><div class="eyebrow">'+link(esc(entry.groupName),"topics/"+entry.groupId)+' / '+esc(entry.priority)+'</div>'+btn(rec.learned?"Learned ✓":"Mark learned","learned",'data-record="'+t.id+'"',"muted-action")+'</div><h1>'+esc(t.name)+' '+cn(t.cn,true)+'</h1>'+(t.status!=="model"?'<p class="preview-label">Seed lesson · full content will be added in the next phase.</p>':'')+'<nav class="lesson-tabs" aria-label="Lesson modules">'+tabs.map(([id,label,zh])=>btn(label+' '+cn(zh),"tab",'data-value="'+id+'" aria-pressed="'+(activeTab===id)+'"',activeTab===id?"active":"")).join("")+'</nav></div><div id="lesson-body"></div><div class="division spread">'+link("← All topics","topics","small")+link("Next topic →","lesson/"+entries[(entries.findIndex(e=>e.id===t.id)+1)%entries.length].id,"small")+'</div></article>';
+ $("main").innerHTML='<article class="reading"><div class="lesson-head"><div class="spread"><div class="eyebrow">'+link(esc(entry.groupName),"topics/"+entry.groupId)+' / '+esc(entry.priority)+'</div>'+btn(rec.learned?"Learned ✓":"Mark learned","learned",'data-record="'+t.id+'"',"muted-action")+'</div><h1>'+esc(t.name)+' '+cn(t.cn,true)+'</h1>'+(t.status==="model"||t.status==="intensive"?'<p class="preview-label">Core intensive · complete expression matrix and extended answer</p>':'')+'<nav class="lesson-tabs" aria-label="Lesson modules">'+tabs.map(([id,label,zh])=>btn(label+' '+cn(zh),"tab",'data-value="'+id+'" aria-pressed="'+(activeTab===id)+'"',activeTab===id?"active":"")).join("")+'</nav></div><div id="lesson-body"></div><div class="division spread">'+link("← All topics","topics","small")+link("Next topic →","lesson/"+entries[(entries.findIndex(e=>e.id===t.id)+1)%entries.length].id,"small")+'</div></article>';
  renderLessonBody();
 }
 function renderLessonBody(){
@@ -66,8 +67,9 @@ function renderLessonBody(){
  }else if(activeTab==="knowledge"){
   target.innerHTML=t.knowledge?.length?t.knowledge.map(k=>'<div class="knowledge-entry"><h2>'+esc(k.title)+'</h2><p>'+esc(k.en)+'</p>'+cn(k.cn,true)+'</div>').join(""):'<p class="no-data">Background knowledge will be added to this topic.</p>';
  }else if(activeTab==="expression"){
-  const list=t.expressions.filter(v=>v.depth===selectedDepth&&v.context===selectedContext);
-  target.innerHTML='<div class="selector"><span class="selector-label">Depth</span>'+options(depths,"depth",selectedDepth)+'</div><div class="selector"><span class="selector-label">Context</span>'+options(contexts,"context",selectedContext)+'</div><div class="division" style="padding-top:6px">'+(list.length?list.map(v=>'<div class="lesson-text"><p class="expression">'+esc(v.en)+'</p>'+cn(v.cn,true)+'<div class="hidden-tools">'+speechControl(v.en)+saveControl(t.id,v.id)+btn("Copy","copy",'data-text="'+attr(v.en)+'"',"icon-action")+'</div></div>').join(""):'<p class="no-data">An expression for this depth and context has not been authored yet. Try Everyday / Everyday, or explore the full Education model.</p>')+'</div>';
+  const list=t.expressions.filter(v=>v.depth===selectedDepth&&v.context===selectedContext).sort((a,b)=>(a.format==="model-answer")-(b.format==="model-answer")||(a.id==="s0")-(b.id==="s0"));
+  const coverage=new Set(t.expressions.map(v=>v.depth+"/"+v.context)).size;
+  target.innerHTML='<div class="selector"><span class="selector-label">Depth</span>'+options(depths,"depth",selectedDepth)+'</div><div class="selector"><span class="selector-label">Context</span>'+options(contexts,"context",selectedContext)+'</div><p class="preview-label">'+coverage+' / 12 authored combinations'+(coverage<12?' · Selection adjusts to an available combination.':'')+'</p><div class="division" style="padding-top:6px">'+(list.length?list.map(v=>'<div class="lesson-text">'+(v.format==="model-answer"?'<div class="eyebrow">Extended model answer '+cn('完整回答范例')+'</div>':'')+'<p class="expression">'+esc(v.en)+'</p>'+cn(v.cn,true)+'<div class="hidden-tools">'+speechControl(v.en)+saveControl(t.id,v.id)+btn("Copy","copy",'data-text="'+attr(v.en)+'"',"icon-action")+'</div></div>').join(""):'<p class="no-data">This combination has not been authored yet. Choose another depth or context.</p>')+'</div>';
  }else if(activeTab==="practice"){renderPracticeBody(target,t)}
  else target.innerHTML='<h2>My perspective '+cn("我的思考")+'</h2><p class="small">Your thoughts and expressions stay in your personal learning store.</p><div class="note-space"><label for="note" class="visually-hidden">My perspective</label><textarea id="note" placeholder="What do you think about this topic?">'+esc(rec.note)+'</textarea></div><div class="spread">'+btn("Save perspective","save-note",'data-record="'+t.id+'"',"action")+'<span class="status">'+(P.isCloud()?"Private Firebase account":"Private on this browser")+'</span></div>';
 }
@@ -131,7 +133,7 @@ async function navigate(){
  const token=++routeToken;const r=getRoute();activePage=r.page;closePanel();search="";priority="all";stopTimer();clearRecording();stopListen();if("speechSynthesis" in window)speechSynthesis.cancel();
  try{
   if(r.page==="explore")renderExplore();
-  else if(r.page==="topics")renderTopics(r.id);
+  else if(r.page==="topics"){if(r.id==="core")priority="core";renderTopics(r.id)}
   else if(r.page==="expressions")renderExpressions();
   else if(r.page==="lesson"||r.page==="practice"){
    activeTopic=await loadTopic(r.id||"t49");if(token!==routeToken)return;
@@ -150,8 +152,8 @@ document.addEventListener("click",async ev=>{
  try{
   if(a==="priority"){priority=value;if(activePage==="topics")renderTopics(getRoute().id);else if(activePage==="expressions")renderExpressions();else renderLessonBody()}
   else if(a==="tab"){if(activeTab==="practice"){stopTimer();clearRecording()}activeTab=value;priority="all";renderLesson()}
-  else if(a==="depth"){selectedDepth=value;renderLessonBody()}
-  else if(a==="context"){selectedContext=value;renderLessonBody()}
+  else if(a==="depth"){selectedDepth=value;if(activeTopic&&!activeTopic.expressions.some(e=>e.depth===selectedDepth&&e.context===selectedContext)){selectedContext=activeTopic.expressions.find(e=>e.depth===selectedDepth)?.context||"everyday"}renderLessonBody()}
+  else if(a==="context"){selectedContext=value;if(activeTopic&&!activeTopic.expressions.some(e=>e.depth===selectedDepth&&e.context===selectedContext)){selectedDepth=activeTopic.expressions.find(e=>e.context===selectedContext)?.depth||"everyday"}renderLessonBody()}
   else if(a==="prompt"){stopTimer();clearRecording();selectedPrompt=Number(value);renderLessonBody()}
   else if(a==="save"){const r=P.get(record);await P.patch(record,{saved:{...r.saved,[item]:!r.saved[item]}});toast(r.saved[item]?"Removed":"Saved");await refreshAfterWrite()}
   else if(a==="learned"){await P.patch(record,{learned:!P.get(record).learned});await refreshAfterWrite()}
@@ -177,7 +179,7 @@ document.addEventListener("click",async ev=>{
 document.addEventListener("input",ev=>{
  if(ev.target.id!=="search")return;search=ev.target.value;
  if(activePage==="explore"){$("explore-body").innerHTML=search?'<div class="search-results">'+itemsHtml(null,search,"all")+'</div>':mapHtml()+'<div class="map-footer"><span>'+entries.length+' topics</span>'+link("Browse all topics →","topics")+'</div>'}
- else if(activePage==="topics"){$("topic-results").innerHTML=itemsHtml(getRoute().id,search,priority)}
+ else if(activePage==="topics"){$("topic-results").innerHTML=itemsHtml(getRoute().id==="core"?null:getRoute().id,search,priority)}
  else if(activePage==="expressions"){const pos=ev.target.selectionStart;renderExpressions();$("search").focus();$("search").setSelectionRange(pos,pos)}
 });
 document.addEventListener("submit",async ev=>{if(ev.target.id!=="login")return;ev.preventDefault();try{await cloud.signIn($("email").value,$("password").value)}catch(e){toast(e.message)}});

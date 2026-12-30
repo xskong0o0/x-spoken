@@ -17,15 +17,70 @@
       "en": "academic independence",
       "cn": "学术独立性",
       "priority": "core"
+    },
+    {
+      "en": "adapt to a new culture",
+      "cn": "适应新文化",
+      "priority": "core"
+    },
+    {
+      "en": "study independently",
+      "cn": "自主学习",
+      "priority": "core"
+    },
+    {
+      "en": "academic expectations",
+      "cn": "学术期待",
+      "priority": "core"
+    },
+    {
+      "en": "international student",
+      "cn": "国际学生",
+      "priority": "core"
+    },
+    {
+      "en": "homesickness",
+      "cn": "思乡",
+      "priority": "essential"
+    },
+    {
+      "en": "seek clarification",
+      "cn": "寻求澄清",
+      "priority": "essential"
+    },
+    {
+      "en": "cross-cultural communication",
+      "cn": "跨文化沟通",
+      "priority": "essential"
+    },
+    {
+      "en": "step outside my comfort zone",
+      "cn": "走出舒适区",
+      "priority": "core"
+    },
+    {
+      "en": "adjust to academic conventions",
+      "cn": "适应学术惯例",
+      "priority": "core"
+    },
+    {
+      "en": "learn from cultural differences",
+      "cn": "从文化差异中学习",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
   "knowledge": [
     {
       "title": "Background",
       "en": "Living in another country means adapting to a different academic culture, language environment, and everyday routines. The experience may build independence, but it can also require deliberate effort to develop a support network.",
       "cn": "在另一个国家生活意味着适应不同的学术文化、语言环境和日常习惯。这种经历可能培养独立性，也需要主动建立支持网络。"
+    },
+    {
+      "title": "Topic foundations",
+      "en": "Studying abroad combines academic learning with practical and cultural adaptation. Differences in classroom conventions and daily routines may require explicit learning.",
+      "cn": "留学结合学术学习与实践文化适应。课堂惯例和日常规律差异可能需要明确学习。"
     }
   ],
   "expressions": [
@@ -36,6 +91,111 @@
       "en": "Studying abroad makes familiar assumptions visible and encourages independent learning.",
       "cn": "留学让熟悉的假设变得可见，也促进自主学习。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Studying abroad has helped me become more independent.",
+      "cn": "留学让我更加独立。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Living abroad encourages adaptation because familiar assumptions may not apply in a new environment.",
+      "cn": "海外生活促进适应，因为熟悉假设在新环境中可能不适用。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Cross-cultural experience can reveal the difference between universal principles and locally acquired habits.",
+      "cn": "跨文化经历能揭示普遍原则与当地习得习惯之间的差异。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "My international experience has developed my ability to communicate across cultures.",
+      "cn": "国际经历培养了我的跨文化沟通能力。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Comparing education systems requires attention to local academic conventions.",
+      "cn": "比较教育系统需关注当地学术惯例。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Encountering unfamiliar ways of living can expand the boundaries of one's own understanding.",
+      "cn": "接触陌生生活方式可拓展自身理解边界。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "I'm still learning how things work at my new university.",
+      "cn": "我仍在学习新大学如何运作。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Cross-cultural professional competence involves adapting one's communication without treating local conventions as universal standards.",
+      "cn": "跨文化职业能力涉及调整沟通而不将本地惯例视为普遍标准。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "I'm interested in how international students adapt to academic life.",
+      "cn": "我对国际学生如何适应学术生活感兴趣。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Studies of international education should distinguish linguistic adjustment from institutional, social and academic adaptation.",
+      "cn": "国际教育研究应区分语言调整与制度、社交及学术适应。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "Living abroad can make us question what we used to take for granted.",
+      "cn": "海外生活能让我们质疑过去视为理所当然的事。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "Encountering unfamiliar educational conventions can reveal that knowledge and its expression are shaped by context.",
+      "cn": "接触陌生教育惯例可揭示知识及其表达受语境塑造。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Studying abroad gives me opportunities to examine familiar ideas from a new perspective. Beyond academic content, I have to learn how to communicate with people whose expectations and ways of working differ from mine. Sometimes that creates uncertainty, but working through it develops independence. The experience is valuable because it changes how I learn, not just where I learn.",
+      "cn": "留学让我有机会从新视角审视熟悉思想。学术内容之外，我需要学习如何与期待和工作方式不同的人沟通。有时这造成不确定性，但处理它培养独立性。经历有价值是因为改变我如何学习，而不仅是在哪里学习。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -43,7 +203,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What is the biggest benefit of studying abroad?"
+      "en": "What is the biggest benefit of studying abroad?",
+      "cn": "留学最大的益处是什么？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe a challenge you adapted to abroad.",
+      "cn": "描述你在海外适应的一项挑战。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can international student experiences be studied?",
+      "cn": "如何研究国际学生经历？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "What assumptions become visible when living abroad?",
+      "cn": "旅居海外会揭示什么假设？"
     }
   ]
 }

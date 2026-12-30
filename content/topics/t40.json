@@ -17,11 +17,52 @@
       "en": "emergency preparedness",
       "cn": "应急准备",
       "priority": "core"
+    },
+    {
+      "en": "follow instructions",
+      "cn": "遵循指示",
+      "priority": "core"
+    },
+    {
+      "en": "report a hazard",
+      "cn": "报告隐患",
+      "priority": "core"
+    },
+    {
+      "en": "be aware of",
+      "cn": "意识到",
+      "priority": "core"
+    },
+    {
+      "en": "emergency contact",
+      "cn": "紧急联系人",
+      "priority": "core"
+    },
+    {
+      "en": "safe environment",
+      "cn": "安全环境",
+      "priority": "essential"
+    },
+    {
+      "en": "prevent accidents",
+      "cn": "防止事故",
+      "priority": "essential"
+    },
+    {
+      "en": "assess risk",
+      "cn": "评估风险",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Safety involves identifying foreseeable hazards and designing systems that reduce exposure. Reporting concerns and clear responsibilities support prevention.",
+      "cn": "安全涉及识别可预见隐患并设计减少暴露的系统。报告顾虑和明确责任有助于预防。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +71,54 @@
       "en": "Good design anticipates common risks rather than relying solely on people's attention.",
       "cn": "良好的设计提前考虑常见风险，而不是仅仅依赖人的注意力。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I pay attention to safety signs in unfamiliar places.",
+      "cn": "在陌生地方我留意安全标识。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Effective safety management combines clear procedures with attention to changing conditions.",
+      "cn": "有效安全管理结合明确流程与对变化情况的关注。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Safety often depends more on the design of systems than on perfect individual behaviour.",
+      "cn": "安全通常更多取决于系统设计而非个人行为完美。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would report a workplace hazard through the designated channel.",
+      "cn": "我会通过指定渠道报告职场隐患。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Safety research should consider both observed incidents and reporting practices.",
+      "cn": "安全研究应同时考虑观察到的事件与报告实践。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Preventing harm entails responsibility for foreseeable consequences.",
+      "cn": "防止伤害意味着对可预见后果负责。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +126,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "How can public spaces become safer?"
+      "en": "How can public spaces become safer?",
+      "cn": "公共空间如何变得更安全？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Explain how to report a general workplace concern.",
+      "cn": "解释如何报告一般职场安全顾虑。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "Why might incident reports underestimate problems?",
+      "cn": "事故报告为何可能低估问题？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "How should convenience be balanced against safety?",
+      "cn": "便利与安全如何权衡？"
     }
   ]
 }

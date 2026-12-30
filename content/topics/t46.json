@@ -17,11 +17,67 @@
       "en": "unfamiliar surroundings",
       "cn": "陌生环境",
       "priority": "core"
+    },
+    {
+      "en": "travel abroad",
+      "cn": "出国旅行",
+      "priority": "core"
+    },
+    {
+      "en": "plan an itinerary",
+      "cn": "规划行程",
+      "priority": "core"
+    },
+    {
+      "en": "local customs",
+      "cn": "当地习俗",
+      "priority": "core"
+    },
+    {
+      "en": "get around",
+      "cn": "四处出行",
+      "priority": "core"
+    },
+    {
+      "en": "off the beaten track",
+      "cn": "不走寻常路线",
+      "priority": "essential"
+    },
+    {
+      "en": "way of life",
+      "cn": "生活方式",
+      "priority": "essential"
+    },
+    {
+      "en": "broaden horizons",
+      "cn": "开阔眼界",
+      "priority": "essential"
+    },
+    {
+      "en": "find my way around",
+      "cn": "熟悉路线",
+      "priority": "core"
+    },
+    {
+      "en": "immerse myself in local life",
+      "cn": "融入当地生活",
+      "priority": "core"
+    },
+    {
+      "en": "allow enough time",
+      "cn": "留足时间",
+      "priority": "core"
     }
   ],
-  "status": "seed",
+  "status": "intensive",
   "priority": "core",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Travel exposes people to unfamiliar environments and requires adaptation. Its benefits depend on engagement, not only the number of places visited.",
+      "cn": "旅行让人接触陌生环境并需要适应。益处取决于参与程度，而非仅访问地点数量。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +86,111 @@
       "en": "Travelling exposes the assumptions we make about everyday life.",
       "cn": "旅行会揭示我们对日常生活习以为常的假设。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I prefer exploring a place slowly to rushing through attractions.",
+      "cn": "我更喜欢慢慢探索而不是匆忙打卡。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Travel can broaden understanding when we engage with the everyday life of a place rather than observing it superficially.",
+      "cn": "当我们深入体验当地日常生活而非表面观察时，旅行可拓宽理解。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Encountering difference can make our own familiar assumptions visible.",
+      "cn": "遇到差异能够使我们自身熟悉的假设显现。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "Before travelling for work, I check the schedule and local expectations.",
+      "cn": "因公出行前我会检查日程和本地期待。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Cross-cultural research should avoid generalising from short visits or isolated encounters.",
+      "cn": "跨文化研究应避免从短期访问或个别经历泛化。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Travel is meaningful when it changes how one sees the world rather than merely where one has been.",
+      "cn": "旅行的意义在于改变看世界的方式，而不仅仅是去过哪里。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "I need to arrange transport before the conference.",
+      "cn": "我需要在会议前安排交通。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "International professional mobility requires sensitivity to local expectations while preserving the clarity of shared objectives.",
+      "cn": "国际职业流动要求对当地期待敏感，同时保持共享目标清晰。",
+      "priority": "extended"
+    },
+    {
+      "id": "e9",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "We're comparing visitor experiences in different cities.",
+      "cn": "我们在比较不同城市的访客体验。",
+      "priority": "core"
+    },
+    {
+      "id": "e10",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "Travel-based observations provide context-rich evidence, but their interpretive limits must be acknowledged when generalising.",
+      "cn": "旅行观察提供丰富语境证据，但泛化时必须承认其诠释局限。",
+      "priority": "extended"
+    },
+    {
+      "id": "e11",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "Travelling can help us see familiar things differently.",
+      "cn": "旅行可以帮助我们换个方式看熟悉的事物。",
+      "priority": "core"
+    },
+    {
+      "id": "e12",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "Cultural difference can prompt reflection on which of our habits are contingent rather than universal.",
+      "cn": "文化差异可促使反思自身习惯中哪些是偶然而非普遍的。",
+      "priority": "essential"
+    },
+    {
+      "id": "a1",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Travelling can help us notice how much of our everyday behaviour is shaped by local habits. In an unfamiliar city, even simple activities such as using transport, ordering food or visiting a library may require us to communicate differently. I enjoy taking time to observe these small differences. For me, the most valuable souvenirs are the perspectives that remain after the journey ends.",
+      "cn": "旅行能帮助我们注意日常行为有多少受到当地习惯塑造。在陌生城市，即便乘车、点餐或访问图书馆等简单活动也可能要求不同沟通方式。我喜欢花时间观察这些小差异。对我来说，最珍贵的纪念品是旅行结束后仍保留的视角。",
+      "priority": "core",
+      "format": "model-answer"
     }
   ],
   "practice": [
@@ -37,7 +198,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "What can travelling teach us?"
+      "en": "What can travelling teach us?",
+      "cn": "旅行能教会我们什么？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe how you prepare for an international work trip.",
+      "cn": "描述如何准备国际商务出行。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How can travellers avoid simplistic cultural conclusions?",
+      "cn": "旅行者如何避免简单文化结论？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Does travel necessarily make people more open-minded?",
+      "cn": "旅行必然使人更加开放吗？"
     }
   ]
 }

@@ -17,11 +17,42 @@
       "en": "local initiative",
       "cn": "地方倡议",
       "priority": "core"
+    },
+    {
+      "en": "give back",
+      "cn": "回馈",
+      "priority": "core"
+    },
+    {
+      "en": "support a cause",
+      "cn": "支持公益事业",
+      "priority": "core"
+    },
+    {
+      "en": "raise awareness",
+      "cn": "提高认识",
+      "priority": "core"
+    },
+    {
+      "en": "lend a hand",
+      "cn": "伸出援手",
+      "priority": "essential"
+    },
+    {
+      "en": "make an impact",
+      "cn": "产生影响",
+      "priority": "essential"
     }
   ],
-  "status": "seed",
+  "status": "expanded",
   "priority": "essential",
-  "knowledge": [],
+  "knowledge": [
+    {
+      "title": "Topic foundations",
+      "en": "Community service can connect available skills with local needs. Effective initiatives listen to the people they support and evaluate whether their action is helpful.",
+      "cn": "社区服务可以将可用技能与当地需求连接。有效倡议倾听服务对象并评估行动是否有帮助。"
+    }
+  ],
   "expressions": [
     {
       "id": "s0",
@@ -30,6 +61,54 @@
       "en": "Volunteering can connect individual skills with needs in the wider community.",
       "cn": "志愿服务可以将个人技能与社区需求联系起来。",
       "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I like helping when I have the time and skills.",
+      "cn": "在有时间和技能时，我喜欢帮助别人。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Volunteering is most useful when people contribute in ways that genuinely match the community’s needs.",
+      "cn": "当人们的贡献真正符合社区需求时，志愿服务最有价值。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "Service involves recognising that individual capabilities can contribute to outcomes beyond individual benefit.",
+      "cn": "服务意味着认识个体能力可以贡献于超越个人利益的结果。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "I would offer my technical skills to a community project that has a clearly defined need.",
+      "cn": "我愿为有明确需求的社区项目提供技术技能。",
+      "priority": "essential"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Evaluating a service programme requires considering both participant experiences and intended outcomes.",
+      "cn": "评估服务项目需要考虑参与者体验与预期结果。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Solidarity becomes concrete through action that takes the needs of others seriously.",
+      "cn": "团结通过认真对待他人需求的行动变得具体。",
+      "priority": "extended"
     }
   ],
   "practice": [
@@ -37,7 +116,29 @@
       "id": "p1",
       "type": "discussion",
       "context": "everyday",
-      "en": "Why might people volunteer?"
+      "en": "Why might people volunteer?",
+      "cn": "人们为什么做志愿服务？"
+    },
+    {
+      "id": "p2",
+      "type": "scenario",
+      "context": "professional",
+      "en": "Describe a skill you could contribute to a local initiative.",
+      "cn": "描述你能为地方倡议贡献的技能。"
+    },
+    {
+      "id": "p3",
+      "type": "analysis",
+      "context": "academic",
+      "en": "How could a volunteer programme evaluate its impact?",
+      "cn": "志愿项目如何评估影响？"
+    },
+    {
+      "id": "p4",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "Is helping others a duty or a choice?",
+      "cn": "帮助他人是一种义务还是选择？"
     }
   ]
 }
