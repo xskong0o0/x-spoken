@@ -1,0 +1,43 @@
+{
+  "id": "t81",
+  "name": "Weather",
+  "cn": "天气",
+  "vocab": [
+    {
+      "en": "weather conditions",
+      "cn": "天气条件",
+      "priority": "core"
+    },
+    {
+      "en": "seasonal variation",
+      "cn": "季节变化",
+      "priority": "core"
+    },
+    {
+      "en": "daylight hours",
+      "cn": "白昼时长",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Weather influences not only what people do but also how they plan their time.",
+      "cn": "天气不仅影响人们做什么，也影响他们如何规划时间。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How does weather affect daily life?"
+    }
+  ]
+}

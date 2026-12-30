@@ -1,0 +1,43 @@
+{
+  "id": "t75",
+  "name": "Advertising",
+  "cn": "广告",
+  "vocab": [
+    {
+      "en": "consumer behaviour",
+      "cn": "消费者行为",
+      "priority": "core"
+    },
+    {
+      "en": "persuasive message",
+      "cn": "说服性信息",
+      "priority": "core"
+    },
+    {
+      "en": "brand awareness",
+      "cn": "品牌认知",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "An advertisement is often effective when it connects a product with an existing need or aspiration.",
+      "cn": "当广告将产品与现有需求或愿望联系时，它往往有效。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes advertising persuasive?"
+    }
+  ]
+}

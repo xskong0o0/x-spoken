@@ -1,0 +1,43 @@
+{
+  "id": "t41",
+  "name": "Hobbies",
+  "cn": "兴趣爱好",
+  "vocab": [
+    {
+      "en": "creative outlet",
+      "cn": "创造性出口",
+      "priority": "core"
+    },
+    {
+      "en": "pursue an interest",
+      "cn": "追求兴趣",
+      "priority": "core"
+    },
+    {
+      "en": "sense of achievement",
+      "cn": "成就感",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy hobbies that let me explore freely without an external deadline.",
+      "cn": "我喜欢能自由探索、不受外在截止日期限制的爱好。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes a hobby rewarding?"
+    }
+  ]
+}

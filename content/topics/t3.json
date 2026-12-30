@@ -1,0 +1,43 @@
+{
+  "id": "t3",
+  "name": "Childhood",
+  "cn": "童年",
+  "vocab": [
+    {
+      "en": "formative years",
+      "cn": "成长时期",
+      "priority": "core"
+    },
+    {
+      "en": "vivid memory",
+      "cn": "鲜明记忆",
+      "priority": "core"
+    },
+    {
+      "en": "look back on",
+      "cn": "回顾",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Looking back, I realise that small experiences can have a lasting impact.",
+      "cn": "回想起来，我意识到小小的经历也可能有长远影响。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What childhood experience shaped you?"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "t80",
+  "name": "Publishing",
+  "cn": "出版与分享",
+  "vocab": [
+    {
+      "en": "open access",
+      "cn": "开放获取",
+      "priority": "core"
+    },
+    {
+      "en": "editorial standards",
+      "cn": "编辑标准",
+      "priority": "core"
+    },
+    {
+      "en": "audience engagement",
+      "cn": "读者参与",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Sharing work allows ideas to be challenged, refined and reused.",
+      "cn": "分享作品使想法能够被质疑、改进与再利用。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Why do people publish their work?"
+    }
+  ]
+}

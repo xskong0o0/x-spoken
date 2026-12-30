@@ -1,0 +1,43 @@
+{
+  "id": "t42",
+  "name": "Sports",
+  "cn": "体育",
+  "vocab": [
+    {
+      "en": "team spirit",
+      "cn": "团队精神",
+      "priority": "core"
+    },
+    {
+      "en": "fair play",
+      "cn": "公平竞赛",
+      "priority": "core"
+    },
+    {
+      "en": "personal best",
+      "cn": "个人最佳",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Sport can teach people to handle setbacks and cooperate under pressure.",
+      "cn": "体育可以教人应对挫折并在压力下合作。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What can people learn through sport?"
+    }
+  ]
+}

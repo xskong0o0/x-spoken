@@ -1,0 +1,43 @@
+{
+  "id": "t58",
+  "name": "Art",
+  "cn": "艺术",
+  "vocab": [
+    {
+      "en": "visual language",
+      "cn": "视觉语言",
+      "priority": "core"
+    },
+    {
+      "en": "aesthetic judgement",
+      "cn": "审美判断",
+      "priority": "core"
+    },
+    {
+      "en": "artistic expression",
+      "cn": "艺术表达",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Art can communicate experiences that are difficult to express literally.",
+      "cn": "艺术可以传达难以用字面语言描述的体验。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Why does art matter?"
+    }
+  ]
+}

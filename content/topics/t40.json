@@ -1,0 +1,43 @@
+{
+  "id": "t40",
+  "name": "Safety",
+  "cn": "安全",
+  "vocab": [
+    {
+      "en": "risk awareness",
+      "cn": "风险意识",
+      "priority": "core"
+    },
+    {
+      "en": "safety precaution",
+      "cn": "安全措施",
+      "priority": "core"
+    },
+    {
+      "en": "emergency preparedness",
+      "cn": "应急准备",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Good design anticipates common risks rather than relying solely on people's attention.",
+      "cn": "良好的设计提前考虑常见风险，而不是仅仅依赖人的注意力。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How can public spaces become safer?"
+    }
+  ]
+}

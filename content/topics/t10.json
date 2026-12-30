@@ -1,0 +1,43 @@
+{
+  "id": "t10",
+  "name": "Friendship",
+  "cn": "友谊",
+  "vocab": [
+    {
+      "en": "keep in touch",
+      "cn": "保持联系",
+      "priority": "core"
+    },
+    {
+      "en": "mutual trust",
+      "cn": "相互信任",
+      "priority": "core"
+    },
+    {
+      "en": "share interests",
+      "cn": "分享兴趣",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I appreciate friends who can disagree with me without making it personal.",
+      "cn": "我欣赏能与我意见不同却不针对个人的朋友。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What do you look for in a friend?"
+    }
+  ]
+}

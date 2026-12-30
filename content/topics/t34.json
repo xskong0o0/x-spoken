@@ -1,0 +1,43 @@
+{
+  "id": "t34",
+  "name": "Rest",
+  "cn": "休息",
+  "vocab": [
+    {
+      "en": "quality sleep",
+      "cn": "优质睡眠",
+      "priority": "core"
+    },
+    {
+      "en": "downtime",
+      "cn": "休息时间",
+      "priority": "core"
+    },
+    {
+      "en": "daily rhythm",
+      "cn": "日常节律",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "People sometimes confuse being busy with being productive.",
+      "cn": "人们有时把忙碌误认为高效。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Why is rest often undervalued?"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "t90",
+  "name": "Social Change",
+  "cn": "社会变化",
+  "vocab": [
+    {
+      "en": "social mobility",
+      "cn": "社会流动",
+      "priority": "core"
+    },
+    {
+      "en": "institutional change",
+      "cn": "制度变革",
+      "priority": "core"
+    },
+    {
+      "en": "changing norms",
+      "cn": "变化中的规范",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Social change often results from a combination of technological, economic and cultural forces.",
+      "cn": "社会变化常源于技术、经济与文化力量的共同作用。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How do societies change over time?"
+    }
+  ]
+}

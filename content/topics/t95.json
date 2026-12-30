@@ -1,0 +1,43 @@
+{
+  "id": "t95",
+  "name": "Success",
+  "cn": "成功",
+  "vocab": [
+    {
+      "en": "personal fulfilment",
+      "cn": "个人满足",
+      "priority": "core"
+    },
+    {
+      "en": "intrinsic motivation",
+      "cn": "内在动力",
+      "priority": "core"
+    },
+    {
+      "en": "meaningful achievement",
+      "cn": "有意义的成就",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I define success by meaningful progress towards goals I genuinely value.",
+      "cn": "我以朝真正重视的目标取得有意义的进展来定义成功。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How do you define success?"
+    }
+  ]
+}

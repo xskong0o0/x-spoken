@@ -1,0 +1,43 @@
+{
+  "id": "t25",
+  "name": "Cooking",
+  "cn": "烹饪",
+  "vocab": [
+    {
+      "en": "prepare ingredients",
+      "cn": "准备食材",
+      "priority": "core"
+    },
+    {
+      "en": "adjust seasoning",
+      "cn": "调整调味",
+      "priority": "core"
+    },
+    {
+      "en": "homemade meal",
+      "cn": "家常饭",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Cooking gives me room to experiment while making something practical.",
+      "cn": "烹饪让我在创造实用成果的同时可以尝试新方法。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What do you enjoy about cooking?"
+    }
+  ]
+}

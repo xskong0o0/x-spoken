@@ -1,0 +1,43 @@
+{
+  "id": "t57",
+  "name": "Reading",
+  "cn": "阅读",
+  "vocab": [
+    {
+      "en": "reading habits",
+      "cn": "阅读习惯",
+      "priority": "core"
+    },
+    {
+      "en": "broaden perspective",
+      "cn": "拓宽视野",
+      "priority": "core"
+    },
+    {
+      "en": "intellectual curiosity",
+      "cn": "求知欲",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A valuable book changes the questions I ask rather than merely giving me answers.",
+      "cn": "有价值的书改变我提出的问题，而不仅仅提供答案。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes a book worth reading?"
+    }
+  ]
+}

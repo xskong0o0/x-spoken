@@ -1,0 +1,43 @@
+{
+  "id": "t56",
+  "name": "Problem Solving",
+  "cn": "解决问题",
+  "vocab": [
+    {
+      "en": "break down a problem",
+      "cn": "分解问题",
+      "priority": "core"
+    },
+    {
+      "en": "evaluate trade-offs",
+      "cn": "评估取舍",
+      "priority": "core"
+    },
+    {
+      "en": "iterate on a solution",
+      "cn": "迭代方案",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I first identify the constraints, then separate what I know from what I need to discover.",
+      "cn": "我先识别约束，再区分已知信息与需要探索的内容。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How do you approach a complex problem?"
+    }
+  ]
+}

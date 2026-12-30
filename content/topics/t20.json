@@ -1,0 +1,43 @@
+{
+  "id": "t20",
+  "name": "Clothing",
+  "cn": "服饰",
+  "vocab": [
+    {
+      "en": "personal style",
+      "cn": "个人风格",
+      "priority": "core"
+    },
+    {
+      "en": "practical choice",
+      "cn": "实用选择",
+      "priority": "core"
+    },
+    {
+      "en": "dress code",
+      "cn": "着装要求",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Clothes can communicate preferences, but they do not capture a whole personality.",
+      "cn": "服装能表达偏好，却不能概括完整的人格。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Do clothes express personality?"
+    }
+  ]
+}

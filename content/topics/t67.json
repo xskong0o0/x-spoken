@@ -1,0 +1,43 @@
+{
+  "id": "t67",
+  "name": "Robotics",
+  "cn": "机器人",
+  "vocab": [
+    {
+      "en": "embodied intelligence",
+      "cn": "具身智能",
+      "priority": "core"
+    },
+    {
+      "en": "real-world interaction",
+      "cn": "真实世界交互",
+      "priority": "core"
+    },
+    {
+      "en": "skill transfer",
+      "cn": "技能迁移",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Robots must deal with changing environments and the consequences of their actions.",
+      "cn": "机器人必须应对变化的环境以及其行动的后果。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Why is learning in the physical world challenging?"
+    }
+  ]
+}

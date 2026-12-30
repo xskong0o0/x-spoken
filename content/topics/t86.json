@@ -1,0 +1,43 @@
+{
+  "id": "t86",
+  "name": "Plants",
+  "cn": "植物",
+  "vocab": [
+    {
+      "en": "plant growth",
+      "cn": "植物生长",
+      "priority": "core"
+    },
+    {
+      "en": "native species",
+      "cn": "本地物种",
+      "priority": "core"
+    },
+    {
+      "en": "ecosystem",
+      "cn": "生态系统",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Green spaces connect people with natural processes in everyday life.",
+      "cn": "绿地让人们在日常生活中接触自然过程。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Why are green spaces important?"
+    }
+  ]
+}

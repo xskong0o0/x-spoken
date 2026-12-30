@@ -1,0 +1,43 @@
+{
+  "id": "t28",
+  "name": "Food Systems",
+  "cn": "食物系统",
+  "vocab": [
+    {
+      "en": "food waste",
+      "cn": "食物浪费",
+      "priority": "core"
+    },
+    {
+      "en": "supply chain",
+      "cn": "供应链",
+      "priority": "core"
+    },
+    {
+      "en": "seasonal produce",
+      "cn": "时令农产品",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Planning meals around ingredients already available can help reduce waste.",
+      "cn": "围绕现有食材规划餐食有助于减少浪费。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How can households reduce food waste?"
+    }
+  ]
+}

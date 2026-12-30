@@ -1,0 +1,43 @@
+{
+  "id": "t46",
+  "name": "Travel",
+  "cn": "旅行",
+  "vocab": [
+    {
+      "en": "travel independently",
+      "cn": "自由行",
+      "priority": "core"
+    },
+    {
+      "en": "cultural exchange",
+      "cn": "文化交流",
+      "priority": "core"
+    },
+    {
+      "en": "unfamiliar surroundings",
+      "cn": "陌生环境",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Travelling exposes the assumptions we make about everyday life.",
+      "cn": "旅行会揭示我们对日常生活习以为常的假设。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What can travelling teach us?"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "t27",
+  "name": "Food Culture",
+  "cn": "饮食文化",
+  "vocab": [
+    {
+      "en": "culinary tradition",
+      "cn": "烹饪传统",
+      "priority": "core"
+    },
+    {
+      "en": "regional speciality",
+      "cn": "地方特色",
+      "priority": "core"
+    },
+    {
+      "en": "shared meal",
+      "cn": "共餐",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Traditional dishes often reflect the landscape, history and daily life of a region.",
+      "cn": "传统菜肴常反映一个地区的地理、历史和日常生活。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What can food reveal about a culture?"
+    }
+  ]
+}

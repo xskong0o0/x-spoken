@@ -1,0 +1,43 @@
+{
+  "id": "t33",
+  "name": "Exercise",
+  "cn": "运动锻炼",
+  "vocab": [
+    {
+      "en": "physical activity",
+      "cn": "身体活动",
+      "priority": "core"
+    },
+    {
+      "en": "build endurance",
+      "cn": "提升耐力",
+      "priority": "core"
+    },
+    {
+      "en": "stay active",
+      "cn": "保持活跃",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I prefer activities that fit naturally into my routine.",
+      "cn": "我更喜欢能自然融入日常生活的活动。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes physical activity enjoyable?"
+    }
+  ]
+}

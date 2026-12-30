@@ -1,0 +1,43 @@
+{
+  "id": "t73",
+  "name": "News",
+  "cn": "新闻",
+  "vocab": [
+    {
+      "en": "verify a source",
+      "cn": "核实来源",
+      "priority": "core"
+    },
+    {
+      "en": "news coverage",
+      "cn": "新闻报道",
+      "priority": "core"
+    },
+    {
+      "en": "public interest",
+      "cn": "公共利益",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I compare independent sources and distinguish reported facts from interpretation.",
+      "cn": "我比较独立来源，并区分被报道的事实与解释。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How do you decide whether news is trustworthy?"
+    }
+  ]
+}

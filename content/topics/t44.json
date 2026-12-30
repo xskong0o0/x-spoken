@@ -1,0 +1,43 @@
+{
+  "id": "t44",
+  "name": "Crafts",
+  "cn": "手工艺",
+  "vocab": [
+    {
+      "en": "paper folding",
+      "cn": "折纸",
+      "priority": "core"
+    },
+    {
+      "en": "craftsmanship",
+      "cn": "工艺",
+      "priority": "core"
+    },
+    {
+      "en": "attention to detail",
+      "cn": "注重细节",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Working with materials turns an abstract idea into something tangible.",
+      "cn": "动手处理材料能把抽象想法变成具体事物。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Why is making things by hand satisfying?"
+    }
+  ]
+}

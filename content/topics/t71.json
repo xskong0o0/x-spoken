@@ -1,0 +1,43 @@
+{
+  "id": "t71",
+  "name": "Space Exploration",
+  "cn": "太空探索",
+  "vocab": [
+    {
+      "en": "space mission",
+      "cn": "太空任务",
+      "priority": "core"
+    },
+    {
+      "en": "scientific discovery",
+      "cn": "科学发现",
+      "priority": "core"
+    },
+    {
+      "en": "long-term investment",
+      "cn": "长期投入",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Exploration can expand scientific knowledge and inspire new ways of thinking.",
+      "cn": "探索可以拓展科学知识，并激发新的思维方式。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Why do humans explore space?"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "t51",
+  "name": "Language Learning",
+  "cn": "语言学习",
+  "vocab": [
+    {
+      "en": "language exposure",
+      "cn": "语言接触",
+      "priority": "core"
+    },
+    {
+      "en": "active recall",
+      "cn": "主动回忆",
+      "priority": "core"
+    },
+    {
+      "en": "spontaneous expression",
+      "cn": "自发表达",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I find that organising ideas before speaking is more useful than memorising isolated sentences.",
+      "cn": "我发现说话前组织思路比背孤立句子更有用。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How can someone become a more confident speaker?"
+    }
+  ]
+}

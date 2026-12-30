@@ -1,0 +1,43 @@
+{
+  "id": "t82",
+  "name": "Climate",
+  "cn": "气候",
+  "vocab": [
+    {
+      "en": "long-term trend",
+      "cn": "长期趋势",
+      "priority": "core"
+    },
+    {
+      "en": "climate adaptation",
+      "cn": "气候适应",
+      "priority": "core"
+    },
+    {
+      "en": "greenhouse gases",
+      "cn": "温室气体",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Weather describes short-term conditions, whereas climate concerns patterns over long periods.",
+      "cn": "天气描述短期状况，而气候涉及长期模式。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Why is it important to distinguish climate from weather?"
+    }
+  ]
+}

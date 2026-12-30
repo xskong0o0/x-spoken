@@ -1,0 +1,43 @@
+{
+  "id": "t77",
+  "name": "Information Literacy",
+  "cn": "信息素养",
+  "vocab": [
+    {
+      "en": "evaluate evidence",
+      "cn": "评估证据",
+      "priority": "core"
+    },
+    {
+      "en": "misleading claim",
+      "cn": "误导性主张",
+      "priority": "core"
+    },
+    {
+      "en": "source credibility",
+      "cn": "来源可信度",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Learning to ask where a claim comes from is a useful starting point.",
+      "cn": "学习追问一个主张来自哪里，是一个有用的起点。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How can people improve information literacy?"
+    }
+  ]
+}

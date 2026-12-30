@@ -1,0 +1,43 @@
+{
+  "id": "t78",
+  "name": "Digital Communication",
+  "cn": "数字沟通",
+  "vocab": [
+    {
+      "en": "asynchronous communication",
+      "cn": "异步沟通",
+      "priority": "core"
+    },
+    {
+      "en": "remote collaboration",
+      "cn": "远程协作",
+      "priority": "core"
+    },
+    {
+      "en": "clear message",
+      "cn": "清晰信息",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Writing is useful when people need time to think and a record to refer back to.",
+      "cn": "当人们需要思考时间和可以查阅的记录时，书面沟通很有用。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "When is written communication better than a meeting?"
+    }
+  ]
+}

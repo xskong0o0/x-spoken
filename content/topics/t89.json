@@ -1,0 +1,43 @@
+{
+  "id": "t89",
+  "name": "City Life",
+  "cn": "城市生活",
+  "vocab": [
+    {
+      "en": "urban planning",
+      "cn": "城市规划",
+      "priority": "core"
+    },
+    {
+      "en": "public amenities",
+      "cn": "公共设施",
+      "priority": "core"
+    },
+    {
+      "en": "walkability",
+      "cn": "步行友好度",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A liveable city balances mobility, public space and affordable access to services.",
+      "cn": "宜居城市平衡出行、公共空间与可负担服务。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes a city pleasant to live in?"
+    }
+  ]
+}

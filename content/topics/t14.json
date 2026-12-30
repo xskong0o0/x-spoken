@@ -1,0 +1,43 @@
+{
+  "id": "t14",
+  "name": "Celebrations",
+  "cn": "庆祝活动",
+  "vocab": [
+    {
+      "en": "special occasion",
+      "cn": "特殊场合",
+      "priority": "core"
+    },
+    {
+      "en": "get together",
+      "cn": "聚会",
+      "priority": "core"
+    },
+    {
+      "en": "meaningful gesture",
+      "cn": "有意义的举动",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Celebrations give people a chance to pause and appreciate shared experiences.",
+      "cn": "庆祝活动让人们有机会停下来珍视共同经历。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Why do people celebrate important milestones?"
+    }
+  ]
+}

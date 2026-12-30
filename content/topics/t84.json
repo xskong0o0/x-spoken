@@ -1,0 +1,43 @@
+{
+  "id": "t84",
+  "name": "Landscapes",
+  "cn": "自然景观",
+  "vocab": [
+    {
+      "en": "coastal scenery",
+      "cn": "海岸景观",
+      "priority": "core"
+    },
+    {
+      "en": "natural habitat",
+      "cn": "自然栖息地",
+      "priority": "core"
+    },
+    {
+      "en": "scenic beauty",
+      "cn": "景观之美",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I enjoy landscapes that reveal the relationship between light, land and water.",
+      "cn": "我喜欢呈现光线、土地和水之间关系的风景。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What kind of landscape inspires you?"
+    }
+  ]
+}

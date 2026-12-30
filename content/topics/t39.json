@@ -1,0 +1,43 @@
+{
+  "id": "t39",
+  "name": "Caregiving",
+  "cn": "照护",
+  "vocab": [
+    {
+      "en": "care responsibilities",
+      "cn": "照护责任",
+      "priority": "core"
+    },
+    {
+      "en": "support network",
+      "cn": "支持网络",
+      "priority": "core"
+    },
+    {
+      "en": "empathy",
+      "cn": "同理心",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Caregiving deserves practical support as well as recognition.",
+      "cn": "照护不仅值得认可，也需要实际支持。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How can societies support caregivers?"
+    }
+  ]
+}

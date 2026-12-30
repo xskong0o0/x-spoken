@@ -1,0 +1,43 @@
+{
+  "id": "t1",
+  "name": "Introductions",
+  "cn": "自我介绍",
+  "vocab": [
+    {
+      "en": "introduce myself",
+      "cn": "自我介绍",
+      "priority": "core"
+    },
+    {
+      "en": "professional background",
+      "cn": "职业背景",
+      "priority": "core"
+    },
+    {
+      "en": "common ground",
+      "cn": "共同点",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I tend to start with what I do, then mention something I enjoy.",
+      "cn": "我通常先介绍职业，再谈一项兴趣。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How would you introduce yourself to someone you just met?"
+    }
+  ]
+}

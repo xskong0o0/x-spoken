@@ -1,0 +1,43 @@
+{
+  "id": "t83",
+  "name": "Water",
+  "cn": "水资源",
+  "vocab": [
+    {
+      "en": "freshwater resources",
+      "cn": "淡水资源",
+      "priority": "core"
+    },
+    {
+      "en": "water conservation",
+      "cn": "节水",
+      "priority": "core"
+    },
+    {
+      "en": "water quality",
+      "cn": "水质",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Water management requires both reliable infrastructure and responsible use.",
+      "cn": "水资源管理需要可靠的基础设施和负责任的使用。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How should communities value water?"
+    }
+  ]
+}

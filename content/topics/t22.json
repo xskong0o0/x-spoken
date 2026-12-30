@@ -1,0 +1,43 @@
+{
+  "id": "t22",
+  "name": "Time Management",
+  "cn": "时间管理",
+  "vocab": [
+    {
+      "en": "prioritise tasks",
+      "cn": "任务排序",
+      "priority": "core"
+    },
+    {
+      "en": "time block",
+      "cn": "时间块",
+      "priority": "core"
+    },
+    {
+      "en": "avoid distractions",
+      "cn": "避免干扰",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I prefer grouping related tasks to reduce the cost of switching between them.",
+      "cn": "我喜欢将相关任务集中处理，以减少切换成本。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How can someone manage time better?"
+    }
+  ]
+}

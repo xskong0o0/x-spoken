@@ -1,0 +1,43 @@
+{
+  "id": "t23",
+  "name": "Getting Around",
+  "cn": "出行",
+  "vocab": [
+    {
+      "en": "public transport",
+      "cn": "公共交通",
+      "priority": "core"
+    },
+    {
+      "en": "walking distance",
+      "cn": "步行距离",
+      "priority": "core"
+    },
+    {
+      "en": "commuting",
+      "cn": "通勤",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "The best option depends on distance, accessibility and reliability.",
+      "cn": "最佳方式取决于距离、可达性和可靠性。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What transport works best in a city?"
+    }
+  ]
+}

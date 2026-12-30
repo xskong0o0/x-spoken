@@ -1,0 +1,43 @@
+{
+  "id": "t76",
+  "name": "Online Communities",
+  "cn": "线上社区",
+  "vocab": [
+    {
+      "en": "shared interest",
+      "cn": "共同兴趣",
+      "priority": "core"
+    },
+    {
+      "en": "community guideline",
+      "cn": "社区规范",
+      "priority": "core"
+    },
+    {
+      "en": "knowledge exchange",
+      "cn": "知识交流",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "The best communities reward helpful contributions rather than mere popularity.",
+      "cn": "最好的社区奖励有帮助的贡献，而不仅仅是人气。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes an online community valuable?"
+    }
+  ]
+}

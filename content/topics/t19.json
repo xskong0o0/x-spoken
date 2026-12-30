@@ -1,0 +1,43 @@
+{
+  "id": "t19",
+  "name": "Shopping",
+  "cn": "购物",
+  "vocab": [
+    {
+      "en": "value for money",
+      "cn": "性价比",
+      "priority": "core"
+    },
+    {
+      "en": "compare options",
+      "cn": "比较选项",
+      "priority": "core"
+    },
+    {
+      "en": "impulse purchase",
+      "cn": "冲动购买",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I usually compare alternatives before deciding whether something is worth buying.",
+      "cn": "我通常比较选项后再决定是否值得购买。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How do you decide what to buy?"
+    }
+  ]
+}

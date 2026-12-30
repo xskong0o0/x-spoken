@@ -1,0 +1,43 @@
+{
+  "id": "t53",
+  "name": "Job Interviews",
+  "cn": "面试",
+  "vocab": [
+    {
+      "en": "transferable skills",
+      "cn": "可迁移技能",
+      "priority": "core"
+    },
+    {
+      "en": "relevant experience",
+      "cn": "相关经验",
+      "priority": "core"
+    },
+    {
+      "en": "demonstrate impact",
+      "cn": "展示成果",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I prefer to explain a concrete problem, my approach and the outcome.",
+      "cn": "我更愿意讲清一个具体问题、我的方法及结果。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How can applicants communicate their strengths?"
+    }
+  ]
+}

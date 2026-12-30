@@ -1,0 +1,43 @@
+{
+  "id": "t5",
+  "name": "Appearance",
+  "cn": "外貌",
+  "vocab": [
+    {
+      "en": "first impression",
+      "cn": "第一印象",
+      "priority": "core"
+    },
+    {
+      "en": "dress casually",
+      "cn": "穿着随意",
+      "priority": "core"
+    },
+    {
+      "en": "self-image",
+      "cn": "自我形象",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Appearance may shape an initial impression, but behaviour matters far more over time.",
+      "cn": "外貌可能影响初次印象，但长远来看行为更重要。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Does appearance influence first impressions?"
+    }
+  ]
+}

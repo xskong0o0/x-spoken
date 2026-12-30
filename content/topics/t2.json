@@ -1,0 +1,43 @@
+{
+  "id": "t2",
+  "name": "Personality",
+  "cn": "性格",
+  "vocab": [
+    {
+      "en": "open-minded",
+      "cn": "思想开明",
+      "priority": "core"
+    },
+    {
+      "en": "reserved",
+      "cn": "内敛",
+      "priority": "core"
+    },
+    {
+      "en": "personality trait",
+      "cn": "性格特质",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I value curiosity because it keeps me open to unfamiliar ideas.",
+      "cn": "我重视好奇心，因为它让我乐于接受陌生观点。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Which personal qualities matter most to you?"
+    }
+  ]
+}

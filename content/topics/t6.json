@@ -1,0 +1,43 @@
+{
+  "id": "t6",
+  "name": "Emotions",
+  "cn": "情绪",
+  "vocab": [
+    {
+      "en": "mixed feelings",
+      "cn": "复杂感受",
+      "priority": "core"
+    },
+    {
+      "en": "express frustration",
+      "cn": "表达挫败",
+      "priority": "core"
+    },
+    {
+      "en": "emotional awareness",
+      "cn": "情绪觉察",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I find it helpful to name what I feel before deciding how to respond.",
+      "cn": "在决定如何回应之前，我觉得先识别自己的情绪很有帮助。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How do you deal with conflicting emotions?"
+    }
+  ]
+}

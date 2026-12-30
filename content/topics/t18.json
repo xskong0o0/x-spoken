@@ -1,0 +1,43 @@
+{
+  "id": "t18",
+  "name": "Housing",
+  "cn": "住房",
+  "vocab": [
+    {
+      "en": "affordable housing",
+      "cn": "可负担住房",
+      "priority": "core"
+    },
+    {
+      "en": "rent",
+      "cn": "租金",
+      "priority": "core"
+    },
+    {
+      "en": "housing shortage",
+      "cn": "住房短缺",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I would weigh location, cost and everyday convenience against each other.",
+      "cn": "我会权衡位置、成本与日常便利性。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What should people consider before renting a home?"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "t96",
+  "name": "The Future",
+  "cn": "未来",
+  "vocab": [
+    {
+      "en": "possible scenario",
+      "cn": "可能情境",
+      "priority": "core"
+    },
+    {
+      "en": "long-term consequences",
+      "cn": "长期后果",
+      "priority": "core"
+    },
+    {
+      "en": "adapt to change",
+      "cn": "适应变化",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "The ability to learn, question assumptions and adapt may become increasingly important.",
+      "cn": "学习、质疑假设与适应的能力可能愈发重要。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What skills will matter in the future?"
+    }
+  ]
+}

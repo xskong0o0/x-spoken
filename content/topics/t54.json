@@ -1,0 +1,43 @@
+{
+  "id": "t54",
+  "name": "Career Development",
+  "cn": "职业发展",
+  "vocab": [
+    {
+      "en": "long-term direction",
+      "cn": "长期方向",
+      "priority": "core"
+    },
+    {
+      "en": "professional growth",
+      "cn": "职业成长",
+      "priority": "core"
+    },
+    {
+      "en": "transferable expertise",
+      "cn": "可迁移专长",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I value opportunities that deepen expertise rather than simply offer a higher title.",
+      "cn": "我重视深化专长的机会，而不只是更高的头衔。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How should people choose their career direction?"
+    }
+  ]
+}

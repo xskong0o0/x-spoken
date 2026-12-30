@@ -1,0 +1,269 @@
+{
+  "id": "t49",
+  "name": "Education",
+  "cn": "教育",
+  "vocab": [
+    {
+      "en": "critical thinking",
+      "cn": "批判性思维",
+      "priority": "core"
+    },
+    {
+      "en": "lifelong learning",
+      "cn": "终身学习",
+      "priority": "core"
+    },
+    {
+      "en": "curiosity-driven learning",
+      "cn": "好奇心驱动学习",
+      "priority": "core"
+    },
+    {
+      "en": "gain knowledge",
+      "cn": "获取知识",
+      "priority": "core"
+    },
+    {
+      "en": "develop skills",
+      "cn": "培养技能",
+      "priority": "core"
+    },
+    {
+      "en": "learn independently",
+      "cn": "自主学习",
+      "priority": "core"
+    },
+    {
+      "en": "ask questions",
+      "cn": "提出问题",
+      "priority": "core"
+    },
+    {
+      "en": "equal access to education",
+      "cn": "平等接受教育的机会",
+      "priority": "essential"
+    },
+    {
+      "en": "knowledge acquisition",
+      "cn": "知识获取",
+      "priority": "essential"
+    },
+    {
+      "en": "rote learning",
+      "cn": "死记硬背",
+      "priority": "essential"
+    },
+    {
+      "en": "academic achievement",
+      "cn": "学业成就",
+      "priority": "essential"
+    },
+    {
+      "en": "cultivate creativity",
+      "cn": "培养创造力",
+      "priority": "essential"
+    },
+    {
+      "en": "problem-solving skills",
+      "cn": "解决问题的能力",
+      "priority": "core"
+    },
+    {
+      "en": "intellectual autonomy",
+      "cn": "智识自主性",
+      "priority": "extended"
+    },
+    {
+      "en": "transferable knowledge",
+      "cn": "可迁移知识",
+      "priority": "extended"
+    }
+  ],
+  "status": "model",
+  "priority": "core",
+  "knowledge": [
+    {
+      "title": "Purpose of education",
+      "en": "Education can serve several purposes: transmitting knowledge, developing practical skills, fostering independent judgement, and enabling people to participate in society. These purposes overlap, rather than compete in every situation.",
+      "cn": "教育可以承担多种目的：传递知识、培养实用技能、促进独立判断，以及帮助人们参与社会。这些目的相互重叠，并非在所有情况下都冲突。"
+    },
+    {
+      "title": "Knowledge and skills",
+      "en": "Knowing a fact is not the same as applying it. A useful learning experience connects conceptual understanding with practice, feedback and transfer to new situations.",
+      "cn": "知道一个事实不等于会运用它。有价值的学习体验将概念理解与实践、反馈和迁移到新情境联系起来。"
+    },
+    {
+      "title": "Assessment and motivation",
+      "en": "Assessment can help identify gaps in understanding, yet an excessive focus on scores may encourage short-term memorisation. Different assessment methods can reveal different aspects of learning.",
+      "cn": "评估有助于发现理解上的缺口，但过度关注分数可能鼓励短期记忆。不同评估方法可以揭示学习的不同方面。"
+    },
+    {
+      "title": "Technology and learning",
+      "en": "Digital tools can expand access and support practice. Their value depends on how they are used: a tool that encourages active thinking serves a different purpose from one that merely supplies answers.",
+      "cn": "数字工具可以扩大教育机会并支持练习。价值取决于使用方式：鼓励主动思考的工具与仅仅提供答案的工具承担不同目的。"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Education should develop independent judgement, not just transmit information.",
+      "cn": "教育应培养独立判断，而不只是传递信息。",
+      "priority": "core"
+    },
+    {
+      "id": "e1",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Education helps people gain knowledge and develop useful skills.",
+      "cn": "教育帮助人们获取知识并培养实用技能。",
+      "priority": "core"
+    },
+    {
+      "id": "e2",
+      "depth": "analytical",
+      "context": "everyday",
+      "en": "Education should focus not only on knowledge acquisition but also on developing independent thinking and problem-solving skills.",
+      "cn": "教育不仅应关注知识获取，还应培养独立思考与解决问题的能力。",
+      "priority": "essential"
+    },
+    {
+      "id": "e3",
+      "depth": "intellectual",
+      "context": "everyday",
+      "en": "The fundamental purpose of education is not merely to transmit existing knowledge, but to cultivate the intellectual autonomy necessary to question, reconstruct and generate knowledge.",
+      "cn": "教育的根本目的不仅是传递既有知识，更是培养质疑、重构和创造知识所需的智识自主性。",
+      "priority": "extended"
+    },
+    {
+      "id": "e4",
+      "depth": "everyday",
+      "context": "professional",
+      "en": "Good training helps people learn new skills and do their work more confidently.",
+      "cn": "好的培训帮助人们学习新技能，更有信心地完成工作。",
+      "priority": "core"
+    },
+    {
+      "id": "e5",
+      "depth": "analytical",
+      "context": "professional",
+      "en": "Workplace learning is most effective when employees can apply what they learn to real problems and receive constructive feedback.",
+      "cn": "职场学习在员工能够将所学用于实际问题并获得建设性反馈时最有效。",
+      "priority": "essential"
+    },
+    {
+      "id": "e6",
+      "depth": "intellectual",
+      "context": "professional",
+      "en": "Professional development should cultivate transferable expertise rather than merely optimise performance on a fixed set of tasks.",
+      "cn": "职业发展应培养可迁移专长，而非只优化固定任务上的表现。",
+      "priority": "extended"
+    },
+    {
+      "id": "e7",
+      "depth": "everyday",
+      "context": "academic",
+      "en": "Education researchers study how people learn and how teaching can be improved.",
+      "cn": "教育研究者研究人们如何学习以及如何改进教学。",
+      "priority": "core"
+    },
+    {
+      "id": "e8",
+      "depth": "analytical",
+      "context": "academic",
+      "en": "Educational effectiveness should be evaluated through both knowledge retention and the ability to transfer learning to unfamiliar problems.",
+      "cn": "教育效果应通过知识保持和将学习迁移到陌生问题的能力来评估。",
+      "priority": "essential"
+    },
+    {
+      "id": "e9",
+      "depth": "intellectual",
+      "context": "academic",
+      "en": "A robust account of learning must distinguish observable task performance from the underlying capacity to generalise, adapt and construct new representations.",
+      "cn": "严谨的学习理论必须区分可观察任务表现与底层泛化、适应和构建新表征的能力。",
+      "priority": "extended"
+    },
+    {
+      "id": "e10",
+      "depth": "everyday",
+      "context": "intellectual",
+      "en": "Learning can change how we see the world, not just what we know about it.",
+      "cn": "学习可以改变我们看世界的方式，而不仅仅改变我们拥有的知识。",
+      "priority": "core"
+    },
+    {
+      "id": "e11",
+      "depth": "analytical",
+      "context": "intellectual",
+      "en": "Education becomes transformative when learners can recognise and challenge the assumptions behind their existing beliefs.",
+      "cn": "当学习者能够识别并挑战既有信念背后的假设时，教育就具有变革性。",
+      "priority": "essential"
+    },
+    {
+      "id": "e12",
+      "depth": "intellectual",
+      "context": "intellectual",
+      "en": "Education is fundamentally a process of epistemic emancipation: developing the capacity to interrogate inherited assumptions, revise one’s worldview and produce knowledge independently.",
+      "cn": "教育本质上是一种认识上的解放过程：培养审视继承的假设、修正世界观和独立创造知识的能力。",
+      "priority": "extended"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What should education achieve?"
+    },
+    {
+      "id": "p2",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes a teacher effective?",
+      "cn": "什么使教师富有成效？"
+    },
+    {
+      "id": "p3",
+      "type": "experience",
+      "context": "everyday",
+      "en": "Describe a memorable learning experience.",
+      "cn": "描述一次难忘的学习经历。"
+    },
+    {
+      "id": "p4",
+      "type": "debate",
+      "context": "intellectual",
+      "en": "Should education prioritise creativity over knowledge acquisition?",
+      "cn": "教育是否应该优先培养创造力而非获取知识？"
+    },
+    {
+      "id": "p5",
+      "type": "discussion",
+      "context": "academic",
+      "en": "How could researchers measure whether learning transfers to a new task?",
+      "cn": "研究者如何衡量学习是否迁移到新任务？"
+    },
+    {
+      "id": "p6",
+      "type": "role-play",
+      "context": "professional",
+      "en": "Explain to a colleague why a new training programme should include practical exercises.",
+      "cn": "向同事解释为什么新的培训计划应包括实践练习。"
+    },
+    {
+      "id": "p7",
+      "type": "discussion",
+      "context": "academic",
+      "en": "What are the limitations of exam-based assessment?",
+      "cn": "基于考试的评估有什么局限？"
+    },
+    {
+      "id": "p8",
+      "type": "reflection",
+      "context": "intellectual",
+      "en": "How has education changed the way you think?",
+      "cn": "教育如何改变了你的思维方式？"
+    }
+  ]
+}

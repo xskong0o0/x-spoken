@@ -1,0 +1,43 @@
+{
+  "id": "t4",
+  "name": "Age & Growth",
+  "cn": "年龄与成长",
+  "vocab": [
+    {
+      "en": "life stage",
+      "cn": "人生阶段",
+      "priority": "core"
+    },
+    {
+      "en": "gain perspective",
+      "cn": "获得新视角",
+      "priority": "core"
+    },
+    {
+      "en": "maturity",
+      "cn": "成熟",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "As people gain experience, they often become more selective about what matters.",
+      "cn": "随着经验增加，人们往往更清楚什么值得重视。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How do priorities change as people get older?"
+    }
+  ]
+}

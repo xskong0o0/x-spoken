@@ -1,0 +1,43 @@
+{
+  "id": "t16",
+  "name": "Community Service",
+  "cn": "社区服务",
+  "vocab": [
+    {
+      "en": "volunteer work",
+      "cn": "志愿服务",
+      "priority": "core"
+    },
+    {
+      "en": "contribute to",
+      "cn": "贡献于",
+      "priority": "core"
+    },
+    {
+      "en": "local initiative",
+      "cn": "地方倡议",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Volunteering can connect individual skills with needs in the wider community.",
+      "cn": "志愿服务可以将个人技能与社区需求联系起来。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Why might people volunteer?"
+    }
+  ]
+}

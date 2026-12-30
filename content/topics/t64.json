@@ -1,0 +1,43 @@
+{
+  "id": "t64",
+  "name": "Creativity",
+  "cn": "创造力",
+  "vocab": [
+    {
+      "en": "original insight",
+      "cn": "原创洞察",
+      "priority": "core"
+    },
+    {
+      "en": "combine ideas",
+      "cn": "组合想法",
+      "priority": "core"
+    },
+    {
+      "en": "creative process",
+      "cn": "创作过程",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Creativity often emerges from connecting ideas that were previously considered unrelated.",
+      "cn": "创造力常源于连接原先被视为无关的想法。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Can creativity be developed?"
+    }
+  ]
+}

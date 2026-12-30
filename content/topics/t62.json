@@ -1,0 +1,43 @@
+{
+  "id": "t62",
+  "name": "Traditions",
+  "cn": "传统",
+  "vocab": [
+    {
+      "en": "cultural heritage",
+      "cn": "文化遗产",
+      "priority": "core"
+    },
+    {
+      "en": "preserve traditions",
+      "cn": "保护传统",
+      "priority": "core"
+    },
+    {
+      "en": "evolving customs",
+      "cn": "演变中的习俗",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Traditions can retain their meaning while adapting to new circumstances.",
+      "cn": "传统可以在适应新环境的同时保留其意义。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Should traditions remain unchanged?"
+    }
+  ]
+}

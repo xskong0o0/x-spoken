@@ -1,0 +1,43 @@
+{
+  "id": "t26",
+  "name": "Eating Out",
+  "cn": "外出就餐",
+  "vocab": [
+    {
+      "en": "local cuisine",
+      "cn": "当地菜肴",
+      "priority": "core"
+    },
+    {
+      "en": "dining experience",
+      "cn": "用餐体验",
+      "priority": "core"
+    },
+    {
+      "en": "dietary preference",
+      "cn": "饮食偏好",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "The atmosphere and service matter almost as much as the food itself.",
+      "cn": "氛围和服务几乎与食物本身一样重要。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes a restaurant memorable?"
+    }
+  ]
+}

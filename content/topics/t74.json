@@ -1,0 +1,43 @@
+{
+  "id": "t74",
+  "name": "Social Media",
+  "cn": "社交媒体",
+  "vocab": [
+    {
+      "en": "online interaction",
+      "cn": "在线互动",
+      "priority": "core"
+    },
+    {
+      "en": "information overload",
+      "cn": "信息过载",
+      "priority": "core"
+    },
+    {
+      "en": "attention economy",
+      "cn": "注意力经济",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "It lowers the cost of sharing information but can also encourage shallow engagement.",
+      "cn": "它降低了分享信息的成本，却也可能鼓励浅层参与。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How has social media changed communication?"
+    }
+  ]
+}

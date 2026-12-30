@@ -1,0 +1,49 @@
+{
+  "id": "t50",
+  "name": "Studying Abroad",
+  "cn": "海外学习",
+  "vocab": [
+    {
+      "en": "adapt to a new environment",
+      "cn": "适应新环境",
+      "priority": "core"
+    },
+    {
+      "en": "cross-cultural experience",
+      "cn": "跨文化经历",
+      "priority": "core"
+    },
+    {
+      "en": "academic independence",
+      "cn": "学术独立性",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [
+    {
+      "title": "Background",
+      "en": "Living in another country means adapting to a different academic culture, language environment, and everyday routines. The experience may build independence, but it can also require deliberate effort to develop a support network.",
+      "cn": "在另一个国家生活意味着适应不同的学术文化、语言环境和日常习惯。这种经历可能培养独立性，也需要主动建立支持网络。"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Studying abroad makes familiar assumptions visible and encourages independent learning.",
+      "cn": "留学让熟悉的假设变得可见，也促进自主学习。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What is the biggest benefit of studying abroad?"
+    }
+  ]
+}

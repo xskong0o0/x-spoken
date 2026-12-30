@@ -1,0 +1,43 @@
+{
+  "id": "t11",
+  "name": "Communication",
+  "cn": "沟通",
+  "vocab": [
+    {
+      "en": "active listening",
+      "cn": "主动倾听",
+      "priority": "core"
+    },
+    {
+      "en": "clarify meaning",
+      "cn": "澄清含义",
+      "priority": "core"
+    },
+    {
+      "en": "give feedback",
+      "cn": "给反馈",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Instead of assuming what someone means, I prefer to ask a clarifying question.",
+      "cn": "相比猜测别人的意思，我更愿意提出澄清问题。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How can people communicate more effectively?"
+    }
+  ]
+}

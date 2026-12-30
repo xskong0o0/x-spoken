@@ -1,0 +1,43 @@
+{
+  "id": "t47",
+  "name": "Accommodation",
+  "cn": "住宿",
+  "vocab": [
+    {
+      "en": "guesthouse",
+      "cn": "民宿",
+      "priority": "core"
+    },
+    {
+      "en": "convenient location",
+      "cn": "便利位置",
+      "priority": "core"
+    },
+    {
+      "en": "travel budget",
+      "cn": "旅行预算",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I look for quiet surroundings and a location that makes exploring easy.",
+      "cn": "我寻找安静的环境和便于探索的位置。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What matters when choosing accommodation?"
+    }
+  ]
+}

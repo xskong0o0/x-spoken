@@ -1,0 +1,43 @@
+{
+  "id": "t48",
+  "name": "Entertainment",
+  "cn": "娱乐",
+  "vocab": [
+    {
+      "en": "live performance",
+      "cn": "现场表演",
+      "priority": "core"
+    },
+    {
+      "en": "leisure time",
+      "cn": "休闲时间",
+      "priority": "core"
+    },
+    {
+      "en": "creative industry",
+      "cn": "创意产业",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I tend to choose experiences that either surprise me or offer a new perspective.",
+      "cn": "我倾向于选择能让我惊喜或带来新视角的体验。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How do you choose entertainment?"
+    }
+  ]
+}

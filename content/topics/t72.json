@@ -1,0 +1,43 @@
+{
+  "id": "t72",
+  "name": "Innovation & Ethics",
+  "cn": "创新与伦理",
+  "vocab": [
+    {
+      "en": "unintended consequences",
+      "cn": "意外后果",
+      "priority": "core"
+    },
+    {
+      "en": "responsible innovation",
+      "cn": "负责任创新",
+      "priority": "core"
+    },
+    {
+      "en": "ethical trade-off",
+      "cn": "伦理权衡",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "We should consider not only what a technology can do, but also who benefits and who bears the risk.",
+      "cn": "我们不仅要考虑技术能做什么，也要考虑谁获益、谁承担风险。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How should society evaluate new technologies?"
+    }
+  ]
+}

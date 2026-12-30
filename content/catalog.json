@@ -1,0 +1,857 @@
+{
+  "version": 2,
+  "groups": [
+    {
+      "id": "g1",
+      "name": "Identity & People",
+      "cn": "自我与人物",
+      "topics": [
+        {
+          "id": "t1",
+          "name": "Introductions",
+          "cn": "自我介绍",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t1.json"
+        },
+        {
+          "id": "t2",
+          "name": "Personality",
+          "cn": "性格",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t2.json"
+        },
+        {
+          "id": "t3",
+          "name": "Childhood",
+          "cn": "童年",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t3.json"
+        },
+        {
+          "id": "t4",
+          "name": "Age & Growth",
+          "cn": "年龄与成长",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t4.json"
+        },
+        {
+          "id": "t5",
+          "name": "Appearance",
+          "cn": "外貌",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t5.json"
+        },
+        {
+          "id": "t6",
+          "name": "Emotions",
+          "cn": "情绪",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t6.json"
+        },
+        {
+          "id": "t7",
+          "name": "Habits",
+          "cn": "习惯",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t7.json"
+        },
+        {
+          "id": "t8",
+          "name": "Personal Values",
+          "cn": "个人价值观",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t8.json"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "name": "Relationships & Community",
+      "cn": "人际与社区",
+      "topics": [
+        {
+          "id": "t9",
+          "name": "Family",
+          "cn": "家庭",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t9.json"
+        },
+        {
+          "id": "t10",
+          "name": "Friendship",
+          "cn": "友谊",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t10.json"
+        },
+        {
+          "id": "t11",
+          "name": "Communication",
+          "cn": "沟通",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t11.json"
+        },
+        {
+          "id": "t12",
+          "name": "Conflict",
+          "cn": "冲突",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t12.json"
+        },
+        {
+          "id": "t13",
+          "name": "Neighbours",
+          "cn": "邻里",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t13.json"
+        },
+        {
+          "id": "t14",
+          "name": "Celebrations",
+          "cn": "庆祝活动",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t14.json"
+        },
+        {
+          "id": "t15",
+          "name": "Teamwork",
+          "cn": "团队合作",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t15.json"
+        },
+        {
+          "id": "t16",
+          "name": "Community Service",
+          "cn": "社区服务",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t16.json"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "name": "Home & Everyday Life",
+      "cn": "居住与日常",
+      "topics": [
+        {
+          "id": "t17",
+          "name": "Home",
+          "cn": "家",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t17.json"
+        },
+        {
+          "id": "t18",
+          "name": "Housing",
+          "cn": "住房",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t18.json"
+        },
+        {
+          "id": "t19",
+          "name": "Shopping",
+          "cn": "购物",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t19.json"
+        },
+        {
+          "id": "t20",
+          "name": "Clothing",
+          "cn": "服饰",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t20.json"
+        },
+        {
+          "id": "t21",
+          "name": "Money",
+          "cn": "金钱",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t21.json"
+        },
+        {
+          "id": "t22",
+          "name": "Time Management",
+          "cn": "时间管理",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t22.json"
+        },
+        {
+          "id": "t23",
+          "name": "Getting Around",
+          "cn": "出行",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t23.json"
+        },
+        {
+          "id": "t24",
+          "name": "Consumer Choices",
+          "cn": "消费选择",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t24.json"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "name": "Food & Lifestyle",
+      "cn": "饮食与生活方式",
+      "topics": [
+        {
+          "id": "t25",
+          "name": "Cooking",
+          "cn": "烹饪",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t25.json"
+        },
+        {
+          "id": "t26",
+          "name": "Eating Out",
+          "cn": "外出就餐",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t26.json"
+        },
+        {
+          "id": "t27",
+          "name": "Food Culture",
+          "cn": "饮食文化",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t27.json"
+        },
+        {
+          "id": "t28",
+          "name": "Food Systems",
+          "cn": "食物系统",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t28.json"
+        },
+        {
+          "id": "t29",
+          "name": "Drinks & Cafés",
+          "cn": "饮品与咖啡馆",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t29.json"
+        },
+        {
+          "id": "t30",
+          "name": "Shopping for Food",
+          "cn": "采购食材",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t30.json"
+        },
+        {
+          "id": "t31",
+          "name": "Preferences",
+          "cn": "个人偏好",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t31.json"
+        },
+        {
+          "id": "t32",
+          "name": "Sustainable Living",
+          "cn": "可持续生活",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t32.json"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "name": "Health & Wellbeing",
+      "cn": "健康与福祉",
+      "topics": [
+        {
+          "id": "t33",
+          "name": "Exercise",
+          "cn": "运动锻炼",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t33.json"
+        },
+        {
+          "id": "t34",
+          "name": "Rest",
+          "cn": "休息",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t34.json"
+        },
+        {
+          "id": "t35",
+          "name": "Healthcare",
+          "cn": "医疗",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t35.json"
+        },
+        {
+          "id": "t36",
+          "name": "Mental Wellbeing",
+          "cn": "心理福祉",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t36.json"
+        },
+        {
+          "id": "t37",
+          "name": "Accessibility",
+          "cn": "无障碍",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t37.json"
+        },
+        {
+          "id": "t38",
+          "name": "Public Health",
+          "cn": "公共卫生",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t38.json"
+        },
+        {
+          "id": "t39",
+          "name": "Caregiving",
+          "cn": "照护",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t39.json"
+        },
+        {
+          "id": "t40",
+          "name": "Safety",
+          "cn": "安全",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t40.json"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "name": "Travel & Recreation",
+      "cn": "旅行与休闲",
+      "topics": [
+        {
+          "id": "t41",
+          "name": "Hobbies",
+          "cn": "兴趣爱好",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t41.json"
+        },
+        {
+          "id": "t42",
+          "name": "Sports",
+          "cn": "体育",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t42.json"
+        },
+        {
+          "id": "t43",
+          "name": "Photography",
+          "cn": "摄影",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t43.json"
+        },
+        {
+          "id": "t44",
+          "name": "Crafts",
+          "cn": "手工艺",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t44.json"
+        },
+        {
+          "id": "t45",
+          "name": "Outdoor Activities",
+          "cn": "户外活动",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t45.json"
+        },
+        {
+          "id": "t46",
+          "name": "Travel",
+          "cn": "旅行",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t46.json"
+        },
+        {
+          "id": "t47",
+          "name": "Accommodation",
+          "cn": "住宿",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t47.json"
+        },
+        {
+          "id": "t48",
+          "name": "Entertainment",
+          "cn": "娱乐",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t48.json"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "name": "Learning & Work",
+      "cn": "学习与工作",
+      "topics": [
+        {
+          "id": "t49",
+          "name": "Education",
+          "cn": "教育",
+          "priority": "core",
+          "status": "model",
+          "file": "content/topics/t49.json"
+        },
+        {
+          "id": "t50",
+          "name": "Studying Abroad",
+          "cn": "海外学习",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t50.json"
+        },
+        {
+          "id": "t51",
+          "name": "Language Learning",
+          "cn": "语言学习",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t51.json"
+        },
+        {
+          "id": "t52",
+          "name": "Research",
+          "cn": "科研",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t52.json"
+        },
+        {
+          "id": "t53",
+          "name": "Job Interviews",
+          "cn": "面试",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t53.json"
+        },
+        {
+          "id": "t54",
+          "name": "Career Development",
+          "cn": "职业发展",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t54.json"
+        },
+        {
+          "id": "t55",
+          "name": "Workplace",
+          "cn": "职场",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t55.json"
+        },
+        {
+          "id": "t56",
+          "name": "Problem Solving",
+          "cn": "解决问题",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t56.json"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "name": "Culture & Creativity",
+      "cn": "文化与创造",
+      "topics": [
+        {
+          "id": "t57",
+          "name": "Reading",
+          "cn": "阅读",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t57.json"
+        },
+        {
+          "id": "t58",
+          "name": "Art",
+          "cn": "艺术",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t58.json"
+        },
+        {
+          "id": "t59",
+          "name": "Music",
+          "cn": "音乐",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t59.json"
+        },
+        {
+          "id": "t60",
+          "name": "Film",
+          "cn": "电影",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t60.json"
+        },
+        {
+          "id": "t61",
+          "name": "History",
+          "cn": "历史",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t61.json"
+        },
+        {
+          "id": "t62",
+          "name": "Traditions",
+          "cn": "传统",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t62.json"
+        },
+        {
+          "id": "t63",
+          "name": "Design",
+          "cn": "设计",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t63.json"
+        },
+        {
+          "id": "t64",
+          "name": "Creativity",
+          "cn": "创造力",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t64.json"
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "name": "Science & Technology",
+      "cn": "科学与技术",
+      "topics": [
+        {
+          "id": "t65",
+          "name": "Science",
+          "cn": "科学",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t65.json"
+        },
+        {
+          "id": "t66",
+          "name": "Artificial Intelligence",
+          "cn": "人工智能",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t66.json"
+        },
+        {
+          "id": "t67",
+          "name": "Robotics",
+          "cn": "机器人",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t67.json"
+        },
+        {
+          "id": "t68",
+          "name": "Invention",
+          "cn": "发明",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t68.json"
+        },
+        {
+          "id": "t69",
+          "name": "Digital Tools",
+          "cn": "数字工具",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t69.json"
+        },
+        {
+          "id": "t70",
+          "name": "Privacy",
+          "cn": "隐私",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t70.json"
+        },
+        {
+          "id": "t71",
+          "name": "Space Exploration",
+          "cn": "太空探索",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t71.json"
+        },
+        {
+          "id": "t72",
+          "name": "Innovation & Ethics",
+          "cn": "创新与伦理",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t72.json"
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "name": "Media & Information",
+      "cn": "媒体与信息",
+      "topics": [
+        {
+          "id": "t73",
+          "name": "News",
+          "cn": "新闻",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t73.json"
+        },
+        {
+          "id": "t74",
+          "name": "Social Media",
+          "cn": "社交媒体",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t74.json"
+        },
+        {
+          "id": "t75",
+          "name": "Advertising",
+          "cn": "广告",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t75.json"
+        },
+        {
+          "id": "t76",
+          "name": "Online Communities",
+          "cn": "线上社区",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t76.json"
+        },
+        {
+          "id": "t77",
+          "name": "Information Literacy",
+          "cn": "信息素养",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t77.json"
+        },
+        {
+          "id": "t78",
+          "name": "Digital Communication",
+          "cn": "数字沟通",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t78.json"
+        },
+        {
+          "id": "t79",
+          "name": "Storytelling",
+          "cn": "故事叙述",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t79.json"
+        },
+        {
+          "id": "t80",
+          "name": "Publishing",
+          "cn": "出版与分享",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t80.json"
+        }
+      ]
+    },
+    {
+      "id": "g11",
+      "name": "Nature & Environment",
+      "cn": "自然与环境",
+      "topics": [
+        {
+          "id": "t81",
+          "name": "Weather",
+          "cn": "天气",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t81.json"
+        },
+        {
+          "id": "t82",
+          "name": "Climate",
+          "cn": "气候",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t82.json"
+        },
+        {
+          "id": "t83",
+          "name": "Water",
+          "cn": "水资源",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t83.json"
+        },
+        {
+          "id": "t84",
+          "name": "Landscapes",
+          "cn": "自然景观",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t84.json"
+        },
+        {
+          "id": "t85",
+          "name": "Animals",
+          "cn": "动物",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t85.json"
+        },
+        {
+          "id": "t86",
+          "name": "Plants",
+          "cn": "植物",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t86.json"
+        },
+        {
+          "id": "t87",
+          "name": "Environmental Protection",
+          "cn": "环境保护",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t87.json"
+        },
+        {
+          "id": "t88",
+          "name": "Natural Hazards",
+          "cn": "自然灾害",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t88.json"
+        }
+      ]
+    },
+    {
+      "id": "g12",
+      "name": "Society & Big Ideas",
+      "cn": "社会与思想",
+      "topics": [
+        {
+          "id": "t89",
+          "name": "City Life",
+          "cn": "城市生活",
+          "priority": "core",
+          "status": "seed",
+          "file": "content/topics/t89.json"
+        },
+        {
+          "id": "t90",
+          "name": "Social Change",
+          "cn": "社会变化",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t90.json"
+        },
+        {
+          "id": "t91",
+          "name": "Law & Responsibility",
+          "cn": "法律与责任",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t91.json"
+        },
+        {
+          "id": "t92",
+          "name": "Equality & Opportunity",
+          "cn": "平等与机会",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t92.json"
+        },
+        {
+          "id": "t93",
+          "name": "Economy",
+          "cn": "经济",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t93.json"
+        },
+        {
+          "id": "t94",
+          "name": "Philosophy",
+          "cn": "哲学",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t94.json"
+        },
+        {
+          "id": "t95",
+          "name": "Success",
+          "cn": "成功",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t95.json"
+        },
+        {
+          "id": "t96",
+          "name": "The Future",
+          "cn": "未来",
+          "priority": "essential",
+          "status": "seed",
+          "file": "content/topics/t96.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "t70",
+  "name": "Privacy",
+  "cn": "隐私",
+  "vocab": [
+    {
+      "en": "personal data",
+      "cn": "个人数据",
+      "priority": "core"
+    },
+    {
+      "en": "informed consent",
+      "cn": "知情同意",
+      "priority": "core"
+    },
+    {
+      "en": "data minimisation",
+      "cn": "数据最小化",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Services should collect only the information necessary for their stated purpose.",
+      "cn": "服务只应收集实现其声明目的所必需的信息。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How should technology protect privacy?"
+    }
+  ]
+}

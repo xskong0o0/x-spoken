@@ -1,0 +1,43 @@
+{
+  "id": "t79",
+  "name": "Storytelling",
+  "cn": "故事叙述",
+  "vocab": [
+    {
+      "en": "narrative arc",
+      "cn": "叙事弧线",
+      "priority": "core"
+    },
+    {
+      "en": "vivid detail",
+      "cn": "生动细节",
+      "priority": "core"
+    },
+    {
+      "en": "central message",
+      "cn": "核心信息",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A strong story gives the audience a reason to care about what happens next.",
+      "cn": "好的故事让观众有理由关心接下来会发生什么。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes a story engaging?"
+    }
+  ]
+}

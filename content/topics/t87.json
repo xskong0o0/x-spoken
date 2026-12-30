@@ -1,0 +1,43 @@
+{
+  "id": "t87",
+  "name": "Environmental Protection",
+  "cn": "环境保护",
+  "vocab": [
+    {
+      "en": "protect habitats",
+      "cn": "保护栖息地",
+      "priority": "core"
+    },
+    {
+      "en": "circular economy",
+      "cn": "循环经济",
+      "priority": "core"
+    },
+    {
+      "en": "environmental impact",
+      "cn": "环境影响",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Effective solutions make sustainable choices easier rather than relying entirely on individual effort.",
+      "cn": "有效方案让可持续选择更容易，而不是完全依赖个人努力。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How can environmental protection be made practical?"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "t30",
+  "name": "Shopping for Food",
+  "cn": "采购食材",
+  "vocab": [
+    {
+      "en": "fresh produce",
+      "cn": "新鲜农产品",
+      "priority": "core"
+    },
+    {
+      "en": "grocery list",
+      "cn": "购物清单",
+      "priority": "core"
+    },
+    {
+      "en": "local market",
+      "cn": "当地市场",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Markets can offer a more direct connection with local food producers.",
+      "cn": "市场可以让人与当地食品生产者建立更直接的联系。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Do you prefer markets or supermarkets?"
+    }
+  ]
+}

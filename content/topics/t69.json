@@ -1,0 +1,43 @@
+{
+  "id": "t69",
+  "name": "Digital Tools",
+  "cn": "数字工具",
+  "vocab": [
+    {
+      "en": "automate repetitive tasks",
+      "cn": "自动化重复任务",
+      "priority": "core"
+    },
+    {
+      "en": "digital workflow",
+      "cn": "数字化工作流程",
+      "priority": "core"
+    },
+    {
+      "en": "usability",
+      "cn": "易用性",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A tool saves time only if its benefits outweigh the effort required to use it.",
+      "cn": "只有当工具的收益大于使用成本时，它才节省时间。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "When does technology actually save time?"
+    }
+  ]
+}

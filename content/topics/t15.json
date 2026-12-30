@@ -1,0 +1,43 @@
+{
+  "id": "t15",
+  "name": "Teamwork",
+  "cn": "团队合作",
+  "vocab": [
+    {
+      "en": "divide responsibilities",
+      "cn": "分配责任",
+      "priority": "core"
+    },
+    {
+      "en": "coordinate efforts",
+      "cn": "协调工作",
+      "priority": "core"
+    },
+    {
+      "en": "shared goal",
+      "cn": "共同目标",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A team works best when responsibilities are clear and feedback is welcomed.",
+      "cn": "职责明确且欢迎反馈的团队效率最高。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes a team effective?"
+    }
+  ]
+}

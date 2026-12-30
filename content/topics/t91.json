@@ -1,0 +1,43 @@
+{
+  "id": "t91",
+  "name": "Law & Responsibility",
+  "cn": "法律与责任",
+  "vocab": [
+    {
+      "en": "rule of law",
+      "cn": "法治",
+      "priority": "core"
+    },
+    {
+      "en": "legal responsibility",
+      "cn": "法律责任",
+      "priority": "core"
+    },
+    {
+      "en": "accountability",
+      "cn": "问责",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Shared rules make behaviour more predictable and clarify responsibilities.",
+      "cn": "共同规则让行为更可预测，也明确责任。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Why do societies need shared rules?"
+    }
+  ]
+}

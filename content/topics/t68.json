@@ -1,0 +1,43 @@
+{
+  "id": "t68",
+  "name": "Invention",
+  "cn": "发明",
+  "vocab": [
+    {
+      "en": "practical innovation",
+      "cn": "实用创新",
+      "priority": "core"
+    },
+    {
+      "en": "prototype",
+      "cn": "原型",
+      "priority": "core"
+    },
+    {
+      "en": "iteration",
+      "cn": "迭代",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "An invention becomes valuable when it addresses a need better than existing alternatives.",
+      "cn": "当发明比现有方案更好地满足需求时，它就有价值。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes an invention valuable?"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "t13",
+  "name": "Neighbours",
+  "cn": "邻里",
+  "vocab": [
+    {
+      "en": "respect privacy",
+      "cn": "尊重隐私",
+      "priority": "core"
+    },
+    {
+      "en": "shared space",
+      "cn": "公共空间",
+      "priority": "core"
+    },
+    {
+      "en": "consideration",
+      "cn": "体谅",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A good neighbour is considerate without intruding on other people's lives.",
+      "cn": "好的邻居体谅他人，却不打扰别人的生活。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes someone a good neighbour?"
+    }
+  ]
+}

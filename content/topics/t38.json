@@ -1,0 +1,43 @@
+{
+  "id": "t38",
+  "name": "Public Health",
+  "cn": "公共卫生",
+  "vocab": [
+    {
+      "en": "public awareness",
+      "cn": "公众意识",
+      "priority": "core"
+    },
+    {
+      "en": "prevention",
+      "cn": "预防",
+      "priority": "core"
+    },
+    {
+      "en": "health literacy",
+      "cn": "健康素养",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Good communication helps people understand choices and make informed decisions.",
+      "cn": "良好的沟通帮助人们理解选项并作出知情决定。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Why is clear public information important?"
+    }
+  ]
+}

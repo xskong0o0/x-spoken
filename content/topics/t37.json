@@ -1,0 +1,43 @@
+{
+  "id": "t37",
+  "name": "Accessibility",
+  "cn": "无障碍",
+  "vocab": [
+    {
+      "en": "inclusive design",
+      "cn": "包容性设计",
+      "priority": "core"
+    },
+    {
+      "en": "remove barriers",
+      "cn": "消除障碍",
+      "priority": "core"
+    },
+    {
+      "en": "independent living",
+      "cn": "独立生活",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Design should account for different abilities from the very beginning.",
+      "cn": "设计应从一开始就考虑不同的能力需求。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How can cities become more accessible?"
+    }
+  ]
+}

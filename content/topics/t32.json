@@ -1,0 +1,43 @@
+{
+  "id": "t32",
+  "name": "Sustainable Living",
+  "cn": "可持续生活",
+  "vocab": [
+    {
+      "en": "resource efficiency",
+      "cn": "资源效率",
+      "priority": "core"
+    },
+    {
+      "en": "reuse materials",
+      "cn": "重复利用材料",
+      "priority": "core"
+    },
+    {
+      "en": "reduce waste",
+      "cn": "减少浪费",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Small improvements become meaningful when people repeat them consistently.",
+      "cn": "当人们持续重复小改进时，它们就具有意义。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What changes can make daily life more sustainable?"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "t7",
+  "name": "Habits",
+  "cn": "习惯",
+  "vocab": [
+    {
+      "en": "daily routine",
+      "cn": "日常惯例",
+      "priority": "core"
+    },
+    {
+      "en": "build a habit",
+      "cn": "培养习惯",
+      "priority": "core"
+    },
+    {
+      "en": "break a pattern",
+      "cn": "打破模式",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Consistency matters more than intensity when I am building a new habit.",
+      "cn": "培养新习惯时，持续性比强度更重要。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What habit has improved your life?"
+    }
+  ]
+}

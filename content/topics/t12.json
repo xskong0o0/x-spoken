@@ -1,0 +1,43 @@
+{
+  "id": "t12",
+  "name": "Conflict",
+  "cn": "冲突",
+  "vocab": [
+    {
+      "en": "resolve a disagreement",
+      "cn": "化解分歧",
+      "priority": "core"
+    },
+    {
+      "en": "common ground",
+      "cn": "共同点",
+      "priority": "core"
+    },
+    {
+      "en": "set boundaries",
+      "cn": "设定边界",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A productive disagreement focuses on the issue rather than the person.",
+      "cn": "有成效的分歧聚焦问题而不是针对个人。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How should disagreements be handled?"
+    }
+  ]
+}

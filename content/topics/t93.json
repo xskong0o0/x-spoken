@@ -1,0 +1,43 @@
+{
+  "id": "t93",
+  "name": "Economy",
+  "cn": "经济",
+  "vocab": [
+    {
+      "en": "resource allocation",
+      "cn": "资源配置",
+      "priority": "core"
+    },
+    {
+      "en": "opportunity cost",
+      "cn": "机会成本",
+      "priority": "core"
+    },
+    {
+      "en": "economic incentives",
+      "cn": "经济激励",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Incentives influence behaviour, but they do not capture every human motivation.",
+      "cn": "激励影响行为，却无法涵盖所有人类动机。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How do incentives shape decisions?"
+    }
+  ]
+}

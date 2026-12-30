@@ -1,0 +1,43 @@
+{
+  "id": "t8",
+  "name": "Personal Values",
+  "cn": "个人价值观",
+  "vocab": [
+    {
+      "en": "core principle",
+      "cn": "核心原则",
+      "priority": "core"
+    },
+    {
+      "en": "integrity",
+      "cn": "正直",
+      "priority": "core"
+    },
+    {
+      "en": "set priorities",
+      "cn": "确定优先事项",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I try to make decisions that I can still stand by in the long run.",
+      "cn": "我尽量做出长期来看仍能坚持的决定。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What principle guides your decisions?"
+    }
+  ]
+}

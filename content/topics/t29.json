@@ -1,0 +1,43 @@
+{
+  "id": "t29",
+  "name": "Drinks & Cafés",
+  "cn": "饮品与咖啡馆",
+  "vocab": [
+    {
+      "en": "tea culture",
+      "cn": "茶文化",
+      "priority": "core"
+    },
+    {
+      "en": "social gathering",
+      "cn": "社交聚会",
+      "priority": "core"
+    },
+    {
+      "en": "quiet atmosphere",
+      "cn": "安静氛围",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A café can provide a comfortable space for conversation or quiet work.",
+      "cn": "咖啡馆可以提供适合交谈或安静工作的舒适空间。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Why do people enjoy spending time in cafés?"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "t52",
+  "name": "Research",
+  "cn": "科研",
+  "vocab": [
+    {
+      "en": "research question",
+      "cn": "研究问题",
+      "priority": "core"
+    },
+    {
+      "en": "empirical evidence",
+      "cn": "实证证据",
+      "priority": "core"
+    },
+    {
+      "en": "reproducibility",
+      "cn": "可复现性",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A valuable question identifies a gap that is both important and possible to investigate.",
+      "cn": "有价值的问题识别出既重要又可研究的空白。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes a research question valuable?"
+    }
+  ]
+}

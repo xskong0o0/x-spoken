@@ -1,0 +1,43 @@
+{
+  "id": "t9",
+  "name": "Family",
+  "cn": "家庭",
+  "vocab": [
+    {
+      "en": "family bond",
+      "cn": "家庭纽带",
+      "priority": "core"
+    },
+    {
+      "en": "generation gap",
+      "cn": "代沟",
+      "priority": "core"
+    },
+    {
+      "en": "mutual support",
+      "cn": "相互支持",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Trust grows when family members respect each other's independence.",
+      "cn": "家人尊重彼此独立性时，信任会增长。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes a family relationship strong?"
+    }
+  ]
+}

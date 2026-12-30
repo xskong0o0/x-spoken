@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // All private records require a matching authenticated user's UID.
+    match /users/{uid}/records/{recordId} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['learned','note','saved','answers','attempts']);
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

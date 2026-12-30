@@ -1,0 +1,43 @@
+{
+  "id": "t21",
+  "name": "Money",
+  "cn": "金钱",
+  "vocab": [
+    {
+      "en": "manage expenses",
+      "cn": "管理开支",
+      "priority": "core"
+    },
+    {
+      "en": "budget",
+      "cn": "预算",
+      "priority": "core"
+    },
+    {
+      "en": "financial security",
+      "cn": "财务安全",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I see money mainly as a resource that gives people more choices.",
+      "cn": "我主要把金钱看作一种让人拥有更多选择的资源。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What does money mean to you?"
+    }
+  ]
+}

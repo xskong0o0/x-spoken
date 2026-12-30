@@ -1,0 +1,49 @@
+{
+  "id": "t66",
+  "name": "Artificial Intelligence",
+  "cn": "人工智能",
+  "vocab": [
+    {
+      "en": "machine learning",
+      "cn": "机器学习",
+      "priority": "core"
+    },
+    {
+      "en": "generalisation",
+      "cn": "泛化",
+      "priority": "core"
+    },
+    {
+      "en": "human oversight",
+      "cn": "人类监督",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [
+    {
+      "title": "Background",
+      "en": "AI systems learn patterns from data and use those patterns to make predictions, generate content, or support decisions. Their effectiveness depends on the task, the quality of the data, and how reliably they behave in unfamiliar situations.",
+      "cn": "AI 系统从数据中学习模式，并利用这些模式预测、生成内容或辅助决策。其有效性取决于任务、数据质量及面对陌生情境时的可靠性。"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "AI is most useful when it extends human capabilities while remaining accountable.",
+      "cn": "当人工智能扩展人类能力并保持可问责性时，它最有用。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Where can AI genuinely help people?"
+    }
+  ]
+}

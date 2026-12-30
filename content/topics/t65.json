@@ -1,0 +1,43 @@
+{
+  "id": "t65",
+  "name": "Science",
+  "cn": "科学",
+  "vocab": [
+    {
+      "en": "test a hypothesis",
+      "cn": "检验假设",
+      "priority": "core"
+    },
+    {
+      "en": "observable evidence",
+      "cn": "可观察证据",
+      "priority": "core"
+    },
+    {
+      "en": "scientific method",
+      "cn": "科学方法",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A scientific claim should be open to testing and revision.",
+      "cn": "科学主张应可以被检验与修正。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What distinguishes science from opinion?"
+    }
+  ]
+}

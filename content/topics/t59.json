@@ -1,0 +1,43 @@
+{
+  "id": "t59",
+  "name": "Music",
+  "cn": "音乐",
+  "vocab": [
+    {
+      "en": "rhythm",
+      "cn": "节奏",
+      "priority": "core"
+    },
+    {
+      "en": "emotional resonance",
+      "cn": "情感共鸣",
+      "priority": "core"
+    },
+    {
+      "en": "musical taste",
+      "cn": "音乐品味",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Music can change the atmosphere of an ordinary moment.",
+      "cn": "音乐可以改变一个平凡时刻的氛围。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What role does music play in your life?"
+    }
+  ]
+}

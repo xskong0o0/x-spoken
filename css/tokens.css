@@ -1,0 +1,8 @@
+:root {
+ --paper:#fff; --ink:#111; --secondary:#666; --quiet:#999; --line:#e5e5e5; --link:#00bdff; --hover:#f25f60;
+ --display:"Yanone Kaffeesatz","Arial Narrow",Arial,sans-serif; --reading:"Lora",Georgia,"Songti SC",serif;
+ --page-width:1180px; --transition:380ms cubic-bezier(.2,.7,.25,1);
+}
+*{box-sizing:border-box}html{background:var(--paper);scroll-behavior:smooth}body{margin:0;color:var(--ink);font:400 16px/1.7 var(--reading);background:var(--paper)}
+button,input,textarea,select{font:inherit;color:inherit}button{border:0;background:none;padding:0;cursor:pointer}a{color:inherit;text-decoration:none}a,button{transition:color var(--transition),opacity var(--transition)}a:hover,button:hover{color:var(--hover)}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--link);outline-offset:4px}button:disabled{opacity:.35;cursor:not-allowed}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.13}h1{font-size:38px}h2{font-size:24px}h3{font-size:21px}.small{font-size:13px;color:var(--secondary)}.quiet{color:var(--quiet)}.accent{color:var(--link)}.cn{display:none!important}.show-cn .cn{display:inline!important}.show-cn .cn.block{display:block!important}.block{display:block}.hidden,[hidden]{display:none!important}.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}::selection{background:#e8e8e8}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

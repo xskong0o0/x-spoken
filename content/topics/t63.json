@@ -1,0 +1,43 @@
+{
+  "id": "t63",
+  "name": "Design",
+  "cn": "设计",
+  "vocab": [
+    {
+      "en": "user experience",
+      "cn": "用户体验",
+      "priority": "core"
+    },
+    {
+      "en": "intuitive interface",
+      "cn": "直观界面",
+      "priority": "core"
+    },
+    {
+      "en": "purposeful simplicity",
+      "cn": "有目的的简洁",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A good design solves a real problem while avoiding unnecessary complexity.",
+      "cn": "良好的设计解决实际问题，同时避免不必要的复杂性。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes a design good?"
+    }
+  ]
+}

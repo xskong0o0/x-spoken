@@ -1,0 +1,43 @@
+{
+  "id": "t17",
+  "name": "Home",
+  "cn": "家",
+  "vocab": [
+    {
+      "en": "living space",
+      "cn": "居住空间",
+      "priority": "core"
+    },
+    {
+      "en": "sense of belonging",
+      "cn": "归属感",
+      "priority": "core"
+    },
+    {
+      "en": "make a place feel like home",
+      "cn": "营造家的感觉",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A sense of familiarity matters more to me than the size of a house.",
+      "cn": "对我而言，熟悉感比房子的面积更重要。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes a place feel like home?"
+    }
+  ]
+}

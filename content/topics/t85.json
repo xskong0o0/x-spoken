@@ -1,0 +1,43 @@
+{
+  "id": "t85",
+  "name": "Animals",
+  "cn": "动物",
+  "vocab": [
+    {
+      "en": "animal behaviour",
+      "cn": "动物行为",
+      "priority": "core"
+    },
+    {
+      "en": "biodiversity",
+      "cn": "生物多样性",
+      "priority": "core"
+    },
+    {
+      "en": "animal welfare",
+      "cn": "动物福利",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Observing animals reminds us that intelligence takes many different forms.",
+      "cn": "观察动物提醒我们，智能有多种不同形式。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What can humans learn by observing animals?"
+    }
+  ]
+}

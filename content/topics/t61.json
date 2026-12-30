@@ -1,0 +1,43 @@
+{
+  "id": "t61",
+  "name": "History",
+  "cn": "历史",
+  "vocab": [
+    {
+      "en": "historical context",
+      "cn": "历史背景",
+      "priority": "core"
+    },
+    {
+      "en": "primary source",
+      "cn": "一手资料",
+      "priority": "core"
+    },
+    {
+      "en": "social change",
+      "cn": "社会变迁",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "History helps us distinguish persistent patterns from temporary circumstances.",
+      "cn": "历史帮助我们区分持续存在的规律与暂时情境。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Why should we study history?"
+    }
+  ]
+}

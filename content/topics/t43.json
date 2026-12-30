@@ -1,0 +1,43 @@
+{
+  "id": "t43",
+  "name": "Photography",
+  "cn": "摄影",
+  "vocab": [
+    {
+      "en": "composition",
+      "cn": "构图",
+      "priority": "core"
+    },
+    {
+      "en": "capture a moment",
+      "cn": "捕捉瞬间",
+      "priority": "core"
+    },
+    {
+      "en": "natural light",
+      "cn": "自然光",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A strong photograph often reveals a small detail that others overlook.",
+      "cn": "一张出色的照片往往揭示他人忽视的小细节。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes a photograph memorable?"
+    }
+  ]
+}

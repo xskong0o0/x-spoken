@@ -1,0 +1,43 @@
+{
+  "id": "t55",
+  "name": "Workplace",
+  "cn": "职场",
+  "vocab": [
+    {
+      "en": "clear ownership",
+      "cn": "明确责任",
+      "priority": "core"
+    },
+    {
+      "en": "constructive feedback",
+      "cn": "建设性反馈",
+      "priority": "core"
+    },
+    {
+      "en": "collaborative environment",
+      "cn": "协作环境",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "core",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Clarity about goals and ownership helps people focus on meaningful work.",
+      "cn": "明确目标与责任有助于人们专注于有意义的工作。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes a workplace productive?"
+    }
+  ]
+}

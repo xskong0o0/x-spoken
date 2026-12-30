@@ -1,0 +1,43 @@
+{
+  "id": "t45",
+  "name": "Outdoor Activities",
+  "cn": "户外活动",
+  "vocab": [
+    {
+      "en": "scenic route",
+      "cn": "风景路线",
+      "priority": "core"
+    },
+    {
+      "en": "explore nature",
+      "cn": "探索自然",
+      "priority": "core"
+    },
+    {
+      "en": "sense of adventure",
+      "cn": "冒险感",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Being outdoors offers a change of pace and a chance to notice the environment.",
+      "cn": "户外活动让人改变节奏并观察周围环境。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Why do people spend time outdoors?"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "t24",
+  "name": "Consumer Choices",
+  "cn": "消费选择",
+  "vocab": [
+    {
+      "en": "product lifespan",
+      "cn": "产品寿命",
+      "priority": "core"
+    },
+    {
+      "en": "sustainable choice",
+      "cn": "可持续选择",
+      "priority": "core"
+    },
+    {
+      "en": "repair rather than replace",
+      "cn": "修理而非更换",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "I would rather buy something durable than replace a cheap product repeatedly.",
+      "cn": "我宁愿买耐用的物品，也不愿反复更换便宜产品。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How can consumers make better choices?"
+    }
+  ]
+}

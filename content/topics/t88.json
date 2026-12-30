@@ -1,0 +1,43 @@
+{
+  "id": "t88",
+  "name": "Natural Hazards",
+  "cn": "自然灾害",
+  "vocab": [
+    {
+      "en": "early warning",
+      "cn": "早期预警",
+      "priority": "core"
+    },
+    {
+      "en": "resilience",
+      "cn": "韧性",
+      "priority": "core"
+    },
+    {
+      "en": "disaster preparedness",
+      "cn": "灾害准备",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Resilient communities plan ahead and make reliable information widely accessible.",
+      "cn": "有韧性的社区提前规划并让可靠信息广泛可及。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "How can communities prepare for natural hazards?"
+    }
+  ]
+}

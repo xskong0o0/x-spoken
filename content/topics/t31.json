@@ -1,0 +1,43 @@
+{
+  "id": "t31",
+  "name": "Preferences",
+  "cn": "个人偏好",
+  "vocab": [
+    {
+      "en": "acquired taste",
+      "cn": "后天形成的口味",
+      "priority": "core"
+    },
+    {
+      "en": "broaden one's horizons",
+      "cn": "开阔眼界",
+      "priority": "core"
+    },
+    {
+      "en": "try something new",
+      "cn": "尝试新事物",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Living abroad has encouraged me to try unfamiliar ingredients and flavours.",
+      "cn": "海外生活促使我尝试陌生的食材和味道。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "Have your food preferences changed over time?"
+    }
+  ]
+}

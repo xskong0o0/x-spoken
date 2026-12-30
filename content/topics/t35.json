@@ -1,0 +1,43 @@
+{
+  "id": "t35",
+  "name": "Healthcare",
+  "cn": "医疗",
+  "vocab": [
+    {
+      "en": "access to care",
+      "cn": "医疗可及性",
+      "priority": "core"
+    },
+    {
+      "en": "primary care",
+      "cn": "初级医疗",
+      "priority": "core"
+    },
+    {
+      "en": "healthcare system",
+      "cn": "医疗体系",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Clear information and timely services can make care easier to navigate.",
+      "cn": "清晰的信息和及时的服务能让就医更容易。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes healthcare accessible?"
+    }
+  ]
+}

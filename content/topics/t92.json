@@ -1,0 +1,43 @@
+{
+  "id": "t92",
+  "name": "Equality & Opportunity",
+  "cn": "平等与机会",
+  "vocab": [
+    {
+      "en": "equal access",
+      "cn": "平等获取",
+      "priority": "core"
+    },
+    {
+      "en": "structural barrier",
+      "cn": "结构性障碍",
+      "priority": "core"
+    },
+    {
+      "en": "fair opportunity",
+      "cn": "公平机会",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "Fair opportunity involves examining barriers, not merely applying identical rules to everyone.",
+      "cn": "公平机会涉及审视障碍，而不仅对每个人使用相同规则。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What does fair opportunity mean?"
+    }
+  ]
+}

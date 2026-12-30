@@ -1,0 +1,43 @@
+{
+  "id": "t60",
+  "name": "Film",
+  "cn": "电影",
+  "vocab": [
+    {
+      "en": "visual storytelling",
+      "cn": "视觉叙事",
+      "priority": "core"
+    },
+    {
+      "en": "narrative structure",
+      "cn": "叙事结构",
+      "priority": "core"
+    },
+    {
+      "en": "cinematic technique",
+      "cn": "电影技法",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A short film can be compelling when every visual detail serves the central idea.",
+      "cn": "当每个视觉细节都服务于核心思想时，短片就能引人入胜。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes a short film powerful?"
+    }
+  ]
+}

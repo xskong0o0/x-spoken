@@ -1,0 +1,43 @@
+{
+  "id": "t94",
+  "name": "Philosophy",
+  "cn": "哲学",
+  "vocab": [
+    {
+      "en": "examine assumptions",
+      "cn": "审视假设",
+      "priority": "core"
+    },
+    {
+      "en": "logical consistency",
+      "cn": "逻辑一致性",
+      "priority": "core"
+    },
+    {
+      "en": "fundamental question",
+      "cn": "根本问题",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "A philosophical question often examines the assumptions behind ordinary beliefs.",
+      "cn": "哲学问题通常审视日常信念背后的假设。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What makes a question philosophical?"
+    }
+  ]
+}

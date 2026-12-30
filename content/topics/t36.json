@@ -1,0 +1,43 @@
+{
+  "id": "t36",
+  "name": "Mental Wellbeing",
+  "cn": "心理福祉",
+  "vocab": [
+    {
+      "en": "manage stress",
+      "cn": "管理压力",
+      "priority": "core"
+    },
+    {
+      "en": "emotional support",
+      "cn": "情感支持",
+      "priority": "core"
+    },
+    {
+      "en": "work-life balance",
+      "cn": "工作生活平衡",
+      "priority": "core"
+    }
+  ],
+  "status": "seed",
+  "priority": "essential",
+  "knowledge": [],
+  "expressions": [
+    {
+      "id": "s0",
+      "depth": "everyday",
+      "context": "everyday",
+      "en": "For me, quiet surroundings make it easier to concentrate and unwind.",
+      "cn": "对我而言，安静的环境让我更容易专注和放松。",
+      "priority": "core"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "discussion",
+      "context": "everyday",
+      "en": "What environments help people feel at ease?"
+    }
+  ]
+}
